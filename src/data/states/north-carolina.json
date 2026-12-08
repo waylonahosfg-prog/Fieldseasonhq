@@ -1,0 +1,350 @@
+{
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "sortOrder": 9,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "North Carolina 2026–27 hunting seasons: deer zones, spring turkey, bear units, dove and waterfowl dates, small game, licenses and Game Land permits.",
+  "homepageSummary": "Official North Carolina 2026–27 hunting dates and rules for deer, turkey, black bear, migratory birds, small game and furbearers, plus license and Game Land permit guidance.",
+  "intro": "North Carolina’s 2026–27 calendar follows county-based deer zones and bear management units, with separate Game Land schedules layered over statewide seasons. Check Sunday restrictions, local rules and permit-hunt listings for the exact place and method before heading out.",
+  "zoneNote": "NCWRC’s 2026–27 season sheet names five deer groupings: Northeastern, Southeastern, Central, Northwestern and Western. The Eastern zone label used in this site represents the agency’s Northeastern and Southeastern county groups. Deer antlerless dates generally track the antlered weapon season, but special CWD-area and Western-county rules alter some windows. Bear dates are divided among Mountain, Piedmont and Coastal Bear Management Units, with additional county and Game Land restrictions. Sunday hunting is allowed with archery equipment, but firearms are restricted from 9:30 a.m. to 12:30 p.m.; migratory birds may not be hunted on Sundays.",
+  "agency": {
+    "name": "North Carolina Wildlife Resources Commission",
+    "url": "https://www.ncwildlife.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Blackpowder / Gun",
+      "dates": "Northeastern zone: archery Sept. 12–Oct. 2, 2026; blackpowder Oct. 3–16, 2026; gun Oct. 17, 2026–Jan. 1, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "The agency’s Northeastern group covers listed eastern counties. Antlerless dates match the antlered season for each method. A standard big-game report card includes two antlered and four antlerless deer tags; Game Land and county-specific restrictions can be more limiting.",
+      "additionalRule": "On Sundays, archery is allowed; firearm hunting is prohibited from 9:30 a.m. to 12:30 p.m. and firearm use to take deer run or chased by dogs is prohibited.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Blackpowder / Gun",
+      "dates": "Southeastern zone: archery Sept. 12–Oct. 2, 2026; blackpowder Oct. 3–16, 2026; gun Oct. 17, 2026–Jan. 1, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "The Southeastern county group has the same regular weapon windows as the Northeastern group. Cumberland and Sampson are also in the CWD Management Area and have an additional antlered-only early season Aug. 22–23, 2026.",
+      "additionalRule": "Check county and Game Land schedules; local rules may be more restrictive than the statewide dates.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Blackpowder / Gun",
+      "dates": "Central zone: archery Sept. 12–Oct. 30, 2026; blackpowder Oct. 31–Nov. 13, 2026; gun Nov. 14, 2026–Jan. 1, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Applies to the Central-zone counties named in the official season sheet. Antlerless dates match the antlered season for each method; the standard report card lists two antlered and four antlerless deer tags, subject to local restrictions.",
+      "additionalRule": "Some Game Lands use separate permit hunts, dates or antlerless limits.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Blackpowder / Gun",
+      "dates": "Northwestern zone: archery Sept. 12–Nov. 6, 2026; blackpowder Nov. 7–20, 2026; gun Nov. 21, 2026–Jan. 1, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Applies to the Northwestern-zone counties named by NCWRC. Forsyth, Stokes, Surry, Wilkes and Yadkin are CWD Management Area counties and have an additional antlered-only early season Aug. 22–23, 2026.",
+      "additionalRule": "Antlerless dates generally match the corresponding antlered weapon season; consult the CWD and Game Land tables for exceptions.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Blackpowder / Gun",
+      "dates": "Western zone: archery Sept. 12–Nov. 13, 2026; blackpowder Nov. 14–27, 2026; gun Nov. 28, 2026–Jan. 1, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "In Cherokee, Clay, Haywood, Jackson, Macon, Swain and Transylvania counties, antlerless blackpowder runs Nov. 21–27 and antlerless gun is Nov. 28 only. Graham County has an antlerless blackpowder day Nov. 21 and no antlerless gun season. Other Western counties have antlerless dates matching the weapon season, subject to specified Buncombe/Henderson subareas.",
+      "additionalRule": "The Western zone has county-specific antlerless exceptions; verify the precise county and mapped subarea before hunting.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Any Legal Weapon",
+      "dates": "Aug. 22–23, 2026, in designated CWD Management Area counties.",
+      "status": "2026 special early season",
+      "scopeAndExceptions": "Antlered deer only in Cumberland, Forsyth, Sampson, Stokes, Surry, Wilkes and Yadkin counties. This two-day opportunity supplements, rather than replaces, the regular county-zone seasons.",
+      "additionalRule": "The agency’s CWD rules restrict bait, food and attractants in designated management and surveillance areas; review the current map and digest before hunting.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunting/chronic-wasting-disease-cwd",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery",
+      "dates": "Youth season Apr. 10–11, 2027; statewide spring season Apr. 17–May 15, 2027.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Male or bearded turkeys only. Daily limit one; possession and season limit two, with no more than one bird taken during the youth season. Select Game Lands may require a permit.",
+      "additionalRule": "Rifles and handguns are prohibited for turkey. All harvests must be reported on a Big Game Harvest Report Card.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Still Hunt / Dogs Where Allowed",
+      "dates": "Mountain Bear Management Unit: Oct. 3–Nov. 21, 2026, and Dec. 12, 2026–Jan. 1, 2027.",
+      "status": "Bear management unit 2026–27 window",
+      "scopeAndExceptions": "Applies in and west of Surry, Wilkes, Caldwell, Burke and Cleveland counties. Daily limit one and season limit one. No bear under 75 pounds or female with cubs may be taken; designated Game Lands can have more restrictive dates.",
+      "additionalRule": "A Bear Management E-Stamp and required big-game privileges apply. A premolar tooth from the harvested bear must be submitted by Jan. 31 following the season.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Still Hunt / Dogs Where Allowed",
+      "dates": "Piedmont Bear Management Unit: Oct. 17, 2026–Jan. 1, 2027, Nov. 14, 2026–Jan. 1, 2027, or Nov. 21, 2026–Jan. 1, 2027, depending on county group.",
+      "status": "Bear management unit 2026–27 window",
+      "scopeAndExceptions": "The three date groups are assigned by county in the official season table. Daily limit one and season limit one; no bear under 75 pounds or female with cubs. Game Land dates and dog-use restrictions can differ.",
+      "additionalRule": "Bear harvests require reporting and tooth submission under the annual digest instructions.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Still Hunt / Dogs Where Allowed",
+      "dates": "Coastal BMU: Zone 1 (Dare, Hyde, Tyrrell) Nov. 14–29 and Dec. 12–27, 2026; Zone 2 (Currituck, Gates, Perquimans) Nov. 14–22 and Dec. 12–27; Zone 2 (Camden, Chowan, Pasquotank) Nov. 13–22 and Dec. 12–27; Zone 3 Nov. 14–22 and Dec. 12–27; Zone 4 Nov. 21–Dec. 20; Zone 5 Nov. 9, 2026–Jan. 1, 2027.",
+      "status": "Bear management unit 2026–27 window",
+      "scopeAndExceptions": "Coastal zones 1–5 have separate county dates. Daily limit one and season limit one. Pamlico County prohibits dogs for bear hunting; other restrictions may apply on Game Lands and in local counties.",
+      "additionalRule": "Do not take a cub under 75 pounds or a female bear with cubs; submit a premolar by Jan. 31 following the applicable season.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 5–Oct. 10, Nov. 7–28, and Dec. 16, 2026–Jan. 30, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Daily bag limit 15; possession limit is three times the daily bag. Migratory-bird hunting is prohibited on Sundays statewide.",
+      "additionalRule": "HIP certification is required for licensed hunters pursuing migratory game birds.",
+      "sourceUrl": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Teal",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 10–19, 2026.",
+      "status": "2026 early-teal window",
+      "scopeAndExceptions": "East of U.S. 17 only. Daily limit six teal; standard migratory-bird possession and shooting-hour rules apply.",
+      "additionalRule": "Migratory-bird hunting is not allowed on Sundays.",
+      "sourceUrl": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks, Mergansers and Coots",
+      "method": "Migratory-Bird Methods",
+      "dates": "Inland Duck Zone: Oct. 15–17, Nov. 7–28, and Dec. 18, 2026–Jan. 30, 2027. Coastal Duck Zone: Oct. 23–24, Nov. 7–28, and Dec. 17, 2026–Jan. 30, 2027.",
+      "status": "Zone-specific 2026–27 waterfowl window",
+      "scopeAndExceptions": "Duck daily limit six with species caps; merganser limit five, including no more than two hooded; coot limit 15. Black and mottled duck seasons remain closed until Nov. 21; harlequin duck season is closed.",
+      "additionalRule": "Waterfowl hunters age 16 or older need HIP certification and the state waterfowl privilege; a Federal Duck Stamp is also required for waterfowl hunting.",
+      "sourceUrl": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Canada Goose and White-Fronted Goose",
+      "method": "Migratory-Bird Methods",
+      "dates": "Canada Goose early season: Sept. 1–30, 2026. Resident Population Hunt Zone: Oct. 15–24, Nov. 7–Dec. 5, and Dec. 17, 2026–Feb. 6, 2027. Northeast Hunt Zone: Dec. 28, 2026–Jan. 30, 2027.",
+      "status": "Zone-specific 2026–27 waterfowl window",
+      "scopeAndExceptions": "Early-season Canada Goose daily limit is 15. Resident Population Zone daily limit is five Canada/white-fronted geese combined; Northeast Zone daily limit is two combined. Zone and species rules control.",
+      "additionalRule": "Only west of U.S. 17 during the September season may hunters use extended shooting hours, unplugged guns and electronic calls, as specified in the proclamation.",
+      "sourceUrl": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Snow Goose and Ross’s Goose",
+      "method": "Migratory-Bird Methods / Conservation Order Methods",
+      "dates": "Nov. 7, 2026–Mar. 10, 2027.",
+      "status": "2026–27 light-goose window",
+      "scopeAndExceptions": "Daily limit 25 and no possession limit. After other waterfowl seasons close Feb. 6, the proclamation allows specified expanded methods, including unplugged guns and electronic calls.",
+      "additionalRule": "Confirm the current Light Goose Conservation Order notice for any subsequent status changes.",
+      "sourceUrl": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Tundra Swan",
+      "method": "Permit Hunt",
+      "dates": "Nov. 7, 2026–Jan. 30, 2027, by permit only.",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "One swan per permit holder per season. The 2026–27 proclamation authorizes 4,853 permits statewide; permit availability and hunt-specific rules control.",
+      "additionalRule": "The 2026 permit application deadline was Sept. 1, 2026; that application period has passed.",
+      "sourceUrl": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Gray and Red Squirrel",
+      "method": "Firearms / Dogs",
+      "dates": "Gray and red squirrel: Oct. 12, 2026–Feb. 28, 2027. Gray squirrel spring season: May 17–31, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit eight for gray and red squirrel; no season or possession limit. The spring gray squirrel season includes Game Lands, subject to local land rules.",
+      "additionalRule": "Firearm hunters must wear hunter orange visible from all sides; Sunday firearm restrictions still apply.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Dogs",
+      "dates": "Oct. 12, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit five; no possession or season limit. Rabbit box-trapping is allowed during the open season under the digest’s license requirements.",
+      "additionalRule": "Firearm hunters must wear hunter orange visible from all sides; Game Land schedules may be narrower.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Firearms / Dogs",
+      "dates": "Nov. 21, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit six; possession limit 12; no season limit. Individual Game Lands can impose additional dates, permit requirements or restrictions.",
+      "additionalRule": "Firearm hunters must wear hunter orange visible from all sides.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ruffed Grouse",
+      "method": "Firearms / Dogs",
+      "dates": "Oct. 12, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit three; possession limit six; season limit 30. Game Land rules may be more restrictive.",
+      "additionalRule": "Firearm hunters must wear hunter orange visible from all sides.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Raccoon and Opossum",
+      "method": "Firearms / Dogs",
+      "dates": "Oct. 12, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Raccoon daily limit three with no season or possession limit; opossum has no daily, season or possession limit. Game Land rules and dog-training restrictions may apply.",
+      "additionalRule": "Night hunting with dogs is subject to the equipment and light rules in the official digest.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Firearms / Dogs",
+      "dates": "Remainder of state: Sept. 5, 2026–Feb. 28, 2027. Barrier Islands of Carteret, Dare and Hyde counties: Nov. 21, 2026–Feb. 28, 2027, male pheasants only.",
+      "status": "Zone-specific 2026–27 small-game window",
+      "scopeAndExceptions": "Daily limit three; possession limit six; season limit 30. Barrier Island restrictions apply only in the listed counties; check Game Land rules separately.",
+      "additionalRule": "Firearm hunters must wear hunter orange visible from all sides.",
+      "sourceUrl": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "A valid hunting license is required unless an exemption applies. Deer, bear and turkey hunters also need big-game privileges; license combinations differ for residents and nonresidents, and the required privilege depends on the activity and license type.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Bear, waterfowl and migratory-bird privileges",
+      "fact": "Bear hunters need a Bear Management E-Stamp in addition to the required hunting license and big-game privilege; nonresidents also need the nonresident bear license. Licensed migratory-bird hunters need HIP certification, and waterfowl hunters need the state waterfowl privilege and Federal Duck Stamp.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Youth and license-exempt big-game hunters",
+      "fact": "Hunters under 16 are exempt from the hunting-license requirement. An uncertified youth must hunt with a properly licensed adult; a youth holding a Hunter Education Certificate may hunt without an accompanying adult. Youth and other license-exempt hunters need a License-Exempt Big Game Harvest Report Card for deer, bear or turkey, and youth bear hunters need a no-cost Bear Management E-Stamp.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education and apprentice option",
+      "fact": "Since July 1, 2013, a hunter needs a hunter-safety certificate, a hunting license obtained before July 1, 2013, or a Hunter Heritage Apprentice license to obtain a North Carolina hunting license. NCWRC courses have no minimum age and require at least six hours; apprentice conditions and supervision requirements apply.",
+      "sourceUrl": "https://www.ncwildlife.gov/2021-he-procedure-manualpdf-0/open",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Big-game tagging and harvest reporting",
+      "fact": "Before moving a deer, bear or turkey from the kill site, validate the appropriate report-card tag. Register the harvest before processing, leaving it unattended, transferring it to another person, or noon the day after harvest, whichever occurs first; record the authorization number on the report card.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunting/after-hunt/big-game-harvest-reporting",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Game Land permits and schedules",
+      "fact": "Some Game Land hunts require a permit even when a statewide season is open. NCWRC offers quota and point-of-sale permits for deer, bear, turkey, waterfowl, dove, small game and trapping; hunt-specific dates, methods, limits and application deadlines control.",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/license-types-and-fees/permit-hunting-opportunities",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Tundra Swan permit hunt application",
+      "dateOrStatus": "The 2026 application deadline was Sept. 1, 2026; the application period is closed. The 2026–27 season is by permit only.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "White Oak River Game Land small-game permit hunt",
+      "dateOrStatus": "The listed 2026 application deadline was Aug. 10, 2026; this year’s application period is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Sandhills Dog Deer Hunting Permit",
+      "dateOrStatus": "The 2026 party application deadline was Oct. 1, 2026; parties needed at least 10 and no more than 40 applicants. The current application period is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.ncwildlife.gov/hunt/license-types-and-fees/permit-hunting-opportunities",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Cape Fear Game Lands turkey and youth-turkey permit hunts",
+      "dateOrStatus": "The Permit Hunt Book lists Mar. 1, 2027 as the application deadline for the 2027 turkey permit opportunities; verify the individual listing before applying.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations digest and index",
+      "title": "2026–27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest",
+      "url": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Season dates",
+      "title": "Hunting and Trapping Season Dates for July 1, 2026, through June 30, 2027",
+      "url": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Migratory birds and waterfowl",
+      "title": "Proclamation: 2026–2027 Migratory Game Bird Hunting Seasons and Extended Falconry Hunting Seasons",
+      "url": "https://www.ncwildlife.gov/media/5176/download?attachment",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Licenses and privileges",
+      "title": "NCWRC License Types and Fees",
+      "url": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Big-game harvest reporting",
+      "title": "Big Game Harvest Reporting",
+      "url": "https://www.ncwildlife.gov/hunting/after-hunt/big-game-harvest-reporting",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Game Land permits",
+      "title": "Permit Hunting Opportunities and 2026–27 Permit Hunt Book",
+      "url": "https://www.ncwildlife.gov/hunt/license-types-and-fees/permit-hunting-opportunities",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "Exact antlerless-deer opportunities and bag limits can differ by county, CWD area, Game Land and permit hunt; check the current digest tables and local laws for the specific tract.",
+    "Game Land sub-schedules, quota availability, permit selections and property-specific restrictions can change independently of statewide season dates; verify the current Permit Hunt Book listing before applying or hunting.",
+    "North Carolina’s official deer chart uses Northeastern and Southeastern labels rather than a single Eastern zone; this file groups those official county sets under the site’s Eastern-zone explanation.",
+    "The September 2026 tundra-swan and other 2026 application windows listed above have closed; live permit status and any later agency notices should be checked directly with NCWRC."
+  ],
+  "gear": []
+}
