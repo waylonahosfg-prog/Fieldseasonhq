@@ -1,0 +1,363 @@
+{
+  "slug": "kentucky",
+  "name": "Kentucky",
+  "sortOrder": 11,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "Kentucky 2026 hunting seasons: deer bag limits by Zones 1–4, mandatory Telecheck, elk permit draw, spring and fall turkey, bear, waterfowl and small game.",
+  "homepageSummary": "Kentucky’s 2026–27 seasons use four deer zones with distinct bag limits, mandatory Telecheck for specified harvests, a drawn elk permit and separate spring and fall turkey rules.",
+  "intro": "Kentucky’s 2026–27 hunting guide combines statewide dates with four deer-zone bag limits, a six-unit elk quota draw and separate bear zones. Every harvested deer, turkey and elk must be logged and Telechecked, while turkey permits, seasonal methods and public-land rules vary. The published spring-turkey dates currently cover 2026 only; check for the next annual guide before planning a 2027 hunt.",
+  "zoneNote": "Deer Zones 1–4 set antlerless harvest ceilings: Zone 1 allows unlimited antlerless deer with the required statewide and additional permits; Zones 2 and 3 allow up to four deer, with Zone 3 limiting firearm/air-gun antlerless harvest to one; Zone 4 allows up to two deer, only one antlerless, and restricts doe dates during several firearm seasons. One antlered deer is allowed statewide. Elk permits are awarded by lottery and hunters select among six management units; bears have three season zones and set season dates rather than a harvest quota. Spring turkey is bearded-only and permits up to two birds; fall turkey separates shotgun, archery and crossbow windows and allows up to two birds with sex/beard restrictions. Telecheck is mandatory for deer, elk, turkey and other listed game, and public-area schedules may be narrower than statewide seasons.",
+  "agency": {
+    "name": "Kentucky Department of Fish & Wildlife Resources",
+    "url": "https://fw.ky.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Youth-Senior Crossbow",
+      "dates": "Archery and eligible youth/senior crossbow: Sept. 5, 2026–Jan. 18, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Open statewide subject to the county’s Deer Zone bag limit and public-land rules. Only one deer with visible antlers may be harvested statewide; statewide deer permits generally allow up to four deer, but zone restrictions control.",
+      "additionalRule": "The statewide deer harvest log must be completed before moving the carcass, then the harvest must be Telechecked by midnight on the day taken and before processing.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Deer.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Crossbow / Youth-Only Gun / Muzzleloader / Modern Gun",
+      "dates": "Crossbow: Sept. 19, 2026–Jan. 18, 2027. Youth-only gun: Oct. 10–18, 2026. Muzzleloader: Oct. 17–18 and Dec. 12–20, 2026. Modern gun: Nov. 14–29, 2026. Free youth weekend: Dec. 26–27, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Zone bag limits apply to every method. During firearm deer seasons, hunter orange is required for hunters and accompanying persons; youth firearm hunters must be accompanied by an adult who can take immediate control of the firearm.",
+      "additionalRule": "A deer must be Telechecked before the hide or head is removed. Public lands may set different hunt dates, methods or quotas.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Bow / Crossbow — Antlerless Only",
+      "dates": "CWD Surveillance Zone, Zone 1–3 counties: Sept. 25–28, 2026. Zone 1–3 counties: Jan. 9–11, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Antlerless deer only; hunters may use firearms, bows or crossbows and the county’s Deer Zone bag limit applies. No antlered deer may be taken by any method during either special season. The September dates apply only in Zone 1–3 counties within the CWD Surveillance Zone.",
+      "additionalRule": "CWD sampling and check-station requirements apply in specified counties; confirm the current CWD map and local instructions.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Deer.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Elk",
+      "method": "Firearm / Archery / Crossbow — Quota Permit",
+      "dates": "2026 bull firearm: Sept. 26–30 and Oct. 3–7. Cow firearm: Nov. 28–Dec. 2, 2026 and Jan. 2–6, 2027. Either-sex archery/crossbow: Sept. 12–25 and Dec. 5–11, 2026.",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Elk hunting requires a drawn quota permit and is limited to the assigned elk unit; a permit holder must also buy a valid annual Kentucky hunting license unless exempt. Youth-only permit holders use the corresponding permit season dates.",
+      "additionalRule": "The 2026 quota application window was Aug. 1, 2025–Apr. 30, 2026 and has closed. Elk hunters outside the 16-county Elk Zone require an Out-of-Zone Elk Permit and must follow deer-season equipment rules.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/pages/elk-hunting-regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery / Crossbow — Spring",
+      "dates": "2026 youth-only season: Apr. 4–5, 2026. 2026 statewide season: Apr. 18–May 10, 2026.",
+      "status": "Spring 2026 statewide window",
+      "scopeAndExceptions": "Legal birds are male or visibly bearded turkeys; the spring limit is two per hunter, no more than one per day, and no more than one legal turkey per WMA. Youth-season birds count toward the spring limit.",
+      "additionalRule": "Spring 2027 dates were not present in the official 2026–27 materials checked; do not infer next year’s dates from the recurring calendar rule. Shotguns, bows and crossbows are allowed; baiting, dogs and electronic calls are prohibited.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/pages/spring-turkey-hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun — Fall",
+      "dates": "Oct. 24–30 and Dec. 5–11, 2026.",
+      "status": "Fall 2026 method-specific window",
+      "scopeAndExceptions": "Fall turkey permit allows up to two birds, one per day; no more than one may have a beard three inches or longer and no more than one may be beardless or have a shorter beard. Zone and WMA restrictions may apply.",
+      "additionalRule": "Licensed hunters age 16 and older need a valid hunting license and fall turkey permit. Baiting is prohibited; dogs may be used to locate and flush turkeys in fall only.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Fall-Turkey-Regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Archery — Fall",
+      "dates": "Sept. 5, 2026–Jan. 18, 2027.",
+      "status": "Fall 2026–27 method-specific window",
+      "scopeAndExceptions": "The fall turkey permit’s two-bird total applies across the fall seasons: at most one long-bearded bird and one beardless or short-bearded bird, with a one-bird daily limit.",
+      "additionalRule": "Legal archery equipment and public-area restrictions are listed in the annual guide; all harvested turkeys must be logged and Telechecked.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Fall-Turkey-Regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Crossbow — Fall",
+      "dates": "Oct. 1–18 and Nov. 14–Dec. 31, 2026.",
+      "status": "Fall 2026 method-specific window",
+      "scopeAndExceptions": "The fall turkey permit’s two-bird total applies across shotgun, archery and crossbow seasons; no more than one bird per day and the beard/sex-class limits apply.",
+      "additionalRule": "Do not hunt within 600 feet of a baited site or for 30 days after bait removal, subject to the agricultural-practice exception.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Fall-Turkey-Regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Chase-Only / Dogs / Archery-Crossbow / Firearms — Zone 1",
+      "dates": "Chase-only: June 1–Aug. 31 and Sept. 9–30, 2026. Hunt with dogs: Oct. 19–23. Archery/crossbow: Oct. 24–26. Firearms: Dec. 12–14, 2026.",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Bear Zone 1 is Bell, Harlan, Letcher and McCreary counties. Bag limit is one bear per person per license year; no harvest quota. Bears under 75 pounds and females with cubs are protected.",
+      "additionalRule": "A bear permit is required in addition to a hunting license unless exempt. Bear harvest must be Telechecked by 8 p.m. Eastern the day of harvest, with a physical check arranged within 24 hours.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Bear-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Chase-Only / Dogs / Archery-Crossbow / Firearms — Zone 2",
+      "dates": "Chase-only: June 1–Aug. 31 and Sept. 9–30, 2026. Hunt with dogs: Oct. 19–23 and Oct. 29–Nov. 6. Archery/crossbow: Oct. 24–28. Firearms: Dec. 12–16, 2026.",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Bear Zone 2 contains the counties listed by KDFWR in its current bear-zone map. Bag limit is one bear per person per license year; there is no harvest quota. No bear under 75 pounds or female with cubs may be taken.",
+      "additionalRule": "Hunt-with-dogs and chase permits are separate from the annual hunting license; dog use and WMA closures vary by area. Check the live zone map and listed closures before hunting.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Bear-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Chase-Only / Dogs / Archery-Crossbow / Firearms — Zone 3",
+      "dates": "Chase-only: June 1–Aug. 31 and Sept. 9–30, 2026. Hunt with dogs: Oct. 19–23 and Oct. 29–Nov. 6. Archery/crossbow: Sept. 19–Oct. 2 and Oct. 24–28. Firearms: Dec. 12–16, 2026.",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Bear Zone 3 is Clinton and Wayne counties. Annual limit is one bear per person; no harvest quota. Do not take bears under 75 pounds or females with cubs.",
+      "additionalRule": "Chase-only is a no-harvest dog-training opportunity. Bear hunting and dog-use restrictions vary by public area; check current KDFWR notices.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Bear-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Oct. 26, Nov. 26–Dec. 6, and Dec. 19, 2026–Jan. 10, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Daily limit 15 and possession limit 45. Dove fields leased by the department from private landowners are open only Sept. 1 and Sept. 5–Oct. 26; public dove-field locations can change.",
+      "additionalRule": "Migratory-bird hunters must complete the HIP survey and carry the required Kentucky Migratory Bird/Waterfowl Permit; some managed fields have additional rules.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Teal and Wood Duck",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 19–23, 2026.",
+      "status": "2026 statewide waterfowl window",
+      "scopeAndExceptions": "Daily limit six teal and wood ducks combined, including no more than two wood ducks; possession limit 18, including no more than six wood ducks.",
+      "additionalRule": "HIP and Kentucky Migratory Bird/Waterfowl Permit are required; a federal duck stamp is required for waterfowl hunters age 16 and older.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks, Coots and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "Duck, coot and merganser seasons: Nov. 26–29, 2026, and Dec. 7, 2026–Jan. 31, 2027.",
+      "status": "2026–27 statewide waterfowl window",
+      "scopeAndExceptions": "Daily duck limit six with species sublimits; coot limit 15; merganser limit five, no more than two hooded. Possession is generally three times the daily bag. Scaup limit is one through Dec. 17 and two Dec. 18–Jan. 31.",
+      "additionalRule": "Youth-only dates are Nov. 21, 2026 and Feb. 13, 2027; military/veteran dates are Nov. 22, 2026 and Feb. 14, 2027. Federal duck stamp, state waterfowl permit and HIP rules apply.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Canada, Cackling, White-Fronted and Brant Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "September Canada goose: Western Zone Sept. 1–15, 2026; Eastern Zone Sept. 16–30, 2026. Regular season: Nov. 26, 2026–Feb. 15, 2027.",
+      "status": "Zone-specific 2026–27 waterfowl window",
+      "scopeAndExceptions": "September Canada goose limit is five daily, possession 15. Regular combined daily limit is five, with no more than three Canada geese, two white-fronted geese and one brant; possession is three times the daily bag.",
+      "additionalRule": "Hunters need HIP certification and the state migratory-bird permit; confirm species-specific limits before hunting.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Snow Goose and Ross’s Goose",
+      "method": "Migratory-Bird Methods / Light Goose Conservation Order",
+      "dates": "Regular season: Nov. 26, 2026–Feb. 15, 2027. Light Goose Conservation Order: Feb. 16–Mar. 31, 2027.",
+      "status": "2026–27 statewide waterfowl window",
+      "scopeAndExceptions": "Regular daily limit 20 and possession limit 60. The Conservation Order has no daily or possession limit, subject to its special method and reporting rules.",
+      "additionalRule": "Verify the current Conservation Order rules before using extended methods; state migratory-bird permit and HIP requirements apply.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Sandhill Crane",
+      "method": "Quota Permit / Migratory-Bird Methods",
+      "dates": "Dec. 7, 2026–Jan. 31, 2027.",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "Only drawn permit holders who pass the online crane identification exam may hunt. Daily bag is one crane for a single-tag permit or two for a permit with two tags; hunters may be drawn for up to three permits per season.",
+      "additionalRule": "The 2026 application period was Sept. 1–30 and has closed. Each harvested crane must be Telechecked on the day taken; a post-season survey is due within 14 days after season close.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Small-Game Methods / Dogs",
+      "dates": "Hunting: Aug. 15–Nov. 13 and Nov. 16, 2026–Feb. 28, 2027. Trapping: Nov. 16, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit six; possession limit 12. Trapping is allowed only during the open squirrel trapping season and requires a trapping license for persons age 12 and older unless exempt.",
+      "additionalRule": "Small-game harvest does not require Telecheck. Public-land schedules may differ from statewide dates.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Small-Game Methods / Dogs",
+      "dates": "Eastern Zone: Nov. 1–13 and Nov. 16, 2026–Jan. 31, 2027. Western Zone: Nov. 16, 2026–Feb. 10, 2027.",
+      "status": "Zone-specific 2026–27 small-game window",
+      "scopeAndExceptions": "Daily limit four and possession limit eight. The Rabbit/Quail Eastern Zone includes all counties not in the mapped Western Zone; check the current zone map and local WMA rules.",
+      "additionalRule": "Rabbit trapping is allowed only during the rabbit hunting season in that zone.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Northern Bobwhite Quail",
+      "method": "Small-Game Methods / Dogs",
+      "dates": "Eastern Zone: Nov. 1–13 and Nov. 16, 2026–Jan. 31, 2027. Western Zone: Nov. 16, 2026–Feb. 10, 2027.",
+      "status": "Zone-specific 2026–27 small-game window",
+      "scopeAndExceptions": "Daily limit eight and possession limit 16. Eastern and Western Rabbit/Quail zones are mapped in the annual guide; individual public properties may have narrower dates.",
+      "additionalRule": "Quail may not be trapped. Pheasant hunting is limited to quota hunts on designated WMAs.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ruffed Grouse",
+      "method": "Small-Game Methods / Dogs",
+      "dates": "Grouse Zone only: Nov. 1–13 and Nov. 16, 2026–Feb. 28, 2027. Falconry season: Sept. 1, 2026–Mar. 30, 2027.",
+      "status": "Zone-specific 2026–27 small-game window",
+      "scopeAndExceptions": "Daily limit four and possession limit eight. The Grouse Zone covers only the shaded counties in the annual guide; a special December opportunity applies on specified public lands except during quota deer hunts.",
+      "additionalRule": "Public-area season dates may be shorter than the statewide Grouse Zone season.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Raccoon and Opossum",
+      "method": "Furbearer Hunting / Dogs",
+      "dates": "Hunting: Oct. 1, 2026–Feb. 28, 2027, day or night subject to exceptions. Trapping: Nov. 16, 2026–Feb. 28, 2027; water sets may run through Mar. 31, 2027.",
+      "status": "2026–27 furbearer window",
+      "scopeAndExceptions": "No bag limit for raccoon or opossum. Dogs may be trained year-round, but animals may be harvested only in an open season; restrictions apply on WMAs and during deer/firearm seasons.",
+      "additionalRule": "Trapping license requirements apply. Check the guide for public-land restrictions and the water-set definition.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Bobcat",
+      "method": "Furbearer Hunting / Trapping",
+      "dates": "Daylight hunting: Nov. 21, 2026–Feb. 28, 2027. Restricted night hunting: Dec. 1, 2026–Feb. 28, 2027. Trapping: Nov. 16, 2026–Feb. 28, 2027; water sets through Mar. 31, 2027.",
+      "status": "2026–27 furbearer window",
+      "scopeAndExceptions": "Season limit 10 bobcats, no more than three by firearm and no more than one taken after daylight hours. Bobcat hunters need a bobcat permit and must Telecheck harvest by midnight on the day recovered.",
+      "additionalRule": "Night hunting is prohibited where deer or elk firearm seasons are open and on numerous named public lands; legal equipment differs between private and public land.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Beaver",
+      "method": "Furbearer Hunting / Trapping",
+      "dates": "Hunting: Nov. 16, 2026–Feb. 28, 2027. Restricted night hunting on private land: Dec. 1, 2026–Feb. 28, 2027. Trapping: Nov. 16, 2026–Feb. 28, 2027; water sets through Mar. 31, 2027.",
+      "status": "2026–27 furbearer window",
+      "scopeAndExceptions": "No season bag limit is listed. Night hunting is private-land only, subject to equipment rules, a ban in areas with open deer/elk firearm seasons and other restrictions; public lands are closed to night beaver hunting.",
+      "additionalRule": "The 2026 guide addendum expanded water-set trapping through Mar. 31, 2027. Check KDFWR’s current furbearer rules for set definitions and public-land limitations.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident base hunting licenses",
+      "fact": "Unless license-exempt, hunters must carry a valid Kentucky Hunting License. Residents and nonresidents have different license products; nonresidents may use annual, 1-day or 7-day hunting licenses for many game types, while some species such as turkey require an annual license. Youth under 12 are generally license- and permit-exempt, subject to season rules.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Deer zone permits and bag limits",
+      "fact": "A statewide or youth deer permit generally allows up to four deer, subject to the county’s zone limit; one antlered deer is the statewide maximum. Zone 1 allows unlimited antlerless deer with required permits; Zones 2 and 3 allow up to four, with Zone 3 limiting firearm/air-gun antlerless deer to one; Zone 4 allows up to two with one antlerless and has method/date restrictions.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Deer.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Elk draw and out-of-zone permits",
+      "fact": "Residents and nonresidents may apply for one of the elk quota permit types; only drawn hunters may buy the required Elk Permit and hunt the assigned unit. A valid annual hunting license is also required unless exempt. An Out-of-Zone Elk Permit is required for any elk hunt outside the 16-county Elk Zone.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/pages/elk-hunting-regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Turkey, bear and migratory-bird permits",
+      "fact": "Adult turkey hunters need a valid hunting license and the appropriate spring or fall turkey permit; short-term licenses are not valid for turkey hunting. Bear hunting requires an annual hunting license plus the applicable bear permit unless exempt. Migratory-bird hunters need HIP and a Kentucky Migratory Bird/Waterfowl Permit; waterfowl hunters age 16 and older also need a Federal Duck Stamp.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education cutoff and apprentice exemption",
+      "fact": "Anyone born on or after Jan. 1, 1975 must carry proof of hunter education or a hunter-education exemption permit while hunting. A first-time apprentice may receive a one-time temporary exemption valid for up to one year, but must hunt with a licensed adult at least 18 who meets the education requirement and can take immediate control of the firearm or bow. Children under 12 are education-exempt but need qualified adult supervision.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/General-Information.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Harvest log, mandatory Telecheck and carcass tags",
+      "fact": "Hunters, including license-exempt hunters, must log deer, elk, turkey, bear, bobcat and otter before moving the carcass. Deer, elk, turkey, bobcat, otter and sandhill crane must be Telechecked by midnight on the day taken and before processing; bears must be checked by 8 p.m. Eastern that day and physically checked within 24 hours. Attach a handmade carcass tag when transferring an animal to another person or processor.",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Recording%2c-Checking%2c-Tagging-and-Transporting.aspx",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2027 Kentucky elk quota drawing",
+      "dateOrStatus": "The official KDFWR page lists applications open Aug. 1, 2026–Apr. 30, 2027. The application window is open as of Dec. 7, 2026; check the agency page for current permit options and the next season’s published dates.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://fw.ky.gov/Hunt/pages/elk-hunting-regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Deer, pheasant, waterfowl and sandhill crane quota hunts",
+      "dateOrStatus": "The 2026 application window was Sept. 1–30, 2026 and is closed. Applicants may apply for multiple species and areas through the quota-hunt system; public-property options and rules vary.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Dove quota hunts",
+      "dateOrStatus": "The 2026 application window was Aug. 3–21, 2026 and is closed. Check KDFWR’s quota-hunt page for next season’s window and current managed-field locations.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 hunting and trapping guide",
+      "title": "2026–27 Kentucky Hunting and Trapping Guide (updated November 2026)",
+      "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Deer seasons and zone limits",
+      "title": "Kentucky Deer Hunting",
+      "url": "https://fw.ky.gov/Hunt/Pages/Deer.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Elk seasons and quota draw",
+      "title": "Elk Hunting Regulations",
+      "url": "https://fw.ky.gov/Hunt/pages/elk-hunting-regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Turkey seasons and methods",
+      "title": "Fall Turkey Hunting Regulations",
+      "url": "https://fw.ky.gov/Hunt/Pages/Fall-Turkey-Regs.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Waterfowl and migratory birds",
+      "title": "Kentucky Waterfowl Hunting Seasons and Regulations",
+      "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Licenses, hunter education and harvest reporting",
+      "title": "Recording, Checking, Tagging and Transporting",
+      "url": "https://fw.ky.gov/Hunt/Pages/Recording%2c-Checking%2c-Tagging-and-Transporting.aspx",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "The official spring turkey page and 2026 spring guide list April 2026 dates only. KDFWR had not published spring 2027 season dates in the official materials checked by Dec. 7, 2026; use the next spring guide before planning those dates.",
+    "Kentucky revised deer-zone classifications in 2026 for 30 counties. Confirm each county’s current Zone 1–4 assignment, county-specific CWD restrictions and mapped public-land rules in the latest guide before hunting.",
+    "Elk draw applicants must recheck current application details, permit totals, 2027 hunt dates and unit assignments; the agency page’s season table may not yet reflect every upcoming draw-year detail.",
+    "WMA and other public-land schedules, quota-hunt dates, dove-field access, temporary closures and local methods may differ from statewide seasons and can change during the year; check the current property listing before hunting."
+  ],
+  "gear": []
+}
