@@ -1,0 +1,330 @@
+{
+  "slug": "montana",
+  "name": "Montana",
+  "sortOrder": 10,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "Montana 2026 hunting seasons: deer and elk by Hunting District, bear, lion and wolf quotas, turkey, upland birds, waterfowl, licenses and draw dates.",
+  "homepageSummary": "Montana’s 2026 hunting calendar combines statewide reference dates with Hunting District, management-unit, flyway and license-specific rules for deer, elk, bear, predators and birds.",
+  "intro": "Montana’s 2026–27 reference calendar is only a starting point: the legal opportunity can change by numbered Hunting District, limited permit, Bear Management Unit or Lion Management Unit. General and special-draw licenses are separate, and quota closures can shorten a season after it opens.",
+  "zoneNote": "Montana uses Hunting Districts (HDs) for deer and elk, with general licenses valid only where and for the sex or species listed in the current district table; special permits add a specified opportunity but do not automatically authorize another animal. Black bear dates and closures depend on Bear Management Units (BMUs), mountain lion harvest subquotas on Lion Management Units (LMUs), and wolf quotas on FWP regions plus WMUs 313 and 316. Waterfowl seasons split between Pacific and Central Flyways, with Central Flyway Zones 1 and 2. Conservation License and Base Hunting License prerequisites apply as specified by the license and species regulations.",
+  "agency": {
+    "name": "Montana Fish, Wildlife & Parks",
+    "url": "https://fwp.mt.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Mule Deer",
+      "method": "Archery / General Firearms / Muzzleloader",
+      "dates": "2026 statewide reference dates: archery Sept. 5–Oct. 18; general Oct. 24–Nov. 29; heritage muzzleloader Dec. 12–20. Youth deer-only hunt Oct. 15–16. Shoulder seasons vary by HD, generally Aug. 15, 2026–Feb. 15, 2027.",
+      "status": "HD-specific 2026–27 window",
+      "scopeAndExceptions": "These are reference dates, not a blanket statewide authorization. Check the HD table for open species, sex, license validity, shoulder-season dates and local weapon restrictions. A deer permit is used with a valid general deer license and does not authorize an additional deer.",
+      "additionalRule": "Backcountry HDs 150, 280 and 316 have a Sept. 15–Nov. 29 general backcountry season; HD 316 has no archery-only season.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / General Firearms / Muzzleloader",
+      "dates": "2026 statewide reference dates: archery Sept. 5–Oct. 18; general Oct. 24–Nov. 29; heritage muzzleloader Dec. 12–20. Youth deer-only hunt Oct. 15–16. Shoulder seasons vary by HD, generally Aug. 15, 2026–Feb. 15, 2027.",
+      "status": "HD-specific 2026–27 window",
+      "scopeAndExceptions": "Check the individual HD table to confirm whitetail opportunity, legal sex, weapon restrictions and whether a special permit or B license is required. The general deer license and any district permit together define the authorized harvest; permits are not an extra animal.",
+      "additionalRule": "The Gallatin Special Management Area is closed to deer hunting except elk hunting by special permit as specifically provided in the 2026 regulations.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Deer",
+      "method": "Special Permit / B License",
+      "dates": "2026 special deer permits were due in the April 1 drawing; Deer B license drawings were due June 1. Individual permit and B-license seasons are HD- and opportunity-specific.",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "A deer permit must accompany a valid General Deer License and does not add an extra deer. Deer B licenses are antlerless and apply only in the listed district and time period; check the current HD table and license result.",
+      "additionalRule": "The 2026 drawing deadlines have passed; FWP’s next-cycle dates should be checked before applying.",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery / General Firearms / Muzzleloader",
+      "dates": "2026 statewide reference dates: archery Sept. 5–Oct. 18; general Oct. 24–Nov. 29; heritage muzzleloader Dec. 12–20. Shoulder seasons vary by HD, generally Aug. 15, 2026–Feb. 15, 2027.",
+      "status": "HD-specific 2026–27 window",
+      "scopeAndExceptions": "The HD table determines whether the general elk license is valid, the legal sex or antler class, and whether a special permit or Elk B license is needed. An elk permit is used with a valid General Elk License and does not authorize an additional elk.",
+      "additionalRule": "Backcountry HDs 150, 280 and 316 have a Sept. 15–Nov. 29 general backcountry season; HD 316 has no archery-only season.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Elk",
+      "method": "Special Permit / B License",
+      "dates": "2026 elk permits were due in the April 1 drawing; Elk B license drawings were due June 1. The valid hunt dates and sex class are stated for each permit and HD.",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Special-permit elk opportunities are district-specific. Elk B licenses are antlerless and time- and district-specific; do not treat a permit as an additional animal beyond the underlying license.",
+      "additionalRule": "The 2026 drawing deadlines have passed; verify FWP’s next application schedule before applying.",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / General / Permit Where Required",
+      "dates": "2026 spring season: Apr. 15–May 31 or June 15, depending on BMU. Archery-only Sept. 5–14, 2026; general fall Sept. 15–Nov. 29, 2026.",
+      "status": "BMU-specific 2026 window",
+      "scopeAndExceptions": "Black bear seasons, permit areas, female subquotas and weapon limits vary by BMU. A hunter may take one black bear under the annual license; some BMUs can close on notice as quotas are met or approached.",
+      "additionalRule": "The free Black Bear Identification Test must be passed before purchasing a bear license. Grizzly bears may not be hunted.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-black-bear-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mountain Lion",
+      "method": "Archery Without Dogs / General Without Dogs / Winter",
+      "dates": "Archery without dogs Sept. 5–Oct. 18, 2026; fall without dogs Oct. 24–Nov. 29, 2026; winter Dec. 1, 2026–May 25, 2027. Special dates apply to LMU 150 and part of LMU 280.",
+      "status": "LMU-specific 2026–27 window",
+      "scopeAndExceptions": "Seasons, female subquotas and overall quotas vary by LMU. When a quota is reached or expected to be reached, that LMU opportunity closes after 24 hours’ notice, no later than May 25, 2027.",
+      "additionalRule": "Mountain lion harvest must be reported within 12 hours; the unfrozen hide and skull must be presented to FWP within 10 days for inspection, tooth collection and tagging.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-lion-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wolf",
+      "method": "Archery / General Hunting / Trapping",
+      "dates": "Archery Sept. 5–14, 2026; general hunting Sept. 15, 2026–Mar. 15, 2027. Trapping is Jan. 1–Feb. 15, 2027 within the federal-court scope, and Nov. 30, 2026–Mar. 15, 2027 outside that scope, subject to the injunction’s area details.",
+      "status": "Region- and court-scope 2026–27 window",
+      "scopeAndExceptions": "Hunting quotas: Region 1 131, Region 2 92, Region 3 33, WMU 313 one, WMU 316 one, Region 4 28, Region 5 six, Region 6 four and Region 7 four. A hunter may take up to 10 wolves per season, except five by hunting in Region 3; a trapper may take up to 10 on one license.",
+      "additionalRule": "Harvest must be reported within 24 hours and the hide and skull presented for inspection and tagging within 10 days. Quota closures take effect on 24 hours’ notice and no later than Mar. 15, 2027.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-wolf-and-furbearer-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery",
+      "dates": "Spring 2026: Apr. 15–May 31, or Apr. 25–May 31 for nonresidents hunting public land or private land enrolled in an access program. Fall 2026: Sept. 1, 2026–Jan. 1, 2027; nonresident public/access-program dates begin Sept. 11.",
+      "status": "Spring 2026 and fall 2026–27 windows",
+      "scopeAndExceptions": "Spring is male turkey only and shotgun or archery equipment only. Fall season is either-sex; region-specific turkey licenses define valid counties and sex class, with additional permits available in some regions.",
+      "additionalRule": "2027 spring dates were not posted in the 2026 regulations as of Dec. 7, 2026; check the next upland-game regulations when issued.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "Pacific Flyway: Oct. 3–Dec. 27, 2026, and Dec. 28, 2026–Jan. 15, 2027. Central Flyway Zone 1: Oct. 3, 2026–Jan. 7, 2027. Zone 2: Oct. 3–11 and Oct. 24, 2026–Jan. 19, 2027.",
+      "status": "Flyway- and zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily limit seven ducks/mergansers in the Pacific Flyway and six in the Central Flyway, with species and sex caps. Pacific scaup closes Dec. 27; Central Zone 2 has a split season and its own sublimits.",
+      "additionalRule": "Youth waterfowl days are Sept. 26–27, 2026; waterfowl license and federal stamp requirements apply.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "Pacific Flyway: Oct. 3, 2026–Jan. 15, 2027. Central Flyway Zone 1: Oct. 3, 2026–Jan. 15, 2027. Zone 2: Oct. 3–11 and Oct. 24, 2026–Jan. 27, 2027.",
+      "status": "Flyway- and zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily limit is 20 white geese (Snow, Blue and Ross’s) and five dark geese (all other geese), with possession limits generally three times the daily bag. Check flyway-zone dates and any species-specific restrictions.",
+      "additionalRule": "Youth waterfowl days are Sept. 26–27, 2026. Migratory-bird licensing and federal rules apply.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Oct. 30, 2026.",
+      "status": "2026 statewide migratory-bird window",
+      "scopeAndExceptions": "Statewide season dates; consult the official migratory-bird regulation for daily and possession limits and shooting-hour rules.",
+      "additionalRule": "It is unlawful to shoot mourning doves resting on utility lines or fixtures adjacent to those lines.",
+      "sourceUrl": "https://fwp.mt.gov/hunt/seasons",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Common Snipe",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Dec. 16, 2026.",
+      "status": "2026 statewide migratory-bird window",
+      "scopeAndExceptions": "Statewide season; daily limit eight and possession limit 24.",
+      "additionalRule": "Montana’s official migratory-bird regulations set legal shooting hours and ammunition requirements.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Sandhill Crane",
+      "method": "Special Drawing License / Free Permit Where Offered",
+      "dates": "Special-license crane seasons run Sept. 1–Oct. 30, 2026 in the listed drawing areas; selected Central Flyway areas have free over-the-counter permits.",
+      "status": "Permit / limited-area hunt",
+      "scopeAndExceptions": "Special-license areas have limited quotas and are valid only in the specific counties or boundary described in the regulation. The listed permit authorizes up to two cranes; other areas use the free permit and its local rules.",
+      "additionalRule": "The 2026 application deadline was June 1; applicants needed current Conservation, Base Hunting and Montana Migratory Bird licenses.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Swan",
+      "method": "Special License",
+      "dates": "Central Flyway: Oct. 4, 2026–Jan. 8, 2027. Pacific Flyway: Oct. 11–Dec. 5, 2026; special license required.",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "Swan licenses are limited-draw opportunities and valid only in the flyway and area specified. A harvest requires the federal swan bill-measurement reporting card; check the season-specific license and quota.",
+      "additionalRule": "The 2026 application deadline was June 1 and has passed; surplus Central Flyway licenses were scheduled to be available beginning June 15, subject to availability.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Sage Grouse",
+      "method": "Upland-Bird Methods",
+      "dates": "Sept. 1–30, 2026.",
+      "status": "2026 statewide upland window",
+      "scopeAndExceptions": "Season is closed west of the Continental Divide. Daily limit two and possession limit four; a free supplemental permit is required.",
+      "additionalRule": "Check the current FWP district and permit information before hunting; upland shooting hours apply.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mountain Grouse",
+      "method": "Shotgun / Bow / Crossbow / Qualifying Air Rifle",
+      "dates": "Sept. 1, 2026–Jan. 1, 2027.",
+      "status": "2026–27 statewide upland window",
+      "scopeAndExceptions": "Blue, ruffed and Franklin’s grouse; daily aggregate limit three, possession limit 12. Legal equipment is restricted to the methods and qualifying air-rifle standards in the regulation.",
+      "additionalRule": "Check Game Land and access-area rules before hunting public or enrolled private land.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Bow",
+      "dates": "General season: Oct. 10, 2026–Jan. 1, 2027. Nonresidents hunting public or access-program lands: Oct. 20, 2026–Jan. 1, 2027. Youth-only hunt: Sept. 19–20, 2026.",
+      "status": "2026–27 statewide upland window",
+      "scopeAndExceptions": "Daily limit three cock pheasants; possession limit nine. Nonresident public-land and access-program opening dates are delayed; youth must be accompanied by a nonhunting adult at least 18.",
+      "additionalRule": "Mentors for Apprentice Hunters must be at least 21 years old.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Partridge",
+      "method": "Shotgun / Bow",
+      "dates": "Sept. 1, 2026–Jan. 1, 2027; in the specified portion of Carbon County, Sept. 1, 2026–Jan. 10, 2027.",
+      "status": "Zone-specific 2026–27 upland window",
+      "scopeAndExceptions": "Hungarian and chukar partridge; daily aggregate limit eight and possession limit 32. The Carbon County extension is limited to the described area.",
+      "additionalRule": "Only the listed shotgun and bow methods are legal under the 2026 upland regulations.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Beaver, Bobcat and Other Furbearers",
+      "method": "Trapping",
+      "dates": "Beaver: Districts 1–3, Nov. 1, 2026–Apr. 15, 2027; Districts 4–7, Sept. 1, 2026–May 31, 2027. Bobcat: Districts 1–3, Dec. 1, 2026–Feb. 15, 2027; Districts 4–7, Dec. 1, 2026–Mar. 1, 2027. Marten and fisher, where open: Dec. 1, 2026–Feb. 15, 2027.",
+      "status": "Trapping-district 2026–27 window",
+      "scopeAndExceptions": "Dates differ by trapping district and some seasons may close early when quotas are reached. Lynx and wolverine are closed seasons; check the 2026 wolf and furbearer regulation for species- and district-specific limits.",
+      "additionalRule": "Nonresident trapping license and education rules apply; wolf trapping dates are separately affected by the federal court order described in the wolf regulation.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-wolf-and-furbearer-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Conservation License and base hunting prerequisites",
+      "fact": "Everyone age 12 and older needs a Montana Conservation License to access most state lands, including WMAs and fishing access sites. Hunting-specific license combinations and species regulations may also require a Base Hunting License and Aquatic Invasive Species Prevention Pass; verify the current-year prerequisites for each license.",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/conservation-license",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Resident and nonresident deer/elk licenses",
+      "fact": "Hunters must hold the appropriate current-year general deer or elk license for the species, district and legal sex or antler class. A special permit is an additional district opportunity used with the corresponding general license; Deer B and Elk B licenses are antlerless, district- and time-specific privileges.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Species licenses and quota permits",
+      "fact": "Black bear requires a valid bear license and passing FWP’s free Black Bear Identification Test; limited bear permits are drawing-only and must be used with the bear license. Mountain lion, wolf, swan and sandhill crane opportunities also have species-specific license, permit, quota or area conditions.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-black-bear-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Migratory-bird licenses and stamps",
+      "fact": "Migratory-bird hunters need the current Montana Migratory Bird License and other required hunting licenses. Swan and sandhill crane applicants must also hold the current Conservation and Base Hunting licenses; waterfowl hunters age 16 or older need the Federal Migratory Bird Hunting and Conservation Stamp.",
+      "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education cutoff and Apprentice Hunter option",
+      "fact": "Hunters born after Jan. 1, 1985 generally need hunter education to purchase a hunting license. The Apprentice Hunter program is available from age 10 for up to two license years with a qualified mentor at least 21 who remains within sight and direct voice contact; apprentices cannot enter limited-quota draws or obtain black bear, mountain lion or wolf licenses.",
+      "sourceUrl": "https://fwp.mt.gov/hunt/education/apprentice-hunter",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Mandatory harvest reporting and biological inspection",
+      "fact": "Successful black bear hunters must report within 48 hours; mountain lion kills within 12 hours; wolf kills within 24 hours. Mountain lion and wolf hides/skulls must be presented to FWP for inspection and tagging within 10 days, and additional bear-tooth submission rules vary by region.",
+      "sourceUrl": "https://fwp.mt.gov/hunt/regulations",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Deer and elk special permits and black bear permit drawing",
+      "dateOrStatus": "The 2026 deadline was Apr. 1, 2026, at 11:45 p.m. MST; applications are closed. Check FWP for next-cycle dates.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Deer B and Elk B license drawings",
+      "dateOrStatus": "The 2026 application deadline was June 1, 2026, at 11:45 p.m. MST; applications are closed. Over-the-counter availability, if any, is opportunity-specific.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Swan and sandhill crane special-license drawings",
+      "dateOrStatus": "The 2026 application deadline was June 1, 2026, at 11:45 p.m. MST. The next application window has not been confirmed in the 2026 season materials.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Mountain lion limited-license drawing",
+      "dateOrStatus": "The 2026 deadline was July 22, 2026, at 11:45 p.m. MST; the drawing window is closed. Check FWP for the next annual schedule.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 hunting regulations index",
+      "title": "Montana FWP Hunt Regulations",
+      "url": "https://fwp.mt.gov/hunt/regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Deer and elk regulations",
+      "title": "2026 Deer, Elk and Antelope Regulations",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Bear regulations",
+      "title": "2026 Black Bear Regulations",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-black-bear-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Mountain lion regulations",
+      "title": "2026 Mountain Lion Regulations",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-lion-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Wolf and furbearer regulations",
+      "title": "2026 Wolf and Furbearer Regulations",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-wolf-and-furbearer-final-for-web.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Migratory birds and upland game",
+      "title": "Montana FWP 2026 Migratory Bird and Upland Game Bird Regulations",
+      "url": "https://fwp.mt.gov/hunt/regulations",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "The 2026 FWP regulations cover seasons through Feb. 28, 2027, but spring 2027 turkey, bear and other spring-season dates were not published in the 2026 booklets checked; revisit when FWP issues the next annual regulations.",
+    "Deer and elk dates, species/sex opportunities, special permits, B-license quotas and shoulder-season windows depend on the individual HD table; statewide reference dates do not authorize hunting in every district.",
+    "Black bear BMU and mountain lion LMU quotas, wolf regional quotas, and other harvest closures can change during the season. Check FWP’s live quota/closure notices before hunting.",
+    "Wolf trapping dates depend on the geographic scope of the federal court order. Confirm the applicable boundary and any later court or FWP notice before trapping."
+  ],
+  "gear": []
+}
