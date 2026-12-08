@@ -4,18 +4,29 @@ import { slugifySpecies } from '../utils/formatters';
 
 const stateModules = import.meta.glob('../data/states/*.json', { eager: true, import: 'default' });
 const states = Object.values(stateModules).map((item: any) => item).sort((a: any, b: any) => a.sortOrder - b.sortOrder);
-const reviewedOn = states.map((state: any) => state.verifiedOn).sort().at(-1) || '2026-11-26';
+const reviewedOn = states.map((state: any) => state.verifiedOn).sort().at(-1) || '2026-12-08';
 const totalSpeciesPages = states.reduce((acc: number, s: any) => acc + new Set((s.seasonFacts || []).map((f: any) => f.species)).size, 0);
 
 const STATE_ABBR: Record<string, string> = {
+  alabama: 'AL',
+  arkansas: 'AR',
   colorado: 'CO',
   georgia: 'GA',
+  idaho: 'ID',
+  kentucky: 'KY',
   michigan: 'MI',
+  minnesota: 'MN',
+  missouri: 'MO',
+  montana: 'MT',
+  'new-york': 'NY',
+  'north-carolina': 'NC',
   ohio: 'OH',
   pennsylvania: 'PA',
   'south-carolina': 'SC',
+  tennessee: 'TN',
   texas: 'TX',
-  wisconsin: 'WI'
+  wisconsin: 'WI',
+  wyoming: 'WY'
 };
 
 const title = 'Field Season HQ | 2026–2027 State Hunting Season Dates & Rules';
