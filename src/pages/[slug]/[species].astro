@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import FieldGraphics, { getSpeciesGraphicVariant } from '../../components/FieldGraphics.astro';
 import { GEAR_CATALOG } from '../../data/gearCatalog';
 import { slugifySpecies, formatEvergreenStatus } from '../../utils/formatters';
 
@@ -29,6 +30,7 @@ const description = `Official ${state.name} ${speciesName.toLowerCase()} hunting
 const speciesFacts = (state.seasonFacts || []).filter((f: any) => f.species === speciesName);
 const allSpecies = [...new Set((state.seasonFacts || []).map((f: any) => f.species))] as string[];
 const siblingSpecies = allSpecies.filter((sp) => sp !== speciesName);
+const graphicVariant = getSpeciesGraphicVariant(speciesName);
 
 const spLower = speciesName.toLowerCase();
 const matchedGear = GEAR_CATALOG.filter((item) => {
@@ -67,38 +69,47 @@ const webPageSchema = {
 ---
 <BaseLayout title={title} description={description} canonical={canonical} structuredData={[breadcrumbSchema, webPageSchema]}>
   <section class="state-hero">
-    <div class="container">
-      <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="/">Home</a></li>
-          <li><a href={`/${state.slug}/`}>{state.name}</a></li>
-          <li aria-current="page">{speciesName}</li>
-        </ol>
-      </nav>
-      <span class="eyebrow">{state.name} · {state.year || '2026–27'} season</span>
-      <h1>{state.name} {speciesName} Season Dates 2026–2027</h1>
-      <p>Verified {state.name} {speciesName.toLowerCase()} season windows, legal hunting methods, zone exceptions, and direct {state.agency.name} regulatory citations.</p>
-      <div class="state-meta">
-        <span>Official agency: <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a></span>
-        <span>Last verified: <time datetime={state.verifiedOn}>{state.verifiedOn}</time></span>
+    <div class="container state-hero-grid">
+      <div>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href={`/${state.slug}/`}>{state.name}</a></li>
+            <li aria-current="page">{speciesName}</li>
+          </ol>
+        </nav>
+        <span class="eyebrow">{state.name} · {state.year || '2026–27'} Species Dossier</span>
+        <h1>{state.name} {speciesName} Season Dates 2026–2027</h1>
+        <p>Verified {state.name} {speciesName.toLowerCase()} season windows, legal hunting methods, zone exceptions, and direct {state.agency.name} regulatory citations.</p>
+        <div class="state-meta">
+          <span>Agency: <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a></span>
+          <span>Verified: <time datetime={state.verifiedOn}>{state.verifiedOn}</time></span>
+        </div>
+        <nav class="quick-links" aria-label="On this page">
+          <a href="#dates">Season dates</a>
+          <a href="#gear">{speciesName} gear</a>
+          <a href="#rules">License &amp; rules</a>
+          <a href={`/${state.slug}/`}>All {state.name} seasons</a>
+        </nav>
       </div>
-      <nav class="quick-links" aria-label="On this page">
-        <a href="#dates">Season dates</a>
-        <a href="#gear">{speciesName} gear</a>
-        <a href="#rules">License &amp; rules</a>
-        <a href={`/${state.slug}/`}>All {state.name} seasons</a>
-      </nav>
+      <div class="hero-engraving-card" aria-hidden="true">
+        <FieldGraphics variant={graphicVariant} class="hero-engraving-svg" />
+        <span class="hero-engraving-caption">{speciesName}</span>
+      </div>
     </div>
   </section>
 
   <section class="container content-section" id="dates">
-    <span class="section-kicker">2026–27 schedule</span>
+    <span class="section-kicker">2026–27 Schedule</span>
     <h2>{state.name} {speciesName} seasons by method</h2>
     <p class="lead">Confirm exact unit boundaries, tag quotas, and shooting hours in the linked {state.agency.name} source before heading into the field.</p>
 
     <section class="species-block" aria-label={`${speciesName} season dates`}>
       <div class="species-header">
-        <h3>{speciesName}</h3>
+        <div class="species-title-wrap">
+          <FieldGraphics variant={graphicVariant} class="species-mini-engraving" />
+          <h3>{speciesName}</h3>
+        </div>
         <span class="scroll-hint" aria-hidden="true">Swipe table →</span>
       </div>
       <div class="table-wrap" role="region" aria-label={`${speciesName} season table; scroll horizontally on small screens`} tabindex="0">
