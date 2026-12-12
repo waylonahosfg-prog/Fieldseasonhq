@@ -51,6 +51,7 @@ a:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
 }
 .skip-link:focus { left: 1rem; top: 1rem; }
 .container { width: min(1140px, calc(100% - 2rem)); margin: 0 auto; }
+.small { font-size: 0.82rem; color: var(--muted); }
 
 /* Top Regulatory Ribbon */
 .utility-ribbon {
@@ -599,6 +600,53 @@ a:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
 }
 .season-table td:nth-child(3) { width: 17%; }
 .source-link { font-weight: 700; white-space: nowrap; }
+
+/* Species Fieldcraft & Biology Dossier */
+.fieldcraft-grid,
+.fieldcraft-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.35rem;
+}
+.fieldcraft-card,
+.fieldcraft-panel {
+  background: var(--cream);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--pine);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.35rem;
+  box-shadow: var(--shadow);
+}
+.fieldcraft-card-accent {
+  border-top-color: var(--blaze);
+  background: var(--canvas-deep);
+}
+.fieldcraft-card h3,
+.fieldcraft-panel h3 {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  margin: 0 0 0.55rem;
+  font-size: 1.18rem;
+  color: var(--pine);
+}
+.fieldcraft-card p {
+  margin: 0;
+  color: var(--slate);
+  font-size: 0.95rem;
+}
+.fieldcraft-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  color: var(--slate);
+  font-size: 0.94rem;
+}
+.fieldcraft-list li::marker {
+  color: var(--blaze);
+  font-weight: 700;
+}
 
 /* Inline Field Checklist & Gear Cards */
 .inline-gear-box {
