@@ -85,7 +85,7 @@ const websiteSchema = {
         <h1>Verified Hunting Season Dates &amp; Field Basics by State</h1>
         <p>Source-cited 2026–2027 season windows, legal methods, licensing steps, hunter education thresholds, and draw deadlines—linked directly to official state wildlife agency booklets.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#states">Browse State Dossiers</a>
+          <a class="btn btn-primary" href="#states">Browse Live State Dossiers ({states.length})</a>
           <a class="btn btn-secondary" href="/about/">Verification Standards</a>
         </div>
       </div>
@@ -95,7 +95,7 @@ const websiteSchema = {
           <span class="stamp-pill">AGENCY VERIFIED</span>
         </div>
         <ul>
-          <li><span>Jurisdictions indexed</span><strong>{states.length} States Active</strong></li>
+          <li><span>Jurisdictions live</span><strong>{states.length} States Published</strong></li>
           <li><span>Dedicated species guides</span><strong>{totalSpeciesPages}+ Pages</strong></li>
           <li><span>Regulatory cycle</span><strong>2026–2027</strong></li>
           <li><span>Primary sources</span><strong>Official .GOV Links</strong></li>
@@ -108,9 +108,9 @@ const websiteSchema = {
   <section class="section" id="states">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Select Jurisdiction</span>
+        <span class="section-kicker">Published Jurisdictions ({states.length} Live)</span>
         <h2>2026–2027 State Hunting Season Dossiers</h2>
-        <p>Open any state dossier for complete method-by-method species tables, licensing portals, draw deadlines, and field gear checklists.</p>
+        <p>Every state listed below has been manually verified against its 2026–2027 wildlife agency regulations. Open any dossier for method-by-method species tables, licensing portals, draw deadlines, and field gear checklists.</p>
       </div>
       <div class="state-grid">
         {states.map((state: any) => {
@@ -141,6 +141,12 @@ const websiteSchema = {
           );
         })}
       </div>
+
+      <aside class="callout" style="margin-top: 2rem;" aria-label="Coverage expansion schedule">
+        <span class="section-kicker" style="margin-bottom: 0.25rem;">Active Expansion · 2026–2027 Rollout</span>
+        <h2>More States &amp; U.S. Territories Adding Weekly</h2>
+        <p>We verify each jurisdiction line-by-line against primary wildlife agency publications before publishing—so you only see states with confirmed 2026–2027 regulations. New batches are added every few days until all <strong>50 U.S. states</strong> plus <strong>Puerto Rico, Guam, and U.S. territories</strong> are live.</p>
+      </aside>
     </div>
   </section>
 
