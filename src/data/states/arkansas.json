@@ -1,0 +1,381 @@
+{
+  "slug": "arkansas",
+  "name": "Arkansas",
+  "sortOrder": 15,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "Arkansas 2026 hunting seasons: Deer Zones 1–17, antler rules, mandatory game checks, WMA permits, turkey, bear, elk, alligator and small-game dates.",
+  "homepageSummary": "Arkansas Deer Zones 1–17 shape 2026–27 dates, limits, CWD rules and WMA permit hunts.",
+  "intro": "Arkansas’s 2026–27 hunting calendar follows numbered deer zones, with different firearm dates, antlerless limits and dog rules from one zone to the next. A separate CWD overlay affects antler standards and carcass movement, deer must be checked, and many public-land hunts require a drawn WMA permit.",
+  "zoneNote": "Private-land deer rules are published for Zones 1–17, including 4A, 5A and 16A; the season table sets different alternative-firearms and modern-gun dates, bag allocations and dog periods by zone. The three-point rule applies in many zones, while Zones 16, 16A and 17 use the 15-inch inside-spread or 18-inch main-beam standard. CWD counties create a separate overlay, and WMA dates, limits and permits may be narrower than the private-land zone rules.",
+  "agency": {
+    "name": "Arkansas Game and Fish Commission",
+    "url": "https://www.agfc.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 1: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026. Youth modern gun dates for all zones are Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 1 limit: four deer total, no more than two antlered bucks; up to two antlered deer by archery, alternative firearms or modern gun, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. No dogs and no antler-point restriction; button bucks count as antlerless. CWD rules apply where designated.",
+      "additionalRule": "WMA rules may set different dates, limits or permit requirements.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 2: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 2 limit: four deer total, no more than two antlered bucks; two antlerless deer by archery and one antlerless deer during either alternative firearms or the first two days of modern gun. A youth may take one antlerless deer with a firearm during a youth modern-gun hunt. No dogs or antler-point restriction; CWD rules apply where designated.",
+      "additionalRule": "WMA rules may set different dates, limits or permit requirements.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 3: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 3 limit: four deer total, no more than two antlered bucks; up to two antlered deer by any legal method, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. No dogs. Outside the CWD Management Zone, a legal buck must be a button buck or have at least three points on one side; no antler restriction applies inside that zone. CWD counties listed for this zone are Baxter, Boone, Independence, Marion, Sharp and Randolph.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Modern Gun",
+      "dates": "Zones 4 and 5: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms closed; modern gun Nov. 14–22 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Both zones allow four deer total, no more than two antlered bucks; two antlered deer by archery or modern gun, four antlerless by archery, and one antlerless by modern gun. No dogs. Outside the CWD Management Zone, a legal buck is a button buck or has at least three points on one side; CWD rules remove antler restrictions inside the designated zone. The listed CWD counties in Zone 5 are Craighead, Jackson, Mississippi and Randolph; follow the current CWD map for Zone 4.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zones 4A and 5A: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 19–21, 2026; modern gun Nov. 14–Dec. 13 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zones 4A and 5A each allow four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. No dogs. Outside any applicable CWD exception, a legal buck must be a button buck or have at least three points on one side.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks; WMA rules may differ.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 6: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 6 limit: four deer total, no more than two antlered bucks; two antlered deer by any legal method, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 6; nonresidents may use deer dogs only Nov. 28–Dec. 6. CWD regulations apply.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks; verify WMA-specific rules.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zones 7 and 8: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Both zones allow four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 6; nonresidents may use deer dogs only Nov. 28–Dec. 6. Outside the CWD Management Zone, legal bucks must be button bucks or have at least three points on one side; no antler restriction applies within that zone. Listed CWD counties are Zone 7: Baxter, Boone, Independence, Marion, Sharp and Randolph; Zone 8: Conway, Crawford, Franklin, Johnson, Logan, Pope, Scott, Sebastian and Yell.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 9: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25, 2026; modern gun Nov. 14–Dec. 20 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 9 limit: four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and two antlerless by alternative firearms and modern gun combined. No dogs. Outside the CWD Management Zone, a legal buck must be a button buck or have at least three points on one side; CWD regulations apply in Jackson County.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zones 10 and 11: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 12–14, 2026; modern gun Nov. 14–Dec. 6 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Both zones allow four deer total, no more than two antlered bucks, with two antlered by any legal method and four antlerless by archery. The alternative-firearms/modern-gun antlerless cap is three combined in Zone 10 and two combined in Zone 11. Dogs are allowed Nov. 14–Dec. 6; nonresidents may use deer dogs only Nov. 28–Dec. 6. Outside the CWD Management Zone, a legal buck must be a button buck or have at least three points on one side; no antler restriction applies inside it. Listed CWD counties are Zone 10: Conway, Crawford, Franklin, Johnson, Logan, Pope, Scott, Sebastian and Yell; Zone 11: Logan, Scott, Sebastian and Yell.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zones 12 and 13: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25, 2026; modern gun Nov. 14–Dec. 20 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Both zones allow four deer total and no more than two antlered bucks. Zone 12 allows four antlerless deer with archery, alternative firearms and modern gun combined; Zone 13 allows four antlerless with archery plus three with alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 20; nonresidents may use deer dogs only Dec. 12–20. Outside the CWD Management Zone, legal bucks must be button bucks or have at least three points on one side; no antler restriction applies inside it. Listed CWD counties are Zone 12: Ashley, Bradley, Grant and Union; Zone 13: Sevier.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zones 14 and 15: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25 and Dec. 19–21, 2026; modern gun Nov. 14–Dec. 13 and Dec. 26–28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Both zones allow four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and two antlerless by alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 13; nonresidents may use deer dogs only Dec. 5–13. Zone 14 requires a button buck or at least three points on one side outside the CWD Management Zone; CWD regulations apply in Sevier County. The Zone 15 season entry does not list an antler-point restriction.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks; check area-specific WMA rules.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 16: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25, 2026; modern gun Nov. 14–Dec. 28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 16 limit: four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and two antlerless by alternative firearms and modern gun combined. No dogs. A legal buck must be a button buck or have at least a 15-inch inside spread or an 18-inch main beam.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 16A: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25, 2026; modern gun Nov. 14–Dec. 28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 16A limit: four deer total, no more than two antlered bucks; two antlered by any legal method, four antlerless by archery, and three antlerless by alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 25; nonresidents may use deer dogs only Dec. 17–25. Outside the CWD Management Zone, a legal buck must be a button buck or have at least a 15-inch inside spread or an 18-inch main beam; no antler restriction applies inside it. CWD regulations apply in Ashley County.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Zone 17: early buck-only archery Aug. 29–31, 2026; archery Sept. 26, 2026–Feb. 28, 2027; alternative firearms Oct. 17–25, 2026; modern gun Nov. 14–Dec. 28, 2026; youth modern gun Nov. 7–8, 2026 and Jan. 2–3, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Private-land Zone 17 limit: four deer total, no more than two antlered bucks; two antlered by any legal method and four antlerless deer with archery, alternative firearms and modern gun combined. Dogs are allowed Nov. 14–Dec. 25; nonresidents may use deer dogs only Dec. 17–25. A legal buck must be a button buck or have at least a 15-inch inside spread or an 18-inch main beam.",
+      "additionalRule": "Button bucks count as antlerless and must be checked as button bucks. The 15-inch spread/18-inch main-beam rule is detailed in AGFC deer regulations: https://www.agfc.com/hunting/deer/deer-specific-hunting-regulations/; consult WMA-specific rules.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow",
+      "dates": "2027 private-land regular season: Zone 1 Apr. 19–May 9; Zone 1A Apr. 19–27; Zone 2 Apr. 12–May 2; Zone 2A Apr. 12–20; Zone 3 Apr. 5–25. Youth hunt in Zones 1, 1A, 2 and 2A: Apr. 10–11, 2027.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Statewide seasonal limit two legal turkeys; no more than one per day or one per zone during its first seven days. WMA limit is one and nonresidents may take one. Zones 1A and 2A allow one bird each and require the hunter to travel to specified other zones, a WMA or a refuge to take a second.",
+      "additionalRule": "No hens, bait, dogs or electronic callers; only shotguns 10 gauge or smaller and archery equipment are legal. Youth hunters must be 6–15; those without hunter education need direct supervision by an adult 21 or older.",
+      "sourceUrl": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Alternative Firearms / Modern Gun",
+      "dates": "Bear Zones 1–2: archery Sept. 9–Nov. 30, 2026; alternative firearms Oct. 17–25; youth modern gun Nov. 7–8; modern gun Nov. 14–30. Bear Zones 3, 4, 5 and 5A: modern gun Dec. 19–25, 2026. Bear Zones 6–7 are closed.",
+      "status": "Quota / zone-specific 2026 season",
+      "scopeAndExceptions": "Statewide bag limit one bear, either sex, by any method. Zone 1 quotas are 450 archery, 50 alternative firearms and 50 modern gun; Zone 2 has no quota. Modern-gun quotas for Zones 3, 4, 5 and 5A are 5, 25, 10 and 5 bears, respectively; each season closes when its zone quota is reached.",
+      "additionalRule": "Zone 1 hunters must check the AGFC quota hotline the evening before hunting; confirm quota status before each hunt.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Elk",
+      "method": "Draw Permit / Private-Land Quota Hunt",
+      "dates": "2026 public-land applications: May 1–June 1; festival permits drawn June 26–27. The complete 2026 public- and private-land hunt date ranges are not stated on the current AGFC pages checked.",
+      "status": "2026–27 permit / quota hunt",
+      "scopeAndExceptions": "Public land: 18 permits total—15 online-draw permits (five either-sex, 10 antlerless) and three festival permits (one either-sex, two antlerless); only Arkansas residents meeting license requirements may apply. Private land in Boone, Carroll, Madison, Newton and Searcy counties is quota-controlled, with 6-bull and 12-antlerless quotas; one elk per person per year. All elk require CWD sampling and harvest check-in within 12 hours.",
+      "additionalRule": "A hunter who incidentally sees elk outside the Core Elk Management Zone while legally deer hunting may take one elk, either sex, per year; contact AGFC immediately after harvest. The AGFC elk page and 2026 news notice (https://www.agfc.com/news/apply-for-a-2026-arkansas-elk-hunting-permit/) conflict on the public-hunt age cutoff (Oct. 3 vs. Oct. 5).",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/elk/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "American Alligator",
+      "method": "Draw Permit / Private-Land Quota Hunt",
+      "dates": "Sept. 18–21 and Sept. 25–28, 2026. The season ends 30 minutes before sunrise Sept. 28, or when the quota is reached, whichever comes first.",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "Season limit one alligator at least 4 feet long. Public-land hunting is by drawn permit; private-land hunting is quota-controlled and requires a permit. All other zones are closed.",
+      "additionalRule": "The 2026 public-land application window was July 1–31, 2026; private-land hunters must check the AGFC quota hotline after 2 p.m. on the hunt day.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/alligator/season-dates/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks, Coots and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "Duck, coot and merganser seasons: Nov. 21–29, Dec. 10–23 and Dec. 26, 2026–Jan. 31, 2027. Special youth and active-duty military/veteran waterfowl hunts: Feb. 6–7, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Duck daily limit six with species caps: up to four mallards (two hens), one scaup, three wood ducks, three pintails, two each of redheads, canvasbacks and black ducks, and one mottled duck; an unlisted duck species may be taken up to six. Coot limit 15; merganser limit five, including no more than two hooded. Possession is three times the daily limit.",
+      "additionalRule": "Special-hunt shooting hours and WMA access can differ; check the current site-specific WMA rules and required migratory-bird credentials.",
+      "sourceUrl": "https://www.agfc.com/hunting/waterfowl/waterfowl-dates-rules-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Canada Goose, White-Fronted Goose and Light Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "Canada goose: Sept. 1–Oct. 15, 2026, plus Nov. 21–29, Dec. 10–23 and Dec. 26, 2026–Jan. 31, 2027. White-fronted, snow, blue and Ross’s geese: Oct. 31–Nov. 8, 2026, plus the same regular splits. Light-goose Conservation Order: Feb. 1–5 and Feb. 8–Apr. 25, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Canada goose daily limits are five early and two during regular splits; white-fronted goose limit two; snow, blue and Ross’s goose limit 20 with no possession limit during regular seasons. The Light-Goose Conservation Order has no bag limit; other goose possession limits are three times the daily limit.",
+      "additionalRule": "Light-goose Conservation Order has additional equipment and reporting rules; review AGFC’s current order before hunting.",
+      "sourceUrl": "https://www.agfc.com/hunting/waterfowl/waterfowl-dates-rules-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mourning and White-Winged Dove",
+      "method": "Shotgun",
+      "dates": "Sept. 5–Oct. 25, 2026 and Dec. 8, 2026–Jan. 15, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit 15; possession limit 45.",
+      "additionalRule": "Migratory-bird hunters age 16 and older must carry Arkansas HIP proof.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/dove/season-dates-and-bag-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Dogs",
+      "dates": "Statewide May 15, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit 12; dogs are allowed. Firearm caliber and shot restrictions apply, with specified exceptions during open deer, bear or coyote seasons.",
+      "additionalRule": "WMAs may impose additional restrictions.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/squirrel/season-dates-and-bag-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Dogs / Traps",
+      "dates": "Statewide Sept. 1, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit eight. Up to eight box traps meeting AGFC’s specified dimensions may be used; firearm caliber and shot restrictions apply, with specified exceptions during open deer, bear or coyote seasons.",
+      "additionalRule": "WMAs may impose additional restrictions; check the site-specific WMA rules before hunting.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/rabbit/season-dates-and-bag-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Northern Bobwhite Quail",
+      "method": "Shotgun / Bird Dogs",
+      "dates": "Private land statewide Nov. 1, 2026–Feb. 7, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit six. Statewide dates apply to private land; WMA dates and regulations can differ.",
+      "additionalRule": "A Shoot-To-Kill Bird Dog Field Training Permit is required to take pen-raised quail during dog training.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/quail/season-dates-and-bag-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Furbearers",
+      "method": "Firearms / Archery / Dogs as specified",
+      "dates": "Beaver and nutria: Sept. 1, 2026–Mar. 31, 2027. Bobcat, gray/red fox, muskrat and mink: Sept. 1, 2026–Feb. 28, 2027. River otter: Nov. 14, 2026–Feb. 28, 2027. Coyote, opossum, raccoon and striped skunk: year-round. Badger, spotted skunk and weasel: closed to statewide hunting.",
+      "status": "2026–27 statewide windows",
+      "scopeAndExceptions": "Beaver/nutria and coyote/opossum/raccoon/striped skunk have no bag limit; bobcat and river otter limits are two per day; gray/red fox, muskrat and mink combined limit is two per day. Beaver/nutria and fox/muskrat/mink are day-hunting only; dogs are required for night bobcat, raccoon and opossum hunting.",
+      "additionalRule": "Night coyote hunting requires a free predator-control permit; CWD and deer-season dog restrictions may apply on WMAs.",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/furbearers/hunting-season-dates-and-bag-limits/",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting licenses and included tags",
+      "fact": "The Resident Sportsman’s License is $25 and includes six deer tags, two turkey tags and one bear tag; the Combination Sportsman’s License is $35.50. A hunting license is required at age 16 and older unless an exception applies.",
+      "sourceUrl": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Nonresident licenses and species permits",
+      "fact": "The Nonresident Annual All Game Hunting License is $410 and includes six deer tags. Nonresidents need additional permits for species including bear, turkey, alligator or elk; fees and eligibility vary by permit.",
+      "sourceUrl": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "WMA and leased-land access",
+      "fact": "A person age 16 or older without a valid Arkansas hunting or fishing license needs the $10.50 annual AGFC WMA/Lake Conservation Permit on AGFC-owned WMAs/lakes. The $75 Leased Lands Permit is an additional requirement for designated leased-land WMAs; a hunting license is also required to hunt there.",
+      "sourceUrl": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Tagging and mandatory game checking",
+      "fact": "Tag deer immediately upon harvest and before moving it; check deer within 12 hours by AGFC online service, app or phone and keep the confirmation with the carcass. Elk also require check-in within 12 hours and mandatory CWD sampling.",
+      "sourceUrl": "https://www.agfc.com/hunting/deer/deer-specific-hunting-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education and deferred option",
+      "fact": "Anyone born after 1968 must be hunter-education certified. A free Deferred Hunter Education Code is available to hunters 16 and older, but they must hold a valid license and hunt under direct supervision of a licensed hunter age 21 or older who is hunter-education-certified or was born on or before Dec. 31, 1968. Children under 16 who are not certified may hunt under direct supervision of a licensed hunter age 21 or older.",
+      "sourceUrl": "https://www.agfc.com/education/hunter-education/",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 turkey WMA permit applications",
+      "dateOrStatus": "Jan. 15–Feb. 15, 2026; 2026 application period has ended. A 2027 application window was not posted in the sources checked.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.agfc.com/resources/all-calendars/permit-deadlines/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2026 public-land elk permit draw",
+      "dateOrStatus": "Online applications May 1–June 1, 2026; festival permits drawn June 26–27. 2026 application period has ended.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/elk/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2026–27 WMA deer permits",
+      "dateOrStatus": "Applications June 1–July 1, 2026; leftover permits opened July 22. Initial application period has ended.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.agfc.com/education/wma-deer-hunt-permits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2026 public-land alligator permit applications",
+      "dateOrStatus": "July 1–31, 2026; application period has ended.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.agfc.com/hunting/more-game/alligator/season-dates/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2026 dove-field permits",
+      "dateOrStatus": "Aug. 1–15, 2026; application period has ended.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.agfc.com/resources/all-calendars/permit-deadlines/",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official regulations guidebook",
+      "title": "2026–27 Hunting Guidebook",
+      "url": "https://www.agfc.com/regulations/guidebooks/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Deer",
+      "title": "Deer Seasons and Limits by Zone",
+      "url": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Turkey",
+      "title": "Turkey Dates, Rules & Regulations",
+      "url": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Bear",
+      "title": "Bear Seasons and Limits",
+      "url": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Waterfowl",
+      "title": "Waterfowl Season Dates, Rules & Regulations",
+      "url": "https://www.agfc.com/hunting/waterfowl/waterfowl-dates-rules-regulations/",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Licensing",
+      "title": "Hunting License Descriptions and Fees",
+      "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "AGFC’s current 2026 elk page does not give the complete public- and private-land hunt date ranges; its linked season-date page showed 2025 dates, so those dates were not carried forward or inferred. The current page and 2026 news notice also disagree on the public-hunt age cutoff (Oct. 3 vs. Oct. 5).",
+    "Individual WMA schedules, area-specific dates and limits, access restrictions and drawn-hunt rules can be more restrictive than statewide or private-land seasons; verify the specific WMA before hunting.",
+    "The checked sources did not publish the 2027 turkey WMA application window; monitor AGFC permit notices before applying.",
+    "Quota availability and emergency closures for bear, elk and alligator hunts can change during the season; check AGFC status notices before hunting."
+  ],
+  "gear": []
+}

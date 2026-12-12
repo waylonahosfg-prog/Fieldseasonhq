@@ -1,0 +1,294 @@
+{
+  "slug": "tennessee",
+  "name": "Tennessee",
+  "sortOrder": 14,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "Tennessee 2026 hunting seasons: deer units, CWD rules, turkey, elk, bear, waterfowl, dove, small game, furbearers and license guidance and permits.",
+  "homepageSummary": "Six deer units, a west-Tennessee CWD Management Zone, and quota hunts shape Tennessee’s 2026–27 season calendar.",
+  "intro": "Tennessee’s 2026–27 hunting calendar combines six Deer Management Units with species-specific dates, quota permits, and public-land exceptions. Deer, turkey, bear, elk, waterfowl, dove, small game, and furbearer rules can differ by method, county, WMA, or management zone, so use the applicable TWRA page and property schedule before hunting.",
+  "zoneNote": "Deer Units 1–6 set antlerless limits and county scope; the CWD Management Zone covers designated counties west of the Tennessee River and restricts movement of unapproved carcass parts, but does not replace the normal unit season dates or bag limits. Bear Hunting Zones, Elk Hunt Zones, Turkey Management Units, the Southeast Crane Zone, and individual WMA schedules add further exceptions. WMAs may use narrower dates, quota permits, check-in procedures, or weapon rules than the statewide tables.",
+  "agency": {
+    "name": "Tennessee Wildlife Resources Agency",
+    "url": "https://www.tn.gov/twra.html"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer — Unit 1",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "Statewide 2026–27 windows: August archery Aug. 28–30; young sportsman Oct. 31–Nov. 1 and Jan. 9–10; archery Sept. 26–Oct. 30 and Nov. 2–6; muzzleloader/archery Nov. 7–20; qualifying single-shot straight-walled rifles on private lands Nov. 14–20; gun/muzzleloader/archery Nov. 21, 2026–Jan. 3, 2027.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 1 counties are Benton, Carroll, Chester, Crockett, Decatur, Dyer, Fayette, Gibson, Hardeman, Hardin, Haywood, Henderson, Henry, Lauderdale, Lake, Madison, McNairy, Obion, Shelby, Tipton, and Weakley. August archery is private-land and select Unit 1 WMA only; no antlerless harvest in the August hunt. Unit 1’s antlerless limits follow the Units 1–3 table.",
+      "additionalRule": "Statewide antlered limit is two deer, one per day, not more than two per season; all harvested deer must be checked in before movement.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer — Unit 2",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "The same 2026–27 statewide windows apply: Aug. 28–30 archery; Oct. 31–Nov. 1 and Jan. 9–10 young sportsman; Sept. 26–Oct. 30 and Nov. 2–6 archery; Nov. 7–20 muzzleloader/archery; Nov. 14–20 qualifying single-shot straight-walled rifle on private lands; Nov. 21–Jan. 3 gun/muzzleloader/archery.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 2 includes Cheatham, Davidson, Dickson, Giles, Hickman, Houston, Humphreys, Lawrence, Lincoln, Lewis, Marshall, Maury, Montgomery, Perry, Robertson, Stewart, Sumner, Wayne, and Williamson counties. Antlerless limits use the Units 1–3 table; county changes within a unit do not increase a hunter’s unit limit.",
+      "additionalRule": "Straight-walled rifles must be single-shot, .35 caliber or larger, and are private-land only during Nov. 14–20; harvested deer count toward the muzzleloader-season bag limit.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer — Unit 3",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "The 2026–27 statewide deer dates are Aug. 28–30; Oct. 31–Nov. 1 and Jan. 9–10; Sept. 26–Oct. 30 and Nov. 2–6; Nov. 7–20; Nov. 14–20 for qualifying private-land straight-walled rifles; and Nov. 21–Jan. 3.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 3 includes Bedford, Cannon, Clay, Coffee, DeKalb, Franklin, Jackson, Macon, Moore, Overton, Putnam, Rutherford, Smith, Trousdale, Van Buren, Warren, White, and Wilson counties. Units 1–3 share the published antlerless-limit table; young sportsman antlerless harvest is limited by the youth-unit rule.",
+      "additionalRule": "Archery is legal during muzzleloader and gun seasons, and muzzleloading equipment is legal during gun season, subject to the published season and WMA restrictions.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer — Unit 4",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "The 2026–27 statewide deer windows are Aug. 28–30; Oct. 31–Nov. 1 and Jan. 9–10; Sept. 26–Oct. 30 and Nov. 2–6; Nov. 7–20; Nov. 14–20 for qualifying private-land straight-walled rifles; and Nov. 21–Jan. 3.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 4 includes Anderson, Bledsoe, Campbell, Claiborne, Cumberland, Fentress, Grainger, Grundy, Hancock, Morgan, Pickett, Scott, Sequatchie, and Union counties. Units 4–6 use the published antlerless table, including a combined maximum of two antlerless deer across the four young sportsman days.",
+      "additionalRule": "August archery is not open on Unit 4 WMAs; check the individual WMA regulation for any narrower public-land dates or methods.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer — Unit 5",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "The 2026–27 statewide deer windows are Aug. 28–30; Oct. 31–Nov. 1 and Jan. 9–10; Sept. 26–Oct. 30 and Nov. 2–6; Nov. 7–20; Nov. 14–20 for qualifying private-land straight-walled rifles; and Nov. 21–Jan. 3.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 5 includes Bradley, Hamilton, Loudon, Knox, Marion, McMinn, Meigs, Rhea, and Roane counties. The Units 4–6 antlerless table applies, and the four young sportsman days together may not exceed two antlerless deer.",
+      "additionalRule": "Unit and WMA boundaries control the applicable limit; moving to a different county in Unit 5 does not reset the bag limit.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer — Unit 6",
+      "method": "Archery / Muzzleloader / Gun / Straight-Walled Rifle",
+      "dates": "The 2026–27 statewide deer windows are Aug. 28–30; Oct. 31–Nov. 1 and Jan. 9–10; Sept. 26–Oct. 30 and Nov. 2–6; Nov. 7–20; Nov. 14–20 for qualifying private-land straight-walled rifles; and Nov. 21–Jan. 3.",
+      "status": "Confirmed 2026–27 statewide calendar",
+      "scopeAndExceptions": "Unit 6 includes Blount, Carter, Cocke, Greene, Hamblen, Hawkins, Jefferson, Johnson, Monroe, Polk, Sevier, Sullivan, Unicoi, and Washington counties. Units 4–6 antlerless limits apply, with no more than two antlerless deer across all four young sportsman days.",
+      "additionalRule": "Unit 6 includes major bear country; deer hunters must follow both deer-unit rules and any applicable WMA or bear-area closure notices.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Deer — CWD Management Zone",
+      "method": "All otherwise legal deer methods",
+      "dates": "The CWD Management Zone does not create separate statewide season dates; the published Deer Management Unit dates, methods, and bag limits remain applicable for 2026–27 unless changed by the Tennessee Fish and Wildlife Commission.",
+      "status": "Confirmed transport and bait restrictions",
+      "scopeAndExceptions": "The zone includes Benton, Carroll, Chester, Crockett, Decatur, Dyer, Fayette, Gibson, Hardeman, Hardin, Haywood, Henderson, Henry, Madison, McNairy, Lake, Lauderdale, Obion, Shelby, Tipton, and Weakley counties. Whole or field-dressed carcasses and other unapproved parts cannot be moved out of the zone; approved parts include deboned meat, cleaned skulls, antlers, cleaned teeth, hides, and finished taxidermy.",
+      "additionalRule": "Deer baiting and general wildlife feeding are prohibited in the CWD Management Zone and CWD-positive counties; all harvested deer still require same-day check-in before movement.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/cwd/regulations-and-hunting-with-cwd.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery / Gun / Muzzleloader under quota permit",
+      "dates": "2026 quota seasons: archery Sept. 26–Oct. 2; gun/muzzleloader/archery Oct. 3–9; young sportsman Oct. 10–16. Each permit allows one antlered elk. The 2027 quota seasons are Sept. 25–Oct. 1, Oct. 2–8, and Oct. 9–15, respectively.",
+      "status": "Confirmed quota-permit season",
+      "scopeAndExceptions": "Nineteen permits are issued: nine archery, nine gun/muzzleloader/archery, and one young sportsman. Elk Hunt Zones are on North Cumberland WMA; other public land is closed. Private-land hunting is allowed only with permission in Anderson, Campbell, Claiborne, Morgan, and Scott counties.",
+      "additionalRule": "Resident youth ages 13–16 may apply; youth must meet hunter-education requirements or use the Apprentice Hunter Education Exemption permit plus required licenses.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Gun / Muzzleloader; hounds where the BHZ table allows",
+      "dates": "Still-hunt archery is Sept. 26–Oct. 23, 2026 statewide across BHZ 1–5 and the Transitional Zone. Young sportsman still-hunt dates are Oct. 31–Nov. 1. General still-hunt dates are Nov. 21–24 in BHZ 1–3 and Dec. 12–13 on private land in BHZ 5. Hound seasons vary by BHZ, including Oct. 3–18, Nov. 2–16, and Nov. 30–Dec. 16 windows; see the zone table.",
+      "status": "Confirmed 2026 bear-zone calendar",
+      "scopeAndExceptions": "The annual limit is one bear of either sex; cubs or females with cubs are protected, and a bear must weigh at least 75 pounds when checked in. Bear reserves, Mt. Roosevelt WMA, state parks, Scott State Forest, national parks, and recreation areas are closed unless specifically opened.",
+      "additionalRule": "Each harvested bear requires a tooth submission to TWRA by Feb. 15 after harvest; hounds are closed in BHZ 5 and the Transitional Zone for the hound seasons shown.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey — Fall",
+      "method": "Archery / Shotgun / Archery",
+      "dates": "Archery only Sept. 26–Oct. 30 and Nov. 2–6, 2026; shotgun/archery Oct. 17–30, 2026.",
+      "status": "Confirmed 2026 fall season",
+      "scopeAndExceptions": "Open statewide except Crockett, Dyer, Giles, Haywood, Lake, Lauderdale, Lawrence, Lincoln, Shelby, Tipton, and Wayne counties. The fall bag is one male turkey; no bearded hens may be taken.",
+      "additionalRule": "During fall turkey season, a hunter may not possess both archery equipment and shotguns or rifles; public lands and WMAs may have more restrictive dates or quota rules.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/turkey.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey — Spring 2027",
+      "method": "Shotgun / Archery / Crossbow / Airbow where legal",
+      "dates": "Young Sportsman Hunt March 27–28, 2027; general spring season April 3–May 16, 2027.",
+      "status": "Confirmed spring 2027 season",
+      "scopeAndExceptions": "All counties are open in the statewide rule, but WMAs and other public lands can have exceptions. The spring season limit is two male turkeys statewide, with no more than one jake; the young hunt counts toward that limit. No hens, including bearded hens, may be harvested.",
+      "additionalRule": "Legal hours are 30 minutes before legal sunrise to sunset. Rifles, handguns, bait, electronic calls, and live decoys are prohibited; all harvested turkeys must be tagged and checked in.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/big-game/turkey.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-bird methods",
+      "dates": "Sept. 1 at noon–Sept. 28, 2026; Oct. 10–Nov. 1, 2026; and Dec. 8, 2026–Jan. 15, 2027.",
+      "status": "Confirmed 2026–27 migratory season",
+      "scopeAndExceptions": "Daily bag is 15 mourning doves. There is no limit on Eurasian collared doves, but doves not readily identifiable as Eurasian collared doves count toward the mourning-dove limit.",
+      "additionalRule": "A Tennessee Migratory Bird Permit is required; possession limits are generally three times the daily bag except for opening-day and second-day rules.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/migratory-birds.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks, Coots, and Mergansers",
+      "method": "Migratory-bird waterfowl methods",
+      "dates": "Early wood duck/teal Sept. 12–16, 2026. Regular ducks, coots, and mergansers Nov. 28–29, 2026 and Dec. 5, 2026–Jan. 31, 2027. Youth waterfowl Feb. 6 and 13, 2027; veterans and active military Feb. 7 and 14, 2027.",
+      "status": "Confirmed 2026–27 waterfowl season",
+      "scopeAndExceptions": "Duck daily bag is six, with species caps including no more than four mallards, two of which may be female; three wood ducks, two canvasbacks, two redheads, two black ducks, three pintails, and one mottled duck. Coot daily bag is 15; merganser daily bag is five, no more than two hooded.",
+      "additionalRule": "Scaup limit is one during Nov. 28–30 and Dec. 5–17, then two from Dec. 18–Jan. 31; federal and state waterfowl permits and WMA rules apply.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/migratory-birds.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Canada, White-Fronted, Brant, and Light Geese",
+      "method": "Migratory-bird waterfowl methods",
+      "dates": "Canada goose Sept. 1–20, Oct. 10–22, Nov. 28–29, and Dec. 5, 2026–Feb. 14, 2027. White-fronted goose Nov. 28–29 and Dec. 5–Feb. 14. Brant follows the Canada-goose windows. Light geese use those windows plus the conservation season Feb. 15–Mar. 31, 2027.",
+      "status": "Confirmed 2026–27 waterfowl season",
+      "scopeAndExceptions": "Canada goose daily bag is five in Sept. 1–20 and three thereafter; white-fronted goose is three; brant is one; blue, snow, and Ross’s geese are 20 in regular seasons and have no limit in the conservation season.",
+      "additionalRule": "The Light Goose Conservation Season requires a free TWRA permit, a valid hunting license, a post-season survey, unplugged shotguns, and electronic calls; no state or federal waterfowl stamp is required for that conservation season.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/migratory-birds.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Squirrel, Rabbit, Grouse, and Quail",
+      "method": "Small-game firearms / Archery / Dogs where allowed",
+      "dates": "Squirrel Aug. 22, 2026–Mar. 15, 2027; rabbit Nov. 7–Feb. 28; grouse Oct. 10–Feb. 28; quail Nov. 7–Feb. 28. On WMAs, quail is Nov. 1, 2026–Jan. 15, 2027 unless otherwise noted.",
+      "status": "Confirmed 2026–27 small-game seasons",
+      "scopeAndExceptions": "Daily bags are 10 squirrels, five rabbits, three grouse, and six quail. Possession is generally twice the daily bag except on opening day and for migratory birds; dogs are allowed unless an individual WMA rule says otherwise.",
+      "additionalRule": "Public-land schedules and weapon restrictions can differ by WMA; consult the specific property listing before hunting.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/small-game-regulations.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Furbearers",
+      "method": "Hunting / Trapping",
+      "dates": "Beaver, coyote, groundhog, striped skunk, and armadillo are year-round. Fox, mink, muskrat, otter, and least weasel are Nov. 20, 2026–Feb. 28, 2027. Raccoon and opossum taking season is sunset Sept. 18, 2026–sunrise Mar. 15, 2027; private-land seasons are year-round. Bobcat is private-land Sept. 26–Nov. 19 and statewide Nov. 20–Feb. 28.",
+      "status": "Confirmed 2026–27 furbearer calendar",
+      "scopeAndExceptions": "Raccoon and opossum daily bag is four; bobcat daily bag is one; most other furbearers have no daily bag. River otters require Tennessee U.S. CITES tags, and bobcat pelts require CITES tags before export.",
+      "additionalRule": "Night coyote and bobcat hunting is private-land only, shotgun only, with landowner permission; dogs are prohibited and one bobcat per night is allowed.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/small-game-regulations.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Sandhill Crane",
+      "method": "Quota tag / Migratory-bird methods",
+      "dates": "Dec. 3, 2026–Jan. 31, 2027 statewide, except a Jan. 15–17, 2027 closure in the Southeast Crane Zone south of Interstate 40 and east of Highway 56; that zone is otherwise Dec. 3–Jan. 14 and Jan. 18–31.",
+      "status": "Confirmed quota-tag season",
+      "scopeAndExceptions": "Daily, season, and possession limits equal the number of tags awarded to the individual. Each harvested crane must have a completed kill tag and be checked in by the end of the harvest day.",
+      "additionalRule": "Tag recipients must return the post-season survey by Feb. 10, whether or not they hunted or harvested; failure can affect future eligibility.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting license",
+      "fact": "Anyone taking or attempting to take game, or assisting another hunter, generally needs a valid Tennessee hunting license; licenses are available through GoOutdoorsTennessee, TWRA agents, regional offices, and listed vendors. Resident status and exemptions are defined by TWRA, and fees can change.",
+      "sourceUrl": "https://www.tn.gov/twra/license-sales.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Big-game and waterfowl supplemental licenses",
+      "fact": "The resident combination hunt/fish license is the minimum license for small game, while supplemental big-game gun, archery, muzzleloader, waterfowl, and trapping licenses are required as applicable for deer, elk, bear, turkey, waterfowl, or trapping. Annual Sportsman and Lifetime holders are exempt from supplemental licenses.",
+      "sourceUrl": "https://www.tn.gov/twra/license-sales.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "WMA and quota-hunt permits",
+      "fact": "WMA-specific permits and quota permits may be required in addition to base or supplemental licenses. TWRA quota applications are submitted online, at licensed agents, regional offices, or through the mobile app; permits are not transferable.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/quota-hunts.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Mandatory harvest reporting",
+      "fact": "Before moving harvested big game, every hunter—including landowners and license-exempt hunters—must tag and check it in by midnight on the day of harvest. The confirmation number must remain available until final processing or transfer.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tag-before-you-drag.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education and apprentice license",
+      "fact": "Resident and nonresident hunters born on or after Jan. 1, 1969 must carry proof of hunter education; certification from other states is accepted. Hunters under 10 do not need certification if accompanied by a qualifying adult. A Tennessee Apprentice Hunting License provides a one-year exemption for hunters age 10 or older when accompanied by a qualifying adult.",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/hunter-education.html",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2027 elk quota-hunt application",
+      "dateOrStatus": "Applications are scheduled for Feb. 3–27, 2027, online or through TWRA license agents.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2026–27 duck quota-hunt applications",
+      "dateOrStatus": "Season-long applications were June 24–July 15, 2026; early applications Sept. 23–Oct. 13; mid applications Oct. 21–Nov. 10; late applications Nov. 18–Dec. 8. These 2026 windows are closed as of verification.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/migratory-birds.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Quota-hunt application cutoff",
+      "dateOrStatus": "TWRA does not accept or allow edits to an application after the applicable hunt deadline; the exact dates vary by deer, bear, elk, turkey, crane, and waterfowl hunt and must be checked in the current hunt listing.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/quota-hunts.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Sandhill crane post-season survey",
+      "dateOrStatus": "Tag recipients must return the required post-season survey by Feb. 10, 2027, even if they did not hunt or harvest a crane.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide index",
+      "title": "TWRA Guides, Rules and Regulations",
+      "url": "https://www.tn.gov/twra/rules-and-regulations.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official season summary",
+      "title": "Summary of Tennessee Hunting and Trapping Seasons Dates",
+      "url": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Deer regulations",
+      "title": "Tennessee Deer Season Dates, Regulations and Other Information",
+      "url": "https://www.tn.gov/twra/hunting/big-game/deer.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Turkey regulations",
+      "title": "Tennessee Turkey Season Regulations and Information",
+      "url": "https://www.tn.gov/twra/hunting/big-game/turkey.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Migratory bird regulations",
+      "title": "Waterfowl and Migratory Bird Hunting in Tennessee",
+      "url": "https://www.tn.gov/twra/hunting/migratory-birds.html",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Small game and furbearer regulations",
+      "title": "Small Game Hunting and Trapping in Tennessee",
+      "url": "https://www.tn.gov/twra/hunting/small-game-regulations.html",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual WMA and public-land schedules, weapon restrictions, quota hunt dates, check-in requirements, and property-specific bag limits can be more restrictive than statewide tables; verify the current property listing before hunting.",
+    "Live quota drawing results, leftover permits, permit claims, and application inventory are dynamic and must be checked in the TWRA quota-hunt system.",
+    "Emergency season changes, temporary closures, CWD-positive county updates, and any new 2026–27 notices published after this verification date were not extrapolated from earlier rules.",
+    "The published statewide pages do not provide one consolidated WMA-by-WMA schedule in the fields above; actual WMA-specific dates remain unresolved until the selected property is checked."
+  ],
+  "gear": []
+}

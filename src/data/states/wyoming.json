@@ -1,0 +1,328 @@
+{
+  "slug": "wyoming",
+  "name": "Wyoming",
+  "sortOrder": 16,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Wyoming 2026–27 hunting seasons: Hunt Area elk, deer and pronghorn dates, turkey, waterfowl, upland birds, small game, tags and guide requirements.",
+  "homepageSummary": "Wyoming Hunt Areas drive big-game dates, quotas, tags and public-land planning.",
+  "intro": "Wyoming’s 2026–27 season picture is organized around Hunt Areas, not one statewide big-game calendar. General licenses work only where a Hunt Area remains open to general hunting, while limited-quota licenses are tied to the area, license type, sex or weapon printed in the regulation. Bird and small-game seasons are broader, but permits, conservation stamps, HIP and federal waterfowl requirements still matter.",
+  "zoneNote": "Check the exact HA table, map and land status before traveling. Nonresidents need a professional outfitter or qualifying resident guide in federally designated wilderness, and most hunters must carry a Wyoming Conservation Stamp unless an official exemption applies. WMA, HMA, refuge and private-land access rules can be narrower than the statewide publication.",
+  "agency": {
+    "name": "Wyoming Game and Fish Department",
+    "url": "https://wgfd.wyo.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Elk",
+      "method": "Archery",
+      "dates": "Special archery dates vary by Hunt Area; examples in the 2026 Chapter 7 table include HA 7: Sept. 1–30, 2026; HA 3: Sept. 1–30, 2026; and HA 6 Type 8: Aug. 1, 2026–Jan. 31, 2027.",
+      "status": "2026 Hunt Area schedule",
+      "scopeAndExceptions": "Only the Hunt Areas, license types and animal classes listed in Chapter 7 apply. Type 9 is archery-only; other special-archery hunters need the archery license in addition to the underlying general or limited-quota license. Limits range from any elk to cow/calf and can be restricted to private land or off national forest.",
+      "additionalRule": "Hunters in a regular season must wear visible fluorescent orange or pink; archers in a special archery season are exempt from that big-game clothing rule.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33695/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "Rifle / Regular season",
+      "dates": "Representative 2026 dates include HA 7 Type 1: Oct. 15–Nov. 20, 2026; HA 34 Type 1: Oct. 9–Oct. 31, 2026; and HA 56 General: Oct. 1–Oct. 21, 2026.",
+      "status": "2026 regular Hunt Area schedule",
+      "scopeAndExceptions": "General elk licenses are valid only in Hunt Areas open to general license and only for the sex, age class and dates shown for that area. Limited-quota Type 1, 2, 4, 5, 6, 7, 8 and 9 licenses are valid only in their printed area and limitations; quotas and land qualifiers differ by HA.",
+      "additionalRule": "Some northwest Wyoming HAs require an elk special management permit; read the HA entry before hunting.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33695/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "General vs. limited quota license",
+      "dates": "License validity follows each 2026 HA entry, including the published regular and special-archery dates; no single statewide elk date supersedes those tables.",
+      "status": "License-structure rule",
+      "scopeAndExceptions": "General licenses may be used only in open general-license HAs; a limited-quota license is limited in number and valid only in the HA or portion of HA and for the species, sex, age class, harvest and weapon restrictions printed in the regulation.",
+      "additionalRule": "The 2026 application information says a hunter may apply for or receive no more than one license for each big-game species in a calendar year unless a regulation exception applies.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mule Deer and White-tailed Deer",
+      "method": "Archery",
+      "dates": "Special archery dates are Sept. 1–30, 2026 in the listed 2026 deer HAs, including general-license HAs and limited-quota Types 1, 3, 7 and 8 where shown.",
+      "status": "2026 statewide archery start with HA exceptions",
+      "scopeAndExceptions": "The Chapter 6 table controls each HA, species, sex and land restriction. Some general HAs allow antlered mule deer or any white-tailed deer, while limited-quota licenses may be any white-tailed deer or doe/fawn on specified land.",
+      "additionalRule": "An archery license is required for a special archery season in addition to the applicable deer license; archery equipment may also be used in regular seasons subject to regular-season rules.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33694/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mule Deer and White-tailed Deer",
+      "method": "Rifle / Regular season",
+      "dates": "Representative 2026 dates include HAs 1–6 General: Nov. 1–20, 2026; HAs 7–9 General: Oct. 1–15, 2026; and HA 15 General: Oct. 20–31, 2026.",
+      "status": "2026 regular Hunt Area schedule",
+      "scopeAndExceptions": "General deer licenses are valid only where the HA is open to general license and only for the antler, species and dates listed. Limited-quota Type 1, 3, 7 and 8 licenses carry separate quotas and may be restricted to white-tailed deer, doe/fawn, private land or other HA boundaries.",
+      "additionalRule": "The regulation includes separate white-tailed deer segments and land-specific antlerless dates; do not substitute a neighboring HA’s dates.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33694/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Archery",
+      "dates": "The 2026 antelope table generally opens special archery Aug. 15, 2026, but closing dates vary by HA; examples include HA 1: Aug. 15–Sept. 30 and HA 50: Aug. 15–Aug. 31.",
+      "status": "2026 limited-quota Hunt Area schedule",
+      "scopeAndExceptions": "All Wyoming antelope HAs are managed under a limited-quota framework. A license is valid only for its HA, type, sex class and land limitation; doe/fawn Types 6–8 can be private-land, irrigated-land or county-specific.",
+      "additionalRule": "Read the printed HA description and map for every license because neighboring HAs can have different closing dates and private-land boundaries.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33693/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Rifle / Regular season",
+      "dates": "Representative 2026 dates include HAs 1–5: Oct. 1–Nov. 20, 2026; HAs 6–8: Oct. 1–Oct. 15, 2026; and HA 50: Sept. 16–Oct. 31, 2026.",
+      "status": "2026 limited-quota Hunt Area schedule",
+      "scopeAndExceptions": "The table assigns quotas and limitations for any antelope, doe/fawn, private land, irrigated land and county-specific licenses. A license does not create a statewide pronghorn privilege.",
+      "additionalRule": "HA 85 is closed in the 2026 table; other HAs may have muzzleloader-only or archery-only entries that cannot be used as regular rifle licenses.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33693/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery",
+      "dates": "Fall 2026 HA 1: archery Sept. 1–30, 2026; regular season Oct. 1, 2026–Jan. 31, 2027. Spring 2027 HA 1 General: Apr. 20–May 31, 2027; Type 3: Apr. 1–May 31, 2027.",
+      "status": "2026 fall and 2027 spring seasons",
+      "scopeAndExceptions": "HA 1 is the entire state, but Type 3 spring and fall licenses have county and area limitations. The regular spring hunt is for a male turkey or a turkey with a visible beard; the maximum bag is one turkey per license.",
+      "additionalRule": "Spring rifles are prohibited off private land. Proof of sex must accompany a turkey from areas limited to male or bearded birds, and Yellowtail WHMA requires an HMA permission slip.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sage Grouse",
+      "method": "Shotgun / Archery",
+      "dates": "Hunt Area 1: Sept. 19–30, 2026; Hunt Areas 2, 3 and 4 are closed.",
+      "status": "2026 upland-bird season",
+      "scopeAndExceptions": "HA 1 covers the written county and drainage boundaries in the brochure; it is not simply every acre of Wyoming. Daily limit is 2 and possession limit is 4, for any sage grouse.",
+      "additionalRule": "Every licensed sage-grouse hunter must carry a Wyoming sage-grouse hunting permit in addition to the game-bird license.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Dusky Grouse and Ruffed Grouse",
+      "method": "Shotgun / Archery",
+      "dates": "Statewide Hunt Area 1: Sept. 1–Dec. 31, 2026.",
+      "status": "2026 upland-bird season",
+      "scopeAndExceptions": "Dusky and ruffed grouse each have a daily limit of 3 and possession limit of 9. Hunt Area 1 is statewide for each species, subject to closed lands and access permission.",
+      "additionalRule": "Upland birds may be taken with archery equipment during the open season; normal shooting hours are one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Chukar and Gray Partridge",
+      "method": "Shotgun / Archery",
+      "dates": "Statewide Hunt Area 1: Sept. 15, 2026–Jan. 31, 2027.",
+      "status": "2026–27 upland-bird season",
+      "scopeAndExceptions": "Each species has a daily limit of 5 and possession limit of 15 in statewide Hunt Area 1, subject to private-land permission and any special-area restrictions.",
+      "additionalRule": "The game-bird license, conservation stamp and hunter-safety requirements apply according to age and license status.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sharp-tailed Grouse",
+      "method": "Shotgun / Archery",
+      "dates": "Hunt Area 1, east of the Continental Divide: Sept. 1–Dec. 31, 2026.",
+      "status": "2026 upland-bird season",
+      "scopeAndExceptions": "The season is limited geographically to Wyoming east of the Continental Divide. Daily limit is 3 and possession limit is 9.",
+      "additionalRule": "The written boundary and the current map control; western Wyoming is not open under this HA entry.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Shotgun / Rimfire / Archery",
+      "dates": "Statewide Hunt Area 1: Sept. 1, 2026–Mar. 31, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Any cottontail rabbit; daily limit is 10 and possession limit is 20. Private-land permission and special public-land rules still apply.",
+      "additionalRule": "Small game may be taken with archery equipment, and small-game shooting hours run from one-half hour before sunrise to one-half hour after sunset.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Snowshoe Hare",
+      "method": "Shotgun / Rimfire / Archery",
+      "dates": "Statewide Hunt Area 1: Sept. 1, 2026–Mar. 31, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Any snowshoe hare; daily limit is 4 and possession limit is 8. The statewide HA does not override closed areas or landowner permission requirements.",
+      "additionalRule": "A resident or nonresident age 14 or older needs the proper small-game license, with age-based exceptions described in the brochure.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Red, Gray and Fox Squirrel",
+      "method": "Shotgun / Rimfire / Archery",
+      "dates": "Statewide Hunt Area 1: Sept. 1, 2026–Mar. 31, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Any red, gray or fox squirrel; daily limit is 10 and possession limit is 20. Use the statewide entry only where the land is open and permission is secured.",
+      "additionalRule": "The small-game license and Wyoming Conservation Stamp requirements apply unless an official age or license exemption applies.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Statewide: Sept. 1–Nov. 29, 2026.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Daily limit is 15 and possession limit is 45. Closed-area subsections in the brochure apply after the listed November dates; check the table before hunting a named closed area.",
+      "additionalRule": "A Wyoming HIP permit is required for licensed migratory-bird hunters; a federal duck stamp is not required for mourning dove.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sora and Virginia Rail",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Statewide: Sept. 1–Nov. 9, 2026.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Combined daily limit is 25 and possession limit is 75. The brochure’s closed-area subsections and public-land restrictions remain controlling.",
+      "additionalRule": "HIP is required; a federal duck stamp is not required for rails. Use nontoxic shot where the waterfowl or special-area rule requires it.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Common Snipe",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Statewide: Sept. 1–Dec. 16, 2026.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Daily limit is 8 and possession limit is 24, subject to the brochure’s closed-area subsections and shooting-hour rules.",
+      "additionalRule": "HIP is required; a federal duck stamp is not required for snipe.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Dark Geese",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Selected 2026 table entry: Sept. 26–Dec. 31, 2026; exact dates, zones, daily limits and special restrictions vary by Central Flyway zone and Pacific Flyway area.",
+      "status": "2026 waterfowl season",
+      "scopeAndExceptions": "Dark geese include Canada, cackling, white-fronted geese and brant. The zone table controls the exact area, bag and shooting-hour rule; nontoxic shot is required.",
+      "additionalRule": "Hunters age 16 and older need a federal duck stamp, and all licensed migratory-bird hunters need a Wyoming HIP permit.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident big-game licenses",
+      "fact": "Wyoming separates general licenses from limited-quota licenses. General licenses are valid only in Hunt Areas open to general license; limited-quota licenses are valid only in the printed HA or portion and for the stated species, sex, age, harvest and weapon rules. The 2026 application publication lists resident and nonresident elk, deer and antelope application categories and fees.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Bird, turkey and small-game licenses",
+      "fact": "The 2026 bird brochure lists resident and nonresident daily or 12-month game-bird/small-game licenses, resident and nonresident wild-turkey licenses, and age-based exceptions. Every turkey hunter, including a youth under 14, must possess a valid wild-turkey license.",
+      "sourceUrl": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Conservation Stamp",
+      "fact": "Each person licensed to hunt or fish in Wyoming must purchase and carry a one-year Conservation Stamp unless an official exemption applies. The 2026 brochure lists a 12-month stamp at $21.50 and identifies exemptions including daily licenses, pioneer licenses and certain disability or military licenses.",
+      "sourceUrl": "https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Tagging and harvest compliance",
+      "fact": "Big-game hunters must follow the carcass-coupon validation, tagging and transportation rules in Chapter 2 and the species brochure for the license held. Turkey hunters must preserve required proof of sex during transport in spring areas limited to male or bearded birds; check stations and species-specific reporting rules can also apply.",
+      "sourceUrl": "https://wgfd.wyo.gov/regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education and mentored hunting",
+      "fact": "Anyone born on or after Jan. 1, 1966 must complete hunter education to hunt with a firearm in Wyoming, subject to stated exemptions, and must carry proof in the field. Wyoming accepts qualifying certificates from U.S. states, Canadian provinces and certain other jurisdictions. The Hunter Education Temporary Exception is a free, one-year authorization for a person without hunter education to hunt with a mentor. The mentor must be at least 18, hold hunter education and a valid Wyoming hunting license, supervise within sight and direct voice contact, and generally supervise one mentee at a time; big-game mentees must be at least 12.",
+      "sourceUrl": "https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident wilderness guide requirement",
+      "fact": "A nonresident big-game or trophy-game hunter must obtain a professional outfitter or resident guide while hunting in any federally designated wilderness area. A resident guide may guide up to two nonresidents in wilderness per year only without gratuity or compensation and while holding a valid big- or trophy-game license.",
+      "sourceUrl": "https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Nonresident elk initial drawing",
+      "dateOrStatus": "The 2026 application publication sets midnight Mountain Time on Feb. 2, 2026 as the deadline; the 2026 window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Resident elk, deer and antelope initial drawings",
+      "dateOrStatus": "The 2026 application publication sets June 1, 2026 as the resident deadline for the listed elk, deer and antelope applications; the 2026 window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Nonresident deer and antelope initial drawings",
+      "dateOrStatus": "The 2026 application publication sets June 1, 2026 as the nonresident deer and antelope deadline; the 2026 window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 spring wild turkey application",
+      "dateOrStatus": "The 2026 application publication lists Jan. 2–Feb. 2, 2026 for the spring wild-turkey application and Feb. 2 as the deadline; a separate 2027 application calendar was not verified in the sources checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Leftover elk, deer and antelope drawing",
+      "dateOrStatus": "The 2026 leftover application period was June 22–26, 2026; tentative results were listed for July 8 and remaining licenses for first-come, first-served sale July 16. The 2026 dates are closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 big-game application publication",
+      "title": "2026 Wyoming Game and Fish Department Hunting License Application Information",
+      "url": "https://wgfd.wyo.gov/media/31721/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026 big-game regulations",
+      "title": "2026 Antelope, Deer and Elk Hunting Seasons Chapters 5–7",
+      "url": "https://wgfd.wyo.gov/media/33695/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026 deer regulation",
+      "title": "2026 Deer Hunting Seasons, Chapter 6",
+      "url": "https://wgfd.wyo.gov/media/33694/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026 game-bird and small-game regulations",
+      "title": "2026 Upland Game Bird, Small Game, Migratory Game Bird and Wild Turkey Regulations",
+      "url": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "License and field requirements",
+      "title": "What do I need to hunt?",
+      "url": "https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Hunter education and mentor program",
+      "title": "Hunter Education Exemption",
+      "url": "https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "The agency’s 2026 publications do not establish a complete 2027–28 application calendar; verify spring 2027 turkey and all future draw dates when WGFD posts them.",
+    "Every individual 2026 big-game HA entry, quota balance, leftover-license inventory, closure and emergency restriction must be checked against the current WGFD Hunt Planner and notices before travel.",
+    "Waterfowl duck, merganser, coot and goose dates and limits vary by Pacific Flyway and Central Flyway zone; the official brochure’s zone table must be checked for the specific county or refuge.",
+    "WMA, HMA, national wildlife refuge and private-land access schedules, permission slips, special management permits and local closures can be more restrictive than the statewide tables.",
+    "The 2026 brochure and field pages require a Conservation Stamp for most licensed hunters, but the exact exemption must be confirmed from the license held in the field."
+  ],
+  "gear": []
+}

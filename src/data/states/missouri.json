@@ -1,0 +1,330 @@
+{
+  "slug": "missouri",
+  "name": "Missouri",
+  "sortOrder": 12,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "Missouri 2026 hunting seasons: November firearms vs. alternative methods, CWD counties, mandatory Telecheck, turkey, waterfowl, dove and small game.",
+  "homepageSummary": "Missouri’s 2026–27 calendar separates November firearms deer from alternative methods and layers in CWD, Telecheck, and managed-hunt rules.",
+  "intro": "Missouri’s 2026–27 season structure is unusually portion-driven: archery deer runs around the firearms portions, the statewide November firearms portion is Nov. 14–24, and the Alternative Methods Portion is Dec. 26–Jan. 5. The former CWD Management Zone was removed for 2026, but designated CWD counties still have opening-weekend sampling and some counties within 10 miles of detections retain feed and mineral restrictions. Every deer and turkey harvest requires mandatory Telecheck, while conservation-area managed hunts can impose a separate drawn permit, orientation, weapon, and date schedule.",
+  "zoneNote": "Missouri no longer uses a single CWD Management Zone label for 2026, so do not assume all CWD Management Zone counties have identical rules. Check MDC’s current designated-county map: Nov. 14–15 deer from those counties must go to a sampling station that day, and carcass parts must be handled under MDC’s disposal and Telecheck rules. Waterfowl dates are divided among North, Middle, and South zones; conservation area managed hunts have property-specific schedules that can be narrower than statewide portions.",
+  "agency": {
+    "name": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Sept. 15–Nov. 13, 2026, and Nov. 25, 2026–Jan. 15, 2027.",
+      "status": "2026–27 statewide archery season",
+      "scopeAndExceptions": "Statewide. Missouri residents may take two antlered deer across archery and firearms combined, but only one antlered deer before Nov. 14; nonresident permit combinations generally allow one antlered deer, with a separate two-deer rule for qualifying nonresident landowners.",
+      "additionalRule": "Longbows, compound bows, recurve bows, crossbows, atlatls, and hand-held string-release devices are allowed. Bait, electronic calls, and dogs are prohibited for deer.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/deer-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms: November Portion",
+      "dates": "Nov. 14–24, 2026.",
+      "status": "2026 statewide November firearms portion",
+      "scopeAndExceptions": "Statewide; one antlered deer may be taken during all firearms portions combined, and each county limits the number of firearms antlerless permits that may be filled across the firearms season.",
+      "additionalRule": "Legal methods include centerfire expanding-bullet firearms, slug-only shotguns, qualifying air-powered firearms, muzzleloaders, bows, crossbows, and atlatls. Hunter orange is required, and bait and dogs are prohibited.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-november-portion",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms: Alternative Methods Portion",
+      "dates": "Dec. 26, 2026–Jan. 5, 2027.",
+      "status": "2026–27 statewide alternative-methods portion",
+      "scopeAndExceptions": "Statewide; only alternative methods are allowed, while county antlerless-permit limits and the combined antlered-deer limits still apply.",
+      "additionalRule": "Muzzleloaders, cap-and-ball firearms, handguns, qualifying air-powered guns, bows, crossbows, and atlatls are listed methods; one antlered deer is allowed during firearms portions combined.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-alternative-methods",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms: Antlerless Portions",
+      "dates": "Oct. 9–11, 2026, and Dec. 5–13, 2026, in open counties.",
+      "status": "2026 county-limited antlerless portions",
+      "scopeAndExceptions": "Only antlerless deer may be harvested, and only in the open counties listed by MDC; any legal deer method may be used during these portions subject to the permit and county rules.",
+      "additionalRule": "Check the county table before buying or filling firearms antlerless permits. Firearms-season hunter-orange and other statewide restrictions still apply.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons/deer-firearms-antlerless-portions",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth Firearms",
+      "dates": "Oct. 24–25, 2026, and Nov. 27–29, 2026.",
+      "status": "2026 statewide youth portions",
+      "scopeAndExceptions": "For hunters age 6 through 15 on the opening day of the early youth portion; only one antlered deer may be taken across all firearms portions, and county antlerless limits still apply.",
+      "additionalRule": "Youth who are not hunter-education certified must hunt in the immediate presence of a properly licensed adult mentor age 18 or older.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/deer-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "CWD sampling and carcass handling",
+      "dates": "Mandatory sampling applies Nov. 14–15, 2026, in MDC-designated counties.",
+      "status": "2026 designated-county CWD requirement",
+      "scopeAndExceptions": "The 2026 CWD Management Zone was removed, but designated counties remain subject to opening-weekend sampling; a harvested deer or its head must reach a sampling station on the harvest day.",
+      "additionalRule": "Telecheck before transporting the deer or its parts out of the harvest county or by 10 p.m. that day, whichever comes first. Feed, salt, minerals, and other attractants are prohibited year-round within 10 miles of detected CWD, subject to listed exceptions.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/regulations/chronic-wasting-disease-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall archery",
+      "dates": "Sept. 15–Nov. 13, 2026, and Nov. 25, 2026–Jan. 15, 2027.",
+      "status": "2026–27 statewide fall archery portion",
+      "scopeAndExceptions": "Statewide; two turkeys of either sex may be taken across fall archery and firearms portions combined, and both may be taken on the same day.",
+      "additionalRule": "Longbows, compound bows, recurve bows, crossbows, and atlatls are allowed. Electronic calls, bait, dogs, live decoys, and night vision are prohibited.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/turkey/turkey-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall firearms",
+      "dates": "Oct. 1–31, 2026, in open counties.",
+      "status": "2026 county-limited fall firearms portion",
+      "scopeAndExceptions": "Not open in Dunklin, McDonald, Mississippi, New Madrid, Newton, Pemiscot, or Scott counties; two turkeys of either sex are allowed across fall portions combined.",
+      "additionalRule": "Shotguns with shot no larger than No. 4, bows, crossbows, and atlatls are listed methods. Rifles, pistols, electronic calls, bait, dogs, and live decoys are prohibited.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/turkey/turkey-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring youth",
+      "dates": "April 11–12, 2026.",
+      "status": "2026 spring youth portion",
+      "scopeAndExceptions": "For youth age 6–15; one male turkey or turkey with a visible beard. Resident youth who harvest during youth season may be eligible to take a second bird during the first week of the regular spring season; nonresident youth may take one in either period, not both.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; shotgun shot no larger than No. 4, bows, crossbows, and atlatls are allowed.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/turkey/turkey-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring regular",
+      "dates": "April 20–May 10, 2026.",
+      "status": "2026 spring turkey season; 2027 dates not yet announced on the checked MDC pages",
+      "scopeAndExceptions": "Residents and nonresident landowners may take two bearded turkeys, only one during the first week and not two on the same day; nonresidents may take one bearded turkey.",
+      "additionalRule": "Public-land shooting ends at 1 p.m.; private-land shooting runs to sunset. Telecheck is required by 10 p.m. on the harvest day, before processing, or before leaving Missouri, whichever comes first.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/turkey/turkey-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Dove",
+      "method": "Migratory-bird shotgun hunting",
+      "dates": "Sept. 1–Nov. 29, 2026.",
+      "status": "2026 dove season",
+      "scopeAndExceptions": "All dove species combined: daily limit 15 and possession limit 45. Shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "A Missouri Small Game Hunting Permit and Missouri Migratory Bird Hunting Permit are required unless exempt; migratory-bird methods and baiting rules apply.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/dove/dove-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Teal",
+      "method": "Migratory-bird shotgun hunting",
+      "dates": "Sept. 12–20, 2026.",
+      "status": "2026 teal season",
+      "scopeAndExceptions": "Blue-winged, green-winged, and cinnamon teal only; daily limit 6 and possession limit 18 combined across teal species.",
+      "additionalRule": "Shooting hours are sunrise to sunset. Small Game, Migratory Bird, and Federal Duck Stamp permits are required; similarly colored wood ducks, pintails, and shovelers are not legal teal-season birds.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/waterfowl/waterfowl-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks and Coots",
+      "method": "Migratory-bird shotgun hunting",
+      "dates": "North Zone: Oct. 31–Dec. 29, 2026; Middle Zone: Nov. 7–Dec. 13 and Dec. 19, 2026–Jan. 10, 2027; South Zone: Nov. 26–29 and Dec. 7, 2026–Jan. 31, 2027.",
+      "status": "2026–27 zone waterfowl season",
+      "scopeAndExceptions": "Ducks: daily limit 6, possession 18, with species caps including mallards 4 (no more than 2 females), wood ducks 3, and pintails 3. Coots: daily limit 15, possession 45. Scaup limits change after the first 45 days.",
+      "additionalRule": "Use nontoxic shot in a shotgun no larger than 10 gauge holding no more than three shells. Small Game, Migratory Bird, and Federal Duck Stamp permits are required unless exempt.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/waterfowl/waterfowl-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Geese",
+      "method": "Migratory-bird shotgun hunting",
+      "dates": "Early Canada Goose and Brant: Oct. 3–11, 2026. Canada, Brant, White-fronted, Snow, and Ross’s Goose: Nov. 11, 2026–Feb. 6, 2027.",
+      "status": "2026–27 goose season",
+      "scopeAndExceptions": "Early Canada/brant daily limit 3, possession 9. Regular Canada/brant combined daily limit 3, possession 9; white-fronted daily 2, possession 6; light geese daily 20 with no possession limit.",
+      "additionalRule": "Regular goose hunting requires Small Game, Migratory Bird, and Federal Duck Stamp permits unless exempt; nontoxic shot and plugged shotguns apply.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/waterfowl/waterfowl-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Light Geese",
+      "method": "Conservation Order",
+      "dates": "Feb. 7–Apr. 30, 2027.",
+      "status": "2027 light-goose Conservation Order",
+      "scopeAndExceptions": "Snow, blue, and Ross’s geese only; no daily or possession limit during the Conservation Order.",
+      "additionalRule": "A Conservation Order Permit is required unless the hunter holds a qualifying resident lifetime permit. Electronic calls and shotguns capable of holding more than three shells are allowed; nontoxic shot remains required.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/waterfowl/waterfowl-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Cottontail and Swamp Rabbit",
+      "method": "Small-game hunting",
+      "dates": "Oct. 1, 2026–Feb. 15, 2027.",
+      "status": "2026–27 rabbit season",
+      "scopeAndExceptions": "Daily limit 6, possession 12; no more than 2 swamp rabbits daily and 4 in possession. Jackrabbits are protected and may not be hunted or trapped.",
+      "additionalRule": "Sunrise to sunset. Conservation-area and firearms-deer-season restrictions can narrow methods or access.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Small-game hunting",
+      "dates": "May 23, 2026–Feb. 15, 2027.",
+      "status": "2026–27 squirrel season",
+      "scopeAndExceptions": "Daily limit 10 and possession limit 20; species and area-specific restrictions in the Wildlife Code and conservation-area postings still apply.",
+      "additionalRule": "Check public-area rules before using dogs or hunting during firearms deer portions; a Small Game Hunting Permit is generally required unless exempt.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Small-game hunting",
+      "dates": "Youth-only: Oct. 24–25, 2026. Regular: Nov. 1, 2026–Jan. 15, 2027.",
+      "status": "2026–27 quail season",
+      "scopeAndExceptions": "Daily limit 8 and possession limit 16. Youth-only season is for hunters age 6–15; only male pheasants are subject to the separate pheasant rule, not quail.",
+      "additionalRule": "Youth who lack hunter education must hunt in the immediate presence of a properly licensed mentor; individual conservation areas can impose additional schedules and methods.",
+      "sourceUrl": "https://mdc.mo.gov/sites/default/files/2026-02/Hunting%20Trapping%20Summ%202026_508.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Small-game hunting",
+      "dates": "Youth-only: Oct. 24–25, 2026. Regular: Nov. 1, 2026–Jan. 15, 2027.",
+      "status": "2026–27 pheasant season",
+      "scopeAndExceptions": "Only male pheasants may be taken; daily limit 2 and possession limit 4. Youth-only season is for hunters age 6–15.",
+      "additionalRule": "Leave a foot or fully feathered head attached during transport and storage. Non-certified youth must hunt in the immediate presence of a properly licensed mentor who may not hunt pheasants during the youth season.",
+      "sourceUrl": "https://mdc.mo.gov/sites/default/files/2026-02/Hunting%20Trapping%20Summ%202026_508.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery and firearms",
+      "dates": "Oct. 17–30, 2026.",
+      "status": "2026 quota-controlled bear season",
+      "scopeAndExceptions": "One black bear of either sex; only lone bears may be harvested, and bears in dens or females with cubs may not be taken. The season is managed by Black Bear Management Zone quota and may close early.",
+      "additionalRule": "Call MDC’s quota/closure number before hunting each day. This is not a general over-the-counter opportunity; permit and species-specific requirements apply.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/seasons/bear-season",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident permits",
+      "fact": "Missouri hunters must carry the permit appropriate to the species and residency. Resident and nonresident options differ, and MDC lists separate deer, turkey, small-game, migratory-bird, waterfowl, and furbearer permits; buy through MDC or an authorized vendor before hunting.",
+      "sourceUrl": "https://mdc.mo.gov/permits/hunting-permits",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Migratory bird and waterfowl stamps",
+      "fact": "Dove, rails, snipe, and woodcock generally require a Missouri Small Game Hunting Permit and Migratory Bird Hunting Permit. Ducks, coots, and geese generally require those permits plus a Federal Duck Stamp; the Light Goose Conservation Order uses its own permit exceptions.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/waterfowl/waterfowl-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Deer and turkey tagging and Telecheck",
+      "fact": "Immediately after harvesting deer or turkey, notch the permit. You must Telecheck by 10 p.m. on the harvest day, before processing, or before leaving Missouri, whichever comes first; deer from a CWD-designated county must be checked before leaving that county.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/tagging-and-telecheck",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Missouri requires hunter education for anyone born on or after Jan. 1, 1967, who hunts a firearms season or acts as an adult mentor, subject to youth, landowner, disability, and apprentice exceptions. Certifications from other states are accepted.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/hunter-education",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "A person age 16 or older who is not hunter-education certified may buy the $12.50 Apprentice Hunter Authorization and the needed firearms permit, then hunt in the immediate presence of a properly licensed, hunter-education-certified mentor age 18 or older (or a mentor born before Jan. 1, 1967).",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/hunter-education/apprentice-hunter-program",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Managed-hunt permits and conservation areas",
+      "fact": "MDC managed deer hunts are drawn opportunities on conservation areas and other public properties. A successful applicant buys a managed permit, follows the property’s hunt dates and orientation requirements, and must still follow species tagging and Telecheck rules.",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/managed-hunts-deer",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Managed deer hunt application",
+      "dateOrStatus": "Apply July 1–31, 2026. Hunters may apply online for only one managed deer hunt each year; youth-only applicants cannot also apply for a regular managed deer hunt.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/managed-hunts-deer",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Managed deer hunt drawing results and permit purchase",
+      "dateOrStatus": "Drawing results are available Aug. 15, 2026–Jan. 15, 2027. Successful applicants can purchase the managed deer hunting permit beginning Aug. 15 wherever permits are sold.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/managed-hunts-deer",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Managed deer hunt orientations",
+      "dateOrStatus": "Area-specific orientation dates are listed with each 2026–27 hunt and can fall before the hunt; applicants must attend when the selected hunt requires it. There is no single statewide orientation date.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/deer/managed-hunts-deer/managed-deer-hunts-list-2026-2027",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey dates and managed-turkey application",
+      "dateOrStatus": "MDC had not published 2027 spring turkey dates or a 2027 spring managed-turkey application window on the official pages checked by Dec. 7, 2026; do not infer a date from 2026.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://mdc.mo.gov/hunting-trapping/species/turkey/turkey-regulations",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 season overview",
+      "title": "Hunting Seasons (at a Glance)",
+      "url": "https://mdc.mo.gov/hunting-trapping/seasons",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official deer and turkey regulations",
+      "title": "2026 Fall Deer and Turkey Hunting Regulations and Information",
+      "url": "https://mdc.mo.gov/sites/default/files/2026-06/2026%20FDT_508.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official migratory-bird regulations",
+      "title": "Migratory Bird and Waterfowl Hunting Digest",
+      "url": "https://mdc.mo.gov/sites/default/files/2026-06/2026%20MBWHD_508.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official CWD regulations",
+      "title": "Chronic Wasting Disease Regulations",
+      "url": "https://mdc.mo.gov/hunting-trapping/regulations/chronic-wasting-disease-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official tagging and reporting guidance",
+      "title": "Tagging and Telecheck",
+      "url": "https://mdc.mo.gov/hunting-trapping/tagging-and-telecheck",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Official managed-hunt publication",
+      "title": "Managed Deer Hunts List 2026–2027",
+      "url": "https://mdc.mo.gov/hunting-trapping/species/deer/managed-hunts-deer/managed-deer-hunts-list-2026-2027",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "MDC’s 2026 CWD Management Zone label was removed, but the designated-county sampling map and county-specific feed/mineral restrictions can change; check the current map and station list immediately before hunting.",
+    "Conservation-area managed hunts, youth hunts, orientations, access closures, weapon limits, and area-specific dates are not interchangeable with the statewide season table; the 2026–27 hunt list includes cancelled Columbia Bottoms hunts and many property-specific schedules.",
+    "MDC had not announced 2027 spring turkey dates or a 2027 spring managed-turkey application window on the official pages checked on Dec. 7, 2026; no 2027 date was extrapolated from 2026.",
+    "Waterfowl zone boundaries and federal migratory-bird rules should be checked against MDC’s current digest and any later federal notice before the hunt, especially for scaup timing and species caps."
+  ],
+  "gear": []
+}

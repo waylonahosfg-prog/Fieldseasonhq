@@ -1,0 +1,310 @@
+{
+  "slug": "new-york",
+  "name": "New York",
+  "sortOrder": 13,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-07",
+  "metaDescription": "New York hunting seasons for 2026: Northern and Southern Zone deer, DMPs, turkey, bear, waterfowl, small game and furbearer dates, limits and rules.",
+  "homepageSummary": "New York's Northern and Southern Zones, WMUs and DMPs shape deer, bear, turkey and small-game seasons.",
+  "intro": "New York's 2026–27 hunting calendar is organized around the Northern and Southern Zone boundary, Wildlife Management Units (WMUs), and species-specific privileges. Deer hunters must match the season, WMU, tag and implement: crossbows generally follow bowhunting rules during bow seasons, while regular-season crossbow use is allowed with the required eligibility and license. Deer Management Permits (DMPs) add one antlerless deer in the issued WMU during any open deer season.",
+  "zoneNote": "The Northern-Southern Zone line follows the Salmon River, Route 11, Route 49, Route 365, Route 28, Route 29, Route 4 and Route 22 to Lake Champlain; always verify the WMU and local boundary. WMUs control deer dates, antler restrictions, DMP availability and some implement rules. WMUs 4J and 8C are bow/crossbow-only for deer, while Westchester (3S) and Suffolk (1C) have separate bow-only regular seasons; Suffolk also has a permit-required January firearms season. A bowhunting privilege is required for bow or crossbow use in bowhunting seasons, but regular-season bow/crossbow hunters need the privilege or qualifying bowhunter education; a muzzleloader privilege is required for muzzleloading seasons.",
+  "agency": {
+    "name": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Crossbow",
+      "dates": "Northern Zone early bowhunting: Sept. 27–Oct. 23, 2026; Southern Zone early bowhunting: Oct. 1–Nov. 20, 2026; Southern Zone late bowhunting: Dec. 14–22 and Dec. 26, 2026–Jan. 1, 2027.",
+      "status": "2026–27 published deer seasons",
+      "scopeAndExceptions": "Northern and Southern Zone dates apply only in open WMUs. Late Northern bowhunting is Sept. 27–Oct. 23 in WMUs 5A, 5G, 5J, 6A, 6C, 6G and 6H. Bowhunting privilege required; crossbows may be used in bowhunting seasons where otherwise legal.",
+      "additionalRule": "A bow/crossbow hunter may not possess a firearm during an archery-only season. Big-game bows must meet the 35-pound minimum and use legal broadheads; crossbows must meet the 100-pound minimum peak draw weight and have a working safety.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Regular Firearms",
+      "dates": "Northern Zone regular: Oct. 24–Dec. 6, 2026. Southern Zone regular: Nov. 21–Dec. 13, 2026. Youth firearms season: Oct. 10–12, 2026.",
+      "status": "2026–27 published deer seasons",
+      "scopeAndExceptions": "Open Northern and Southern Zone WMUs only. Antlered deer must have at least one antler with 3 or more points at least 1 inch long in the mandatory antler-restriction WMUs; hunters ages 12–16 are exempt from that restriction. Youth rules and eligible areas apply.",
+      "additionalRule": "Regular-season deer may be taken with legal firearms, muzzleloaders, bows or crossbows when the hunter holds the appropriate privilege or eligibility. Firearm deer/bear hunters and firearm companions must wear the required 250 square inches of fluorescent orange or pink, or qualifying hat.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Northern Zone muzzleloading: Oct. 17–23, 2026 and Dec. 7–13, 2026; Southern Zone muzzleloading: Dec. 14–22 and Dec. 26, 2026–Jan. 1, 2027.",
+      "status": "2026–27 published deer seasons",
+      "scopeAndExceptions": "Dates and either-sex/antlered-only areas vary by the guide's WMU map. Muzzleloaders may not be used in WMUs 3S, 4J or 8C and may be used only in WMU 1C during its January firearms season.",
+      "additionalRule": "A current muzzleloading privilege is required for muzzleloading seasons; it is not required to use a muzzleloader during a regular firearms season. During a muzzleloading season, hunters may not possess a bow or a firearm other than a legal muzzleloader.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Deer Management Permit",
+      "dates": "A DMP authorizes one additional antlerless deer in the specified WMU during any open deer season; the 2026 application window opened Aug. 3, 2026.",
+      "status": "WMU-specific permit opportunity",
+      "scopeAndExceptions": "DMPs are valid only for antlerless deer with no antlers or antlers under 3 inches, only in the issued WMU. Hunters may apply for up to four: two in limited WMUs and two in unlimited/bonus WMUs.",
+      "additionalRule": "DMPs can be transferred between hunters, and there is no limit to the number transferred to a hunter. Unlimited/bonus DMPs can be available throughout the season; leftover limited-unit permits may be announced after the initial process.",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/deer-bear/deer-management-permits",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Bow / Crossbow / Muzzleloader / Firearms",
+      "dates": "Northern Zone: early bow Sept. 19–Oct. 23, early muzzleloader Oct. 17–23, regular Oct. 24–Dec. 6, 2026. Southern Zone: early firearms Sept. 12–27, early bow Oct. 1–Nov. 20, regular Nov. 21–Dec. 13, late bow/muzzleloader Dec. 14–22, 2026.",
+      "status": "2026 published bear seasons",
+      "scopeAndExceptions": "One bear per hunter per year statewide during an open season. Bear hunting in Allegany State Park requires a park permit; WMU and legal-implement map restrictions apply. Westchester is bowhunting-only Oct. 1–Dec. 31.",
+      "additionalRule": "Bear may not be hunted with bait or dogs. In the Southern Zone, hunters may not shoot a cub, shoot from a group of bears, or take a bear from its den. A bear tag comes with the hunting license.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow / Muzzleloading Shotgun",
+      "dates": "Fall season: Oct. 1–14, 2026 in open areas. Spring youth season: April 24–25, 2027. Spring regular season: May 1–31, 2027 in all open areas.",
+      "status": "2026 fall and 2027 spring seasons published",
+      "scopeAndExceptions": "Fall bag limit is one bird of either sex. Spring bag limit is two bearded birds, no more than one per day and no more than one in WMU 1C. Spring shooting hours are one-half hour before sunrise to noon; youth bag limit is one bearded bird.",
+      "additionalRule": "A turkey permit is required. Crossbows may be used only by hunters 14 or older and not in Westchester or Suffolk counties. No rifles, air guns, bullet-firing handguns, bait or electronic calls; dogs are prohibited in spring but allowed in fall.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgturkey.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Gray, Black and Fox Squirrel",
+      "method": "Firearms / Bow / Crossbow",
+      "dates": "Most of New York: Sept. 1, 2026–Feb. 28, 2027. Long Island and NYC: Nov. 1, 2026–Feb. 28, 2027.",
+      "status": "2026–27 published small-game season",
+      "scopeAndExceptions": "Daily bag limit is six total, regardless of species. WMU 2A is falconry-only. Red squirrels are unprotected and may be hunted at any time without limit.",
+      "additionalRule": "Hunting hours are sunrise to sunset. Crossbows may not be possessed afield in the Northern Zone while hunting small game with a dog or while accompanied by a dog, except for coyote hunting.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Firearms / Bow / Crossbow / Dogs",
+      "dates": "Most open areas: Oct. 1, 2026–Mar. 21, 2027; Long Island: Nov. 1, 2026–Feb. 28, 2027; WMU 2A is closed.",
+      "status": "2026–27 published small-game season",
+      "scopeAndExceptions": "Daily bag limit is six. Exact open-area map and local restrictions apply; hunting hours are sunrise to sunset.",
+      "additionalRule": "Dogs are permitted for small game subject to general and Northern Zone firearm/crossbow restrictions. Air guns may be used for rabbits and hares but not for waterfowl, pheasant, turkey or big game.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Varying Hare",
+      "method": "Firearms / Bow / Crossbow / Dogs",
+      "dates": "Open-area dates include Oct. 1, 2026–Mar. 21, 2027, Dec. 14, 2026–Feb. 28, 2027, or Jan. 1–31, 2027 depending on the mapped area; some areas are closed.",
+      "status": "2026–27 published WMU schedule",
+      "scopeAndExceptions": "Daily bag limits are two or six depending on the mapped area. Hunters must consult the guide's hare map and WMU boundaries before hunting.",
+      "additionalRule": "Hunting hours are sunrise to sunset. Crossbow possession in the Northern Zone is restricted when hunting small game with or alongside a dog, except coyote hunting.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Bow",
+      "dates": "Regular season dates vary by mapped area: Oct. 1, 2026–Feb. 28, 2027; Oct. 17, 2026–Feb. 28, 2027; Oct. 17–Dec. 31, 2026; or Nov. 1–Dec. 31, 2026. Youth dates include Sept. 26–27, Oct. 10–11, and Oct. 24–25 by area.",
+      "status": "2026–27 published mapped season",
+      "scopeAndExceptions": "Daily limit is two cocks in most areas, with specific map exceptions allowing four birds or cocks and hens; east of Shinnecock Canal and Inlet, cocks only. WMU 2A is falconry-only.",
+      "additionalRule": "Hunting hours are sunrise to sunset. Rifles and handguns may not be used for pheasant; check the guide map for the applicable area and youth hunt date.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Shotgun / Bow",
+      "dates": "Most open areas: Oct. 1, 2026–Feb. 28, 2027; Long Island: Nov. 1–Dec. 31, 2026; WMU 2A is closed.",
+      "status": "2026–27 published small-game season",
+      "scopeAndExceptions": "Daily limit is four. Hunting hours are sunrise to sunset, and the guide's mapped open areas control.",
+      "additionalRule": "Rifles and handguns may not be used for upland game birds. Confirm public-land or WMA rules separately because individual properties may be more restrictive.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Coyote",
+      "method": "Firearms / Bow / Crossbow",
+      "dates": "Oct. 1, 2026–Mar. 28, 2027 statewide except Long Island and New York City.",
+      "status": "2026–27 published furbearer season",
+      "scopeAndExceptions": "No bag limit. Coyotes may be hunted day or night; local discharge ordinances and firearm restrictions still apply.",
+      "additionalRule": "Furbearers require a hunting license, not merely a trapping license. Electronic calls are allowed, and spotlights, night vision, thermal and laser devices are permitted subject to spotlight laws.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgfurbearer.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Bobcat",
+      "method": "Firearms / Bow / Crossbow",
+      "dates": "Most open areas: Oct. 25, 2026–Feb. 15, 2027; the Northern Zone segment is Oct. 25–Nov. 20, 2026; Long Island and NYC are closed.",
+      "status": "2026–27 published furbearer season",
+      "scopeAndExceptions": "No bag limit. A harvested bobcat requires a completed furbearer possession tag and pelt or unskinned-animal sealing.",
+      "additionalRule": "Hunting hours are after sunrise on opening day and any hour, day or night, for the rest of the open season. Verify the mapped zone before hunting.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgfurbearer.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Raccoon, Fox, Skunk, Opossum and Weasel",
+      "method": "Firearms / Bow / Crossbow",
+      "dates": "Most of New York: Oct. 25, 2026–Feb. 15, 2027. Long Island and NYC: Nov. 1, 2026–Feb. 25, 2027.",
+      "status": "2026–27 published furbearer season",
+      "scopeAndExceptions": "No bag limits. Weasel may be hunted only from sunrise to sunset; the other listed species may be hunted day or night after opening day.",
+      "additionalRule": "A hunting license is required; a trapping license alone does not authorize furbearer hunting. Calls, including electronic calls, may be used.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgfurbearer.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Ducks and Coots",
+      "method": "Shotgun / Falconry",
+      "dates": "2026–27 duck seasons vary by waterfowl zone: Northeast Oct. 10–Nov. 29 and Dec. 12–20; Western Oct. 10–Nov. 1 and Dec. 5–Jan. 10; Southeast Oct. 10–Nov. 1 and Dec. 5–Jan. 10; Lake Champlain Oct. 10–Nov. 8 and Nov. 21–Dec. 27; Long Island Nov. 21–29 and Dec. 12–Jan. 31.",
+      "status": "2026–27 published waterfowl seasons",
+      "scopeAndExceptions": "Duck daily limit is six and coot daily limit is 15; possession limits are 18 and 45. The duck limit includes mergansers and sea ducks with species caps, no harlequin ducks, and zone-specific scaup exceptions.",
+      "additionalRule": "HIP registration is required. Waterfowl hunters age 16 or older need a federal duck stamp. Nontoxic shot is required, and waterfowl shotguns are generally limited to three shells unless exempted by federal/state rules.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Shotgun / Falconry",
+      "dates": "September season: Sept. 1–25, 2026 in most goose areas, with Central and Eastern areas Sept. 8–30. Regular dates vary by area: Northeast Oct. 24–Nov. 29 and Dec. 12–19; West Central Nov. 7–Dec. 21; South Oct. 24–Jan. 11; Western Nov. 7–Feb. 21; Central Nov. 21–29 and Dec. 5–Feb. 3; Eastern Nov. 21–29 and Dec. 5–Jan. 24.",
+      "status": "2026–27 published waterfowl seasons",
+      "scopeAndExceptions": "Daily limit is 15 during the September season. Regular limits are three in Northeast, West Central, East Central and Hudson Valley; five South; eight Western; three Central; and two Eastern. Cackling and white-fronted geese count toward Canada-goose limits.",
+      "additionalRule": "September shooting hours extend to one-half hour after sunset when other waterfowl seasons are closed. Nontoxic shot and HIP apply; check the exact goose hunting area and WMU boundary.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Snow Goose and Brant",
+      "method": "Shotgun",
+      "dates": "Snow goose dates vary by zone, including Oct. 1–Dec. 31 and Feb. 26–Mar. 10 in Northeast/Lake Champlain, Nov. 24–Mar. 10 in several southern zones, and Jan. 2–31 in the Southeast. Brant dates vary by zone, generally Oct. 10–Nov. 8 or Nov. 24–Mar. 10.",
+      "status": "2026–27 published waterfowl seasons",
+      "scopeAndExceptions": "Snow goose daily limit is 25 with no possession limit; brant daily limit is one with possession limit three. Snow goose conservation-order regulatory changes were noted as pending in the guide.",
+      "additionalRule": "Snow goose shooting hours may extend to one-half hour after sunset Jan. 16–Apr. 15 when other waterfowl seasons are closed, but hunters must verify current DEC notices before hunting.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "species": "Woodcock, Snipe, Rails, Gallinules and Crow",
+      "method": "Shotgun / Falconry",
+      "dates": "Upstate woodcock and crow: Oct. 1–Nov. 14 and Sept. 1–Mar. 31; upstate snipe, Virginia/sora rails and gallinules: Sept. 1–Nov. 9. Long Island woodcock: Oct. 1–Nov. 14; Long Island snipe, rails and gallinules are closed.",
+      "status": "2026–27 published migratory/small-game seasons",
+      "scopeAndExceptions": "Woodcock limit is three per day and nine possession; snipe, Virginia/sora rails and gallinules each allow eight per day and 24 possession; crow has no bag limit and is open Friday–Monday only. NYC is closed for listed species.",
+      "additionalRule": "HIP is required except for crow. Federal duck stamp is not required for these species. Nontoxic shot is required for snipe, rails and gallinules but not woodcock or crow.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting license",
+      "fact": "The annual hunting license includes big-game and small-game privileges: resident ages 16–69 pay $22, resident 70+ pay $5, resident ages 12–15 pay $5, and nonresidents age 16+ pay $100 or ages 12–15 pay $5. Licenses run Sept. 1–Aug. 31.",
+      "sourceUrl": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/hunting-license",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Bowhunting, crossbow and muzzleloader privileges",
+      "fact": "Bowhunting privilege is required for bow/crossbow during bow seasons; regular-season bow/crossbow hunters need that privilege or qualifying bowhunter education. Muzzleloading privilege is required for muzzleloading seasons. Crossbow users must meet the state's minimum 100-pound draw weight and safety requirements.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htggeneralinfo.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Turkey permit and big-game tags",
+      "fact": "A turkey permit is mandatory and supplies two spring and one fall carcass tags. The hunting license supplies the bear tag and deer tags; DMPs are separate antlerless permits valid only in the issued WMU.",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgturkey.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Hunter education and mentored youth",
+      "fact": "First-time hunters must complete hunter education before buying a hunting license; first-time bowhunters also need bowhunter education or an accepted prior bow privilege. Junior hunters ages 12–15 must follow accompaniment and written-permission rules, with age-specific deer, bear, bow and crossbow privileges.",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/hunter-education",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Tagging and harvest reporting",
+      "fact": "Deer, bear and turkey harvests must be reported. E-tag users report immediately in HuntFishNY; paper-tag users must complete and attach the tag and report within 48 hours by phone, online or app. Deer and bear tags must remain with the carcass as required during transfer or transport.",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/report-your-harvest",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "topic": "Migratory bird licensing",
+      "fact": "Migratory game-bird hunters need a New York hunting license and annual HIP registration, except that HIP is not required for crow. Waterfowl hunters age 16 or older also need a federal duck stamp; it is not required for coot, rails, gallinules, woodcock or snipe.",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/regulations",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "DMP applications for limited WMUs",
+      "dateOrStatus": "Applications opened Aug. 3, 2026 and had to be submitted by close of business Oct. 1, 2026. The 2026 limited-unit deadline has passed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/deer-bear/deer-management-permits",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "DMP applications for unlimited/bonus WMUs",
+      "dateOrStatus": "Applications may be submitted throughout the hunting season in eligible unlimited/bonus WMUs; leftover availability and specific WMUs are dynamic and must be checked with DEC before applying.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dec.ny.gov/things-to-do/hunting/deer-bear/deer-management-permits",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "Leftover and transferred DMPs",
+      "dateOrStatus": "DEC may announce leftover limited-unit DMPs beginning around Nov. 1, 2026, generally through license-issuing agents; transferred DMP supply and eligibility are dynamic.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey permit and youth hunt",
+      "dateOrStatus": "The official guide publishes spring youth dates of April 24–25, 2027 and regular spring dates of May 1–31, 2027; no separate 2027 application deadline beyond the annual turkey-permit requirement was published in the checked sources.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://dec.ny.gov/sites/default/files/2024-07/htgturkey.pdf",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "2026–2027 New York Hunting & Trapping Regulations Guide",
+      "url": "https://dec.ny.gov/things-to-do/hunting/hunting-trapping-regulations",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Big game regulations",
+      "title": "2026–2027 Big Game Hunting Guide",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Turkey regulations",
+      "title": "2026–2027 Turkey Hunting Regulations",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgturkey.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Small-game regulations",
+      "title": "2026–2027 Small Game Hunting Regulations",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Migratory game bird regulations",
+      "title": "2026–2027 Migratory Game Bird Seasons and Bag Limits",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "Furbearer regulations",
+      "title": "2026–2027 Furbearer Hunting and Trapping Regulations",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgfurbearer.pdf",
+      "verifiedOn": "2026-12-07"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual WMU, WMA, state-land, Long Island managed-area and municipal schedules can be narrower than the statewide guide tables; verify the exact local unit, access permit, dates, legal implements and check-in rules before hunting.",
+    "DMP availability, leftover permits, bonus permits, transfer inventory and selection odds are dynamic; the published 2026 application deadline for limited WMUs has passed, while eligible unlimited/bonus and leftover units may change.",
+    "The official guide notes pending regulatory changes affecting the snow goose conservation order; verify DEC's current waterfowl notice before relying on any conservation-order dates or extended shooting hours.",
+    "No separate 2027–28 season calendar was used or manufactured. The entry reports only official 2026–27 license-year dates and the published spring 2027 turkey dates; emergency closures, CWD controls and future notices may supersede them."
+  ],
+  "gear": []
+}
