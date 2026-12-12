@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FieldGraphics, { getSpeciesGraphicVariant } from '../../components/FieldGraphics.astro';
 import { GEAR_CATALOG } from '../../data/gearCatalog';
+import { getSpeciesFieldGuide } from '../../data/speciesGuides';
 import { slugifySpecies, formatEvergreenStatus } from '../../utils/formatters';
 
 export function getStaticPaths() {
@@ -25,12 +26,41 @@ const { state, speciesName, speciesSlug } = Astro.props;
 const canonical = `https://fieldseasonhq.com/${state.slug}/${speciesSlug}/`;
 const parentUrl = `https://fieldseasonhq.com/${state.slug}/`;
 const title = `${state.name} ${speciesName} Season Dates 2026–2027 | Field Season HQ`;
-const description = `Official ${state.name} ${speciesName.toLowerCase()} hunting season dates for 2026–2027, legal methods, bag limits, license rules, and ${state.agency.name} regulation links.`;
+const description = `Official ${state.name} ${speciesName.toLowerCase()} hunting season dates for 2026–2027, legal methods, scouting tactics, gear checklist, and ${state.agency.name} regulation links.`;
 
 const speciesFacts = (state.seasonFacts || []).filter((f: any) => f.species === speciesName);
 const allSpecies = [...new Set((state.seasonFacts || []).map((f: any) => f.species))] as string[];
 const siblingSpecies = allSpecies.filter((sp) => sp !== speciesName);
 const graphicVariant = getSpeciesGraphicVariant(speciesName);
+const fieldGuide = getSpeciesFieldGuide(speciesName);
+
+const SOUTHEAST_GULF_SLUGS = new Set([
+  'alabama', 'arkansas', 'florida', 'georgia', 'kentucky', 'louisiana',
+  'mississippi', 'north-carolina', 'oklahoma', 'south-carolina', 'tennessee',
+  'texas', 'virginia', 'west-virginia', 'puerto-rico', 'us-virgin-islands'
+]);
+const WEST_MOUNTAINS_SLUGS = new Set([
+  'alaska', 'arizona', 'california', 'colorado', 'hawaii', 'idaho',
+  'montana', 'nevada', 'new-mexico', 'oregon', 'utah', 'washington', 'wyoming',
+  'guam', 'american-samoa', 'northern-mariana-islands'
+]);
+
+function getRegionalNote(guide: typeof fieldGuide, stateSlug: string): { label: string; text: string } | null {
+  if (!guide?.regionalNotes) return null;
+  if (SOUTHEAST_GULF_SLUGS.has(stateSlug) && guide.regionalNotes.southeastAndGulf) {
+    return { label: 'Southeast & Gulf Regional Notes', text: guide.regionalNotes.southeastAndGulf };
+  }
+  if (WEST_MOUNTAINS_SLUGS.has(stateSlug) && guide.regionalNotes.westAndMountains) {
+    return { label: 'West & Mountains Regional Notes', text: guide.regionalNotes.westAndMountains };
+  }
+  if (guide.regionalNotes.northeastAndMidwest) {
+    return { label: 'Northeast & Midwest Regional Notes', text: guide.regionalNotes.northeastAndMidwest };
+  }
+  const fallback = guide.regionalNotes.southeastAndGulf || guide.regionalNotes.westAndMountains;
+  return fallback ? { label: 'Regional Field Notes', text: fallback } : null;
+}
+
+const regionalNote = getRegionalNote(fieldGuide, state.slug);
 
 const spLower = speciesName.toLowerCase();
 const matchedGear = GEAR_CATALOG.filter((item) => {
@@ -78,15 +108,19 @@ const webPageSchema = {
             <li aria-current="page">{speciesName}</li>
           </ol>
         </nav>
-        <span class="eyebrow">{state.name} · {state.year || '2026–27'} Species Dossier</span>
+        <span class="eyebrow">
+          {state.name} · {state.year || '2026–27'} Species Dossier
+          {fieldGuide && ` · ${fieldGuide.scientificName}`}
+        </span>
         <h1>{state.name} {speciesName} Season Dates 2026–2027</h1>
-        <p>Verified {state.name} {speciesName.toLowerCase()} season windows, legal hunting methods, zone exceptions, and direct {state.agency.name} regulatory citations.</p>
+        <p>Verified {state.name} {speciesName.toLowerCase()} season windows, legal hunting methods, habitat scouting notes, and direct {state.agency.name} regulatory citations.</p>
         <div class="state-meta">
           <span>Agency: <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a></span>
           <span>Verified: <time datetime={state.verifiedOn}>{state.verifiedOn}</time></span>
         </div>
         <nav class="quick-links" aria-label="On this page">
           <a href="#dates">Season dates</a>
+          {fieldGuide && <a href="#fieldcraft">Biology &amp; tactics</a>}
           <a href="#gear">{speciesName} gear</a>
           <a href="#rules">License &amp; rules</a>
           <a href={`/${state.slug}/`}>All {state.name} seasons</a>
@@ -143,6 +177,58 @@ const webPageSchema = {
 
     {state.zoneNote && <div class="notice"><p><strong>Unit and zone note:</strong> {state.zoneNote}</p></div>}
   </section>
+
+  {fieldGuide && (
+    <section class="container content-section" id="fieldcraft">
+      <span class="section-kicker">{fieldGuide.category} · Natural History &amp; Fieldcraft</span>
+      <h2>{speciesName} biology, scouting &amp; field tactics</h2>
+      <p class="lead">{fieldGuide.overview}</p>
+
+      <div class="fieldcraft-grid">
+        <article class="fieldcraft-card">
+          <span class="info-card-index">01 // BIOLOGICAL TIMING</span>
+          <h3>Peak Activity &amp; Seasonal Cues</h3>
+          <p>{fieldGuide.peakActivityWindow}</p>
+        </article>
+
+        {regionalNote && (
+          <article class="fieldcraft-card fieldcraft-card-accent">
+            <span class="info-card-index">02 // {state.name.toUpperCase()} CONTEXT</span>
+            <h3>{regionalNote.label}</h3>
+            <p>{regionalNote.text}</p>
+          </article>
+        )}
+      </div>
+
+      <div class="fieldcraft-columns">
+        <div class="fieldcraft-panel">
+          <span class="info-card-index">03 // SIGN &amp; TERRAIN</span>
+          <h3>Habitat &amp; Pre-Season Scouting</h3>
+          <ul class="fieldcraft-list">
+            {fieldGuide.habitatAndScouting.map((tip) => (
+              <li>{tip}</li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="fieldcraft-panel">
+          <span class="info-card-index">04 // APPROACH &amp; SETUP</span>
+          <h3>In-Season Field Tactics</h3>
+          <ul class="fieldcraft-list">
+            {fieldGuide.fieldTactics.map((tactic) => (
+              <li>{tactic}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top: 1.4rem;">
+        <span class="info-card-index">05 // SHOT SELECTION &amp; MEAT CARE</span>
+        <h2>Field Dressing, Cooling &amp; Safe Handling</h2>
+        <p>{fieldGuide.fieldCareAndPrep}</p>
+      </div>
+    </section>
+  )}
 
   <section class="container content-section" id="gear">
     <span class="section-kicker">Field kit</span>
