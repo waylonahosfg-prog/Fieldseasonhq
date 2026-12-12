@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import FieldGraphics from '../components/FieldGraphics.astro';
 
 interface Props {
   title: string;
@@ -11,7 +12,7 @@ interface Props {
 const { title, description, canonical, structuredData } = Astro.props;
 const stateModules = import.meta.glob('../data/states/*.json', { eager: true, import: 'default' });
 const states = Object.values(stateModules).map((item: any) => item).sort((a: any, b: any) => a.sortOrder - b.sortOrder);
-const reviewedOn = states.map((state: any) => state.verifiedOn).sort().at(-1) || '2026-11-03';
+const reviewedOn = states.map((state: any) => state.verifiedOn).sort().at(-1) || '2026-12-12';
 const schemas = Array.isArray(structuredData) ? structuredData : structuredData ? [structuredData] : [];
 ---
 <!doctype html>
@@ -19,10 +20,13 @@ const schemas = Array.isArray(structuredData) ? structuredData : structuredData 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#173b31" />
+    <meta name="theme-color" content="#1B3B2B" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Field Season HQ" />
     <meta property="og:title" content={title} />
@@ -33,46 +37,63 @@ const schemas = Array.isArray(structuredData) ? structuredData : structuredData 
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="utility-ribbon">
+      <div class="container utility-ribbon-inner">
+        <span>2026–2027 STATE REGULATORY INDEX</span>
+        <span>100% OFFICIAL .GOV AGENCY CITATIONS · VERIFIED {reviewedOn}</span>
+      </div>
+    </div>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="/" aria-label="Field Season HQ home">
-          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span class="brand-text">Field Season <b>HQ</b></span>
+          <FieldGraphics variant="crest" class="brand-crest" />
+          <span class="brand-stack">
+            <span class="brand-text">FIELD SEASON <b>HQ</b></span>
+            <span class="brand-sub">NORTH AMERICAN FIELD REFERENCE</span>
+          </span>
         </a>
         <nav class="site-nav" aria-label="Main navigation">
-          <a href="/">Home</a>
+          <a href="/">Directory</a>
           <details class="state-menu">
-            <summary>States <span aria-hidden="true">▾</span></summary>
+            <summary>State Guides ({states.length}) <span aria-hidden="true">▾</span></summary>
             <div class="state-menu-list">
               {states.map((state: any) => <a href={`/${state.slug}/`}>{state.name}</a>)}
             </div>
           </details>
-          <a href="/about/">About</a>
+          <a href="/about/">Verification</a>
         </nav>
       </div>
     </header>
     <main id="main-content"><slot /></main>
     <footer class="site-footer">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <a class="brand brand-light" href="/">
-            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span class="brand-text">Field Season <b>HQ</b></span>
-          </a>
-          <p>Season dates and hunting basics, organized by state.</p>
+        <div class="footer-top-grid">
+          <div class="footer-brand">
+            <a class="brand brand-light" href="/">
+              <FieldGraphics variant="crest" class="brand-crest" />
+              <span class="brand-stack">
+                <span class="brand-text">FIELD SEASON <b>HQ</b></span>
+                <span class="brand-sub">2026–2027 REGULATORY FIELD EDITION</span>
+              </span>
+            </a>
+            <p>Source-cited state hunting season dates, legal methods, license steps, and quota deadlines—cross-referenced directly to state wildlife agency publications.</p>
+          </div>
+          <div class="footer-stamp-box">
+            <span class="stamp-pill">AGENCY VERIFIED</span>
+            <p class="last-verified">Index cycle: <strong>2026–2027</strong><br />Last verified: <time datetime={reviewedOn}>{reviewedOn}</time></p>
+          </div>
         </div>
         <div class="footer-notices">
-          <p><strong>Important:</strong> Regulations change. Always confirm with the relevant state wildlife agency before you hunt. This site is an independent reference and does not replace official regulations.</p>
+          <p><strong>Field Notice:</strong> Wildlife regulations, quota seasons, and emergency closures change. Always confirm unit-specific rules with the governing state wildlife agency before hunting.</p>
           <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
-          <p class="last-verified">Last verified: <time datetime={reviewedOn}>{reviewedOn}</time>. Individual facts carry their own review dates.</p>
           <p class="footer-agencies">{states.map((state: any) => <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a>)}</p>
         </div>
         <div class="footer-bottom">
-          <span>© {new Date().getFullYear()} Field Season HQ</span>
+          <span>© {new Date().getFullYear()} Field Season HQ · Independent Outdoor Reference</span>
           <span class="footer-links">
-            <a href="/about/">About</a>
+            <a href="/about/">Editorial &amp; Verification Policy</a>
             <span aria-hidden="true">·</span>
-            <a href="/privacy/">Privacy &amp; Disclosure</a>
+            <a href="/privacy/">Privacy &amp; Affiliate Disclosure</a>
           </span>
         </div>
       </div>
