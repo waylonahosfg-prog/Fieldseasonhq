@@ -1,0 +1,137 @@
+---
+interface Props {
+  variant?: 'crest' | 'deer' | 'elk' | 'turkey' | 'waterfowl' | 'bear' | 'upland' | 'smallgame' | 'compass';
+  class?: string;
+}
+
+const { variant = 'crest', class: className = '' } = Astro.props;
+
+export function getSpeciesGraphicVariant(speciesName: string): 'deer' | 'elk' | 'turkey' | 'waterfowl' | 'bear' | 'upland' | 'smallgame' | 'compass' {
+  const s = (speciesName || '').toLowerCase();
+  if (/deer|pronghorn|antelope|sheep|goat|javelina|hog|pig/.test(s)) return 'deer';
+  if (/elk|moose|caribou/.test(s)) return 'elk';
+  if (/turkey/.test(s)) return 'turkey';
+  if (/duck|goose|geese|waterfowl|teal|mallard|coot|snipe|rail|swan|merganser/.test(s)) return 'waterfowl';
+  if (/bear|lion|wolf|coyote|fox/.test(s)) return 'bear';
+  if (/pheasant|quail|grouse|dove|partridge|chukar|woodcock|ptarmigan|francolin/.test(s)) return 'upland';
+  if (/squirrel|rabbit|hare/.test(s)) return 'smallgame';
+  return 'compass';
+}
+---
+
+{variant === 'crest' && (
+  <svg class={className} viewBox="0 0 44 44" width="38" height="38" fill="none" aria-hidden="true">
+    <circle cx="22" cy="22" r="20" fill="#1B3B2B" stroke="#D9531E" stroke-width="2" />
+    <circle cx="22" cy="22" r="16.5" stroke="#E5DFD0" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 2" />
+    <path d="M22 6L24.8 18.2L37 21L24.8 23.8L22 36L19.2 23.8L7 21L19.2 18.2L22 6Z" fill="#F7F4EB" />
+    <path d="M22 6L24.8 18.2L22 21V6Z" fill="#D9531E" />
+    <circle cx="22" cy="21" r="2.6" fill="#1B3B2B" stroke="#F7F4EB" stroke-width="1.2" />
+  </svg>
+)}
+
+{variant === 'compass' && (
+  <svg class={className} viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35" />
+    <circle cx="60" cy="60" r="46" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.45" />
+    <path d="M60 12L66 54L108 60L66 66L60 108L54 66L12 60L54 54L60 12Z" stroke="currentColor" stroke-width="1.6" fill="currentColor" fill-opacity="0.06" />
+    <path d="M32 32L56 56M88 32L64 56M32 88L56 64M88 88L64 64" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5" />
+    <circle cx="60" cy="60" r="6" fill="#D9531E" />
+    <text x="60" y="23" text-anchor="middle" fill="currentColor" font-family="monospace" font-size="8" font-weight="700">N</text>
+  </svg>
+)}
+
+{variant === 'deer' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M52 44C42 34 36 22 41 11M41 22C34 20 30 15 31 9M45 31C37 31 32 28 31 23" />
+      <path d="M74 44C84 34 90 22 85 11M85 22C92 20 96 15 95 9M81 31C89 31 94 28 95 23" />
+      <path d="M50 46L42 52L46 60L53 56" />
+      <path d="M76 46L84 52L80 60L73 56" />
+      <path d="M53 45C58 42 68 42 73 45L76 63C76 72 70 81 63 83C56 81 50 72 50 63L53 45Z" fill="currentColor" fill-opacity="0.06" />
+      <circle cx="57" cy="58" r="1.8" fill="currentColor" />
+      <circle cx="69" cy="58" r="1.8" fill="currentColor" />
+      <path d="M59 75L63 78L67 75" />
+      <path d="M47 83C52 93 56 102 63 108C70 102 74 93 79 83" />
+      <path d="M24 96C36 89 45 86 52 86M116 96C104 89 95 86 88 86" stroke-opacity="0.55" />
+    </g>
+  </svg>
+)}
+
+{variant === 'elk' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54 46C40 35 26 22 24 8M36 28C27 29 21 25 19 19M44 36C34 39 28 37 25 32M30 18C23 17 19 13 19 8" />
+      <path d="M76 46C90 35 104 22 106 8M94 28C103 29 109 25 111 19M86 36C96 39 102 37 105 32M100 18C107 17 111 13 111 8" />
+      <path d="M55 47C61 44 69 44 75 47L78 68C77 77 71 85 65 87C59 85 53 77 52 68L55 47Z" fill="currentColor" fill-opacity="0.06" />
+      <path d="M44 82C49 95 56 104 65 110C74 104 81 95 86 82" />
+      <path d="M49 87L56 96L65 92L74 96L81 87" stroke-opacity="0.65" />
+      <circle cx="59" cy="60" r="1.8" fill="currentColor" />
+      <circle cx="71" cy="60" r="1.8" fill="currentColor" />
+    </g>
+  </svg>
+)}
+
+{variant === 'turkey' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 76C26 52 42 26 70 26C98 26 114 52 108 76" fill="currentColor" fill-opacity="0.05" />
+      <path d="M38 76C34 56 47 34 70 34C93 34 106 56 102 76" stroke-dasharray="3 3" />
+      <path d="M70 26V48M52 31L60 50M88 31L80 50M39 44L54 56M101 44L86 56" stroke-opacity="0.6" />
+      <ellipse cx="70" cy="74" rx="22" ry="17" fill="currentColor" fill-opacity="0.08" />
+      <path d="M70 57C70 48 75 43 79 45C82 47 80 53 76 56" />
+      <path d="M75 56L76 68" stroke-width="2.2" />
+      <path d="M63 91L59 106M77 91L81 106M54 106H64M76 106H86" />
+    </g>
+  </svg>
+)}
+
+{variant === 'waterfowl' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 68C36 56 54 54 72 60C82 50 86 36 96 34C104 33 109 39 108 45L120 48L107 52C103 64 94 76 74 80C54 83 34 78 24 68Z" fill="currentColor" fill-opacity="0.07" />
+      <path d="M46 64C58 60 72 62 80 68C68 73 54 72 46 64Z" />
+      <path d="M88 47C94 49 100 49 105 47" />
+      <circle cx="99" cy="41" r="1.6" fill="currentColor" />
+      <path d="M18 88C32 85 44 91 58 88C72 85 84 91 98 88C108 86 116 89 122 88" stroke-opacity="0.55" />
+      <path d="M30 97C46 95 60 100 76 97C90 95 102 99 114 97" stroke-opacity="0.35" />
+    </g>
+  </svg>
+)}
+
+{variant === 'bear' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="44" cy="36" r="8" />
+      <circle cx="96" cy="36" r="8" />
+      <path d="M42 44C46 34 57 30 70 30C83 30 94 34 98 44C103 55 102 71 93 80C86 87 78 90 70 90C62 90 54 87 47 80C38 71 37 55 42 44Z" fill="currentColor" fill-opacity="0.07" />
+      <ellipse cx="70" cy="70" rx="13" ry="11" />
+      <path d="M66 66H74L70 71L66 66Z" fill="currentColor" />
+      <circle cx="56" cy="54" r="2" fill="currentColor" />
+      <circle cx="84" cy="54" r="2" fill="currentColor" />
+      <path d="M34 98C48 92 92 92 106 98" stroke-opacity="0.45" />
+    </g>
+  </svg>
+)}
+
+{variant === 'upland' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 78L52 66C58 54 70 48 82 52C88 44 96 42 102 46L112 49L102 53C99 64 90 74 74 76L22 83L16 78Z" fill="currentColor" fill-opacity="0.07" />
+      <path d="M58 63C68 58 80 60 86 66C76 70 64 69 58 63Z" />
+      <circle cx="95" cy="48" r="1.6" fill="currentColor" />
+      <path d="M72 76L68 96M82 75L84 96M62 96H73M79 96H90" />
+      <path d="M24 98H116" stroke-opacity="0.35" stroke-dasharray="4 4" />
+    </g>
+  </svg>
+)}
+
+{variant === 'smallgame' && (
+  <svg class={className} viewBox="0 0 140 120" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M52 84C34 82 26 66 32 48C37 33 50 28 58 36C63 41 60 51 53 54" />
+      <path d="M54 84C54 68 62 56 74 54C75 45 81 40 88 42C94 44 96 51 92 57C95 65 92 78 82 84H54Z" fill="currentColor" fill-opacity="0.07" />
+      <circle cx="86" cy="48" r="1.6" fill="currentColor" />
+      <path d="M52 88H96" stroke-opacity="0.45" />
+    </g>
+  </svg>
+)}
