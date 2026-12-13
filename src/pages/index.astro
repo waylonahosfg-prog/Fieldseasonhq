@@ -65,8 +65,8 @@ const STATE_ABBR: Record<string, string> = {
   wyoming: 'WY'
 };
 
-const title = 'Field Season HQ | 2026–2027 State Hunting Season Dates & Rules';
-const description = 'Verified 2026–2027 hunting season dates, license requirements, hunter education rules, draw deadlines, and official wildlife agency citations by state.';
+const title = 'Field Season HQ | 2026–2027 Hunting Season Dates & Field Guides by State';
+const description = 'Check 2026–2027 hunting season dates, weapon rules, license requirements, hunter education rules, and draw deadlines by state, linked to state wildlife agencies.';
 const canonical = 'https://fieldseasonhq.com/';
 
 const websiteSchema = {
@@ -81,25 +81,25 @@ const websiteSchema = {
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="eyebrow">2026–2027 Regulatory Field Index</span>
-        <h1>Verified Hunting Season Dates &amp; Field Basics by State</h1>
-        <p>Source-cited 2026–2027 season windows, legal methods, licensing steps, hunter education thresholds, and draw deadlines—linked directly to official state wildlife agency booklets.</p>
+        <span class="eyebrow">2026–27 Hunting Seasons</span>
+        <h1>Hunting Season Dates, Tags &amp; Field Guides by State</h1>
+        <p>Find opening days, legal weapon windows, license steps, and draw deadlines for your state, with every date linked straight to the official state wildlife agency booklet.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#states">Browse Live State Dossiers ({states.length})</a>
-          <a class="btn btn-secondary" href="/about/">Verification Standards</a>
+          <a class="btn btn-primary" href="#states">Browse State Guides ({states.length})</a>
+          <a class="btn btn-secondary" href="/about/">How We Check Dates</a>
         </div>
       </div>
-      <aside class="hero-panel" aria-label="Coverage snapshot">
+      <aside class="hero-panel" aria-label="2026–27 Field Book">
         <div class="hero-panel-top">
-          <h2>Field Edition Index</h2>
-          <span class="stamp-pill">AGENCY VERIFIED</span>
+          <h2>2026–27 Field Book</h2>
+          <span class="stamp-pill">UPDATED</span>
         </div>
         <ul>
-          <li><span>Jurisdictions live</span><strong>{states.length} States Published</strong></li>
-          <li><span>Dedicated species guides</span><strong>{totalSpeciesPages}+ Pages</strong></li>
-          <li><span>Regulatory cycle</span><strong>2026–2027</strong></li>
-          <li><span>Primary sources</span><strong>Official .GOV Links</strong></li>
-          <li><span>Audit timestamp</span><strong>{reviewedOn}</strong></li>
+          <li><span>States live</span><strong>{states.length} States</strong></li>
+          <li><span>Species guides</span><strong>{totalSpeciesPages}+ Pages</strong></li>
+          <li><span>Season cycle</span><strong>2026–2027</strong></li>
+          <li><span>Sources</span><strong>State DNR &amp; Fish/Game</strong></li>
+          <li><span>Last checked</span><strong>{reviewedOn}</strong></li>
         </ul>
       </aside>
     </div>
@@ -108,9 +108,9 @@ const websiteSchema = {
   <section class="section" id="states">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Published Jurisdictions ({states.length} Live)</span>
-        <h2>2026–2027 State Hunting Season Dossiers</h2>
-        <p>Every state listed below has been manually verified against its 2026–2027 wildlife agency regulations. Open any dossier for method-by-method species tables, licensing portals, draw deadlines, and field gear checklists.</p>
+        <span class="section-kicker">State-by-State Guides ({states.length} Live)</span>
+        <h2>Choose your state</h2>
+        <p>Every guide breaks down dates by species and weapon, public-land unit notes, license requirements, and direct links to the state wildlife agency regulations.</p>
       </div>
       <div class="state-grid">
         {states.map((state: any) => {
@@ -122,17 +122,17 @@ const websiteSchema = {
               <div>
                 <div class="card-top">
                   <span class="state-badge">{badge}</span>
-                  <span class="verified-chip">VERIFIED {state.verifiedOn}</span>
+                  <span class="verified-chip">Checked {state.verifiedOn}</span>
                 </div>
                 <h3><a href={`/${state.slug}/`}>{state.name} Hunting Seasons</a></h3>
                 <p>{state.metaDescription}</p>
                 <div class="card-meta">
                   <span><strong>Agency:</strong> {state.agency.name}</span>
-                  <span><strong>Indexed:</strong> {speciesCount} species guides ({popularSpecies.join(', ')})</span>
+                  <span><strong>Game covered:</strong> {speciesCount} species ({popularSpecies.join(', ')})</span>
                 </div>
               </div>
               <div class="card-footer-row">
-                <a class="card-link" href={`/${state.slug}/`}>Open {state.name} dossier →</a>
+                <a class="card-link" href={`/${state.slug}/`}>See {state.name} dates →</a>
                 {popularSpecies[0] && (
                   <a class="small" href={`/${state.slug}/${slugifySpecies(popularSpecies[0])}/`}>{popularSpecies[0]} →</a>
                 )}
@@ -142,10 +142,10 @@ const websiteSchema = {
         })}
       </div>
 
-      <aside class="callout" style="margin-top: 2rem;" aria-label="Coverage expansion schedule">
-        <span class="section-kicker" style="margin-bottom: 0.25rem;">Active Expansion · 2026–2027 Rollout</span>
-        <h2>More States &amp; U.S. Territories Adding Weekly</h2>
-        <p>We verify each jurisdiction line-by-line against primary wildlife agency publications before publishing—so you only see states with confirmed 2026–2027 regulations. New batches are added every few days until all <strong>50 U.S. states</strong> plus <strong>Puerto Rico, Guam, and U.S. territories</strong> are live.</p>
+      <aside class="callout" style="margin-top: 2rem;" aria-label="Coverage schedule">
+        <span class="section-kicker" style="margin-bottom: 0.25rem;">Expanding Coverage</span>
+        <h2>More States &amp; U.S. Territories Added Weekly</h2>
+        <p>We check each state line by line against the current wildlife agency regulations before publishing, adding new batches every few days until all <strong>50 U.S. states</strong> and <strong>U.S. territories</strong> are covered.</p>
       </aside>
     </div>
   </section>
@@ -153,30 +153,30 @@ const websiteSchema = {
   <section class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Field Manual Standards</span>
-        <h2>What Every State &amp; Species Dossier Includes</h2>
-        <p>Built like a glovebox regulatory manual—zero filler, direct agency PDFs, and practical field gear checklists.</p>
+        <span class="section-kicker">Built for the Field</span>
+        <h2>What’s inside every state &amp; species guide</h2>
+        <p>Everything you need before packing the truck or applying for a tag, without digging through 90-page PDF booklets.</p>
       </div>
       <div class="info-grid">
         <div class="info-card">
-          <span class="info-card-index">01 // WINDOWS</span>
-          <h3>Method-Specific Dates</h3>
-          <p>Archery, muzzleloader, firearm, and youth windows separated cleanly with WMU, GMU, and zone exception notes.</p>
+          <span class="info-card-index">Dates &amp; Weapons</span>
+          <h3>Archery, Muzzleloader &amp; Rifle Windows</h3>
+          <p>Split out by weapon type, youth seasons, and WMU/GMU zone exceptions so you know exact opening and closing days.</p>
         </div>
         <div class="info-card">
-          <span class="info-card-index">02 // CITATIONS</span>
-          <h3>Direct Agency Verification</h3>
-          <p>Every season row, license rule, and draw deadline links straight to the governing state wildlife agency source.</p>
+          <span class="info-card-index">Official Regs</span>
+          <h3>Direct State Agency Links</h3>
+          <p>Every season row, license rule, and draw deadline links straight to the governing state wildlife agency page.</p>
         </div>
         <div class="info-card">
-          <span class="info-card-index">03 // COMPLIANCE</span>
-          <h3>License &amp; Hunter Ed Steps</h3>
-          <p>Clear breakdowns of resident/non-resident licensing portals, carcass tagging rules, and hunter safety thresholds.</p>
+          <span class="info-card-index">Tags &amp; Deadlines</span>
+          <h3>Licenses, Hunter Ed &amp; Draw Dates</h3>
+          <p>Clear breakdowns of resident and non-resident license steps, carcass tagging rules, and application cutoffs.</p>
         </div>
         <div class="info-card">
-          <span class="info-card-index">04 // FIELD KIT</span>
-          <h3>Species-Matched Gear</h3>
-          <p>Targeted equipment checklists—from blaze orange compliance kits to quartering game bags and waterproof tag holders.</p>
+          <span class="info-card-index">Scouting &amp; Gear</span>
+          <h3>Tactics &amp; Hunter-Tested Kit</h3>
+          <p>Species-specific scouting sign, wind and thermal setup notes, meat care, and practical gear checklists.</p>
         </div>
       </div>
     </div>
