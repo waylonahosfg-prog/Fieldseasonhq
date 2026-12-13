@@ -48,16 +48,16 @@ const WEST_MOUNTAINS_SLUGS = new Set([
 function getRegionalNote(guide: typeof fieldGuide, stateSlug: string): { label: string; text: string } | null {
   if (!guide?.regionalNotes) return null;
   if (SOUTHEAST_GULF_SLUGS.has(stateSlug) && guide.regionalNotes.southeastAndGulf) {
-    return { label: 'Southeast & Gulf Regional Notes', text: guide.regionalNotes.southeastAndGulf };
+    return { label: 'Southeast & Gulf Habitat Notes', text: guide.regionalNotes.southeastAndGulf };
   }
   if (WEST_MOUNTAINS_SLUGS.has(stateSlug) && guide.regionalNotes.westAndMountains) {
-    return { label: 'West & Mountains Regional Notes', text: guide.regionalNotes.westAndMountains };
+    return { label: 'West & Mountains Habitat Notes', text: guide.regionalNotes.westAndMountains };
   }
   if (guide.regionalNotes.northeastAndMidwest) {
-    return { label: 'Northeast & Midwest Regional Notes', text: guide.regionalNotes.northeastAndMidwest };
+    return { label: 'Northeast & Midwest Habitat Notes', text: guide.regionalNotes.northeastAndMidwest };
   }
   const fallback = guide.regionalNotes.southeastAndGulf || guide.regionalNotes.westAndMountains;
-  return fallback ? { label: 'Regional Field Notes', text: fallback } : null;
+  return fallback ? { label: 'Regional Habitat Notes', text: fallback } : null;
 }
 
 const regionalNote = getRegionalNote(fieldGuide, state.slug);
@@ -109,18 +109,18 @@ const webPageSchema = {
           </ol>
         </nav>
         <span class="eyebrow">
-          {state.name} · {state.year || '2026–27'} Species Dossier
+          {state.name} · {state.year || '2026–27'} Hunting Guide
           {fieldGuide && ` · ${fieldGuide.scientificName}`}
         </span>
         <h1>{state.name} {speciesName} Season Dates 2026–2027</h1>
-        <p>Verified {state.name} {speciesName.toLowerCase()} season windows, legal hunting methods, habitat scouting notes, and direct {state.agency.name} regulatory citations.</p>
+        <p>2026–2027 {state.name} {speciesName.toLowerCase()} season dates, legal weapons, scouting tips, and direct {state.agency.name} regulation links.</p>
         <div class="state-meta">
           <span>Agency: <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a></span>
-          <span>Verified: <time datetime={state.verifiedOn}>{state.verifiedOn}</time></span>
+          <span>Checked: <time datetime={state.verifiedOn}>{state.verifiedOn}</time></span>
         </div>
         <nav class="quick-links" aria-label="On this page">
           <a href="#dates">Season dates</a>
-          {fieldGuide && <a href="#fieldcraft">Biology &amp; tactics</a>}
+          {fieldGuide && <a href="#fieldcraft">Scouting &amp; tactics</a>}
           <a href="#gear">{speciesName} gear</a>
           <a href="#rules">License &amp; rules</a>
           <a href={`/${state.slug}/`}>All {state.name} seasons</a>
@@ -136,7 +136,7 @@ const webPageSchema = {
   <section class="container content-section" id="dates">
     <span class="section-kicker">2026–27 Schedule</span>
     <h2>{state.name} {speciesName} seasons by method</h2>
-    <p class="lead">Confirm exact unit boundaries, tag quotas, and shooting hours in the linked {state.agency.name} source before heading into the field.</p>
+    <p class="lead">Confirm exact unit boundaries, tag quotas, and legal shooting hours in the linked {state.agency.name} booklet before heading afield.</p>
 
     <section class="species-block" aria-label={`${speciesName} season dates`}>
       <div class="species-header">
@@ -166,7 +166,7 @@ const webPageSchema = {
                 <td>{fact.scopeAndExceptions}{fact.additionalRule ? ` ${fact.additionalRule}` : ''}</td>
                 <td>
                   <a class="source-link" href={fact.sourceUrl} target="_blank" rel="noopener noreferrer">Official source ↗</a>
-                  <br /><small>Verified {fact.verifiedOn}</small>
+                  <br /><small>Checked {fact.verifiedOn}</small>
                 </td>
               </tr>
             ))}
@@ -180,20 +180,20 @@ const webPageSchema = {
 
   {fieldGuide && (
     <section class="container content-section" id="fieldcraft">
-      <span class="section-kicker">{fieldGuide.category} · Natural History &amp; Fieldcraft</span>
-      <h2>{speciesName} biology, scouting &amp; field tactics</h2>
+      <span class="section-kicker">{fieldGuide.category} · Field Notes</span>
+      <h2>{speciesName} scouting, movement &amp; hunting tactics</h2>
       <p class="lead">{fieldGuide.overview}</p>
 
       <div class="fieldcraft-grid">
         <article class="fieldcraft-card">
-          <span class="info-card-index">01 // BIOLOGICAL TIMING</span>
-          <h3>Peak Activity &amp; Seasonal Cues</h3>
+          <span class="info-card-index">Seasonal Timing</span>
+          <h3>Peak Movement &amp; Activity Windows</h3>
           <p>{fieldGuide.peakActivityWindow}</p>
         </article>
 
         {regionalNote && (
           <article class="fieldcraft-card fieldcraft-card-accent">
-            <span class="info-card-index">02 // {state.name.toUpperCase()} CONTEXT</span>
+            <span class="info-card-index">{state.name} Region</span>
             <h3>{regionalNote.label}</h3>
             <p>{regionalNote.text}</p>
           </article>
@@ -202,8 +202,8 @@ const webPageSchema = {
 
       <div class="fieldcraft-columns">
         <div class="fieldcraft-panel">
-          <span class="info-card-index">03 // SIGN &amp; TERRAIN</span>
-          <h3>Habitat &amp; Pre-Season Scouting</h3>
+          <span class="info-card-index">Sign &amp; Cover</span>
+          <h3>Pre-Season Scouting</h3>
           <ul class="fieldcraft-list">
             {fieldGuide.habitatAndScouting.map((tip) => (
               <li>{tip}</li>
@@ -212,8 +212,8 @@ const webPageSchema = {
         </div>
 
         <div class="fieldcraft-panel">
-          <span class="info-card-index">04 // APPROACH &amp; SETUP</span>
-          <h3>In-Season Field Tactics</h3>
+          <span class="info-card-index">In the Field</span>
+          <h3>Stand, Blind &amp; Stalk Tactics</h3>
           <ul class="fieldcraft-list">
             {fieldGuide.fieldTactics.map((tactic) => (
               <li>{tactic}</li>
@@ -223,15 +223,15 @@ const webPageSchema = {
       </div>
 
       <div class="callout" style="margin-top: 1.4rem;">
-        <span class="info-card-index">05 // SHOT SELECTION &amp; MEAT CARE</span>
-        <h2>Field Dressing, Cooling &amp; Safe Handling</h2>
+        <span class="info-card-index">After the Shot</span>
+        <h2>Shot Placement, Field Dressing &amp; Meat Care</h2>
         <p>{fieldGuide.fieldCareAndPrep}</p>
       </div>
     </section>
   )}
 
   <section class="container content-section" id="gear">
-    <span class="section-kicker">Field kit</span>
+    <span class="section-kicker">Field Kit</span>
     <h2>Recommended {speciesName.toLowerCase()} hunting gear</h2>
     <p class="small affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
     <div class="gear-grid">
@@ -241,22 +241,22 @@ const webPageSchema = {
           <h3>{item.name}</h3>
           <p>{item.whyUseful}</p>
           <a href={item.url} rel="sponsored nofollow noopener" target="_blank">View on Amazon ↗</a>
-          <p class="small">Amazon listing verified {item.verifiedOn}. Price and availability are shown by Amazon.</p>
+          <p class="small">Listing checked {item.verifiedOn}. Price and availability are shown on Amazon.</p>
         </div>
       ))}
     </div>
   </section>
 
   <section class="container content-section" id="rules">
-    <span class="section-kicker">Compliance &amp; deadlines</span>
+    <span class="section-kicker">Licenses &amp; Deadlines</span>
     <h2>{state.name} licensing &amp; application reminders</h2>
-    <p class="lead">Review statewide license requirements and upcoming draw deadlines on our main <a href={`/${state.slug}/`}>{state.name} Hunting Season Guide</a>.</p>
+    <p class="lead">Review full license requirements and upcoming draw deadlines on our main <a href={`/${state.slug}/`}>{state.name} Hunting Season Guide</a>.</p>
     <ul class="fact-list">
       {(state.licenseAndEducation || []).slice(0, 3).map((fact: any) => (
         <li>
           <span class="fact-title">{fact.topic}</span>
           <span>{fact.fact}</span>
-          <a class="fact-source" href={fact.sourceUrl} target="_blank" rel="noopener noreferrer">Official source ↗ <span class="small">(verified {fact.verifiedOn})</span></a>
+          <a class="fact-source" href={fact.sourceUrl} target="_blank" rel="noopener noreferrer">Official source ↗ <span class="small">(checked {fact.verifiedOn})</span></a>
         </li>
       ))}
     </ul>
@@ -266,7 +266,7 @@ const webPageSchema = {
     <div class="callout">
       <h2>Before you hunt</h2>
       <p>Regulations change. Always confirm with <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name}</a> before you hunt.</p>
-      <p class="last-verified">Last verified: {state.verifiedOn}</p>
+      <p class="last-verified">Last checked: {state.verifiedOn}</p>
     </div>
     <nav class="related-guides" aria-label={`Other ${state.name} species`}>
       <h2>Other {state.name} hunting seasons</h2>
