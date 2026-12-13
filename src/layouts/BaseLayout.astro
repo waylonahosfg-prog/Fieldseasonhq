@@ -39,8 +39,8 @@ const schemas = Array.isArray(structuredData) ? structuredData : structuredData 
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="utility-ribbon">
       <div class="container utility-ribbon-inner">
-        <span>2026–2027 STATE REGULATORY INDEX</span>
-        <span>100% OFFICIAL .GOV AGENCY CITATIONS · VERIFIED {reviewedOn}</span>
+        <span>2026–27 Hunting Seasons &amp; Regs</span>
+        <span>Updated {reviewedOn}</span>
       </div>
     </div>
     <header class="site-header">
@@ -49,18 +49,18 @@ const schemas = Array.isArray(structuredData) ? structuredData : structuredData 
           <FieldGraphics variant="crest" class="brand-crest" />
           <span class="brand-stack">
             <span class="brand-text">FIELD SEASON <b>HQ</b></span>
-            <span class="brand-sub">NORTH AMERICAN FIELD REFERENCE</span>
+            <span class="brand-sub">HUNTING DATES &amp; FIELD GUIDES</span>
           </span>
         </a>
         <nav class="site-nav" aria-label="Main navigation">
-          <a href="/">Directory</a>
+          <a href="/#states">States</a>
           <details class="state-menu">
-            <summary>State Guides ({states.length}) <span aria-hidden="true">▾</span></summary>
+            <summary>Pick a State ({states.length}) <span aria-hidden="true">▾</span></summary>
             <div class="state-menu-list">
               {states.map((state: any) => <a href={`/${state.slug}/`}>{state.name}</a>)}
             </div>
           </details>
-          <a href="/about/">Verification</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </header>
@@ -73,27 +73,27 @@ const schemas = Array.isArray(structuredData) ? structuredData : structuredData 
               <FieldGraphics variant="crest" class="brand-crest" />
               <span class="brand-stack">
                 <span class="brand-text">FIELD SEASON <b>HQ</b></span>
-                <span class="brand-sub">2026–2027 REGULATORY FIELD EDITION</span>
+                <span class="brand-sub">2026–27 SEASON BOOK</span>
               </span>
             </a>
-            <p>Source-cited state hunting season dates, legal methods, license steps, and quota deadlines—cross-referenced directly to state wildlife agency publications.</p>
+            <p>State-by-state hunting season dates, weapon rules, license steps, and draw deadlines pulled directly from state wildlife agency regulations.</p>
           </div>
           <div class="footer-stamp-box">
-            <span class="stamp-pill">AGENCY VERIFIED</span>
-            <p class="last-verified">Index cycle: <strong>2026–2027</strong><br />Last verified: <time datetime={reviewedOn}>{reviewedOn}</time></p>
+            <span class="stamp-pill">2026–27 SEASON BOOK</span>
+            <p class="last-verified">Season cycle: <strong>2026–2027</strong><br />Last checked: <time datetime={reviewedOn}>{reviewedOn}</time></p>
           </div>
         </div>
         <div class="footer-notices">
-          <p><strong>Field Notice:</strong> Wildlife regulations, quota seasons, and emergency closures change. Always confirm unit-specific rules with the governing state wildlife agency before hunting.</p>
+          <p><strong>Before You Hunt:</strong> Season dates, antler restrictions, and quota permits change. Always confirm unit boundaries and bag limits with your state wildlife agency before heading afield.</p>
           <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
           <p class="footer-agencies">{states.map((state: any) => <a href={state.agency.url} target="_blank" rel="noopener noreferrer">{state.agency.name} ↗</a>)}</p>
         </div>
         <div class="footer-bottom">
-          <span>© {new Date().getFullYear()} Field Season HQ · Independent Outdoor Reference</span>
+          <span>© {new Date().getFullYear()} Field Season HQ</span>
           <span class="footer-links">
-            <a href="/about/">Editorial &amp; Verification Policy</a>
+            <a href="/about/">How We Check Dates</a>
             <span aria-hidden="true">·</span>
-            <a href="/privacy/">Privacy &amp; Affiliate Disclosure</a>
+            <a href="/privacy/">Privacy &amp; Disclosure</a>
           </span>
         </div>
       </div>
