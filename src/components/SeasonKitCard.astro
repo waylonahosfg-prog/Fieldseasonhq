@@ -1,0 +1,129 @@
+---
+interface Props {
+  stateName: string;
+  stateSlug: string;
+  verifiedOn: string;
+  agencyName: string;
+  agencyUrl: string;
+}
+
+const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
+---
+<aside class="kit-card" aria-label={`Printable ${stateName} season kit`}>
+  <div class="kit-left">
+    <span class="kit-eyebrow">PRINTABLE FIELD SHEET</span>
+    <h3>{stateName} 2026–27 Glovebox Season Kit</h3>
+    <p>
+      Save a clean, ad-free PDF of all {stateName} opening days, weapon windows,
+      and {agencyName} deadlines—formatted for a truck visor or hunting pack.
+    </p>
+  </div>
+  <div class="kit-actions">
+    <button
+      type="button"
+      class="kit-btn"
+      onclick="window.print()"
+    >
+      Save / Print PDF
+    </button>
+    <a class="kit-link" href={agencyUrl} target="_blank" rel="noopener noreferrer">
+      Official Regs ↗
+    </a>
+  </div>
+</aside>
+
+<style>
+  .kit-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    background: #1b3b2b;
+    color: #fcfbf7;
+    border-radius: 14px;
+    padding: 1.5rem 1.75rem;
+    margin: 2rem 0;
+  }
+  .kit-left {
+    flex: 1 1 300px;
+  }
+  .kit-eyebrow {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    color: #f4a261;
+    margin-bottom: 0.4rem;
+  }
+  .kit-left h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #fcfbf7;
+    margin: 0 0 0.35rem;
+  }
+  .kit-left p {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: 0.92rem;
+    color: #e2e8e4;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 52ch;
+  }
+  .kit-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.55rem;
+  }
+  .kit-btn {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    padding: 0.75rem 1.35rem;
+    border: 1.5px solid #fcfbf7;
+    border-radius: 8px;
+    background: #fcfbf7;
+    color: #1b3b2b;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .kit-btn:hover {
+    background: #d9531e;
+    border-color: #d9531e;
+    color: #fcfbf7;
+  }
+  .kit-link {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #e2e8e4;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (max-width: 540px) {
+    .kit-card {
+      padding: 1.25rem;
+    }
+    .kit-actions,
+    .kit-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  @media print {
+    .kit-card,
+    .site-header,
+    .skip-link,
+    .state-menu,
+    .footer-notices .affiliate-note {
+      display: none !important;
+    }
+    body {
+      background: #ffffff !important;
+      color: #000000 !important;
+    }
+  }
+</style>
