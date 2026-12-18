@@ -1,0 +1,61 @@
+name: Verify Official Hunting Dates
+
+on:
+  schedule:
+    # Tuesday & Friday at 13:17 UTC (8:17 AM EST)
+    - cron: '17 13 * * 2,5'
+  workflow_dispatch:
+    inputs:
+      half:
+        description: 'Which half of states to check'
+        required: true
+        default: 'first'
+        type: choice
+        options:
+          - first
+          - second
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Determine state batch half
+        id: batch
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "half=${{ inputs.half }}" >> "$GITHUB_OUTPUT"
+          elif [ "$(date -u +%u)" = "2" ]; then
+            echo "half=first" >> "$GITHUB_OUTPUT"
+          else
+            echo "half=second" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify official agency pages
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: node scripts/verify-official-dates.mjs --half=${{ steps.batch.outputs.half }}
+
+      - name: Commit updated verification dates
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/states/ src/data/.source-hashes.json
+            git commit -m "chore: verify official dates (${{ steps.batch.outputs.half }} half)"
+            git push
+          else
+            echo "No verification updates to commit."
+          fi
