@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FieldGraphics, { getSpeciesGraphicVariant } from '../components/FieldGraphics.astro';
+import SeasonKitCard from '../components/SeasonKitCard.astro';
+import DeadlineReminder from '../components/DeadlineReminder.astro';
 import { getGearForState } from '../data/gearCatalog';
 import { slugifySpecies, formatEvergreenStatus } from '../utils/formatters';
 
@@ -19,6 +21,9 @@ const isEducation = (fact: any) => /education|mentored|youth/i.test(fact.topic);
 const licenseFacts = allLicenseFacts.filter((fact: any) => !isEducation(fact));
 const educationFacts = allLicenseFacts.filter(isEducation);
 const deadlines = state.deadlines || [];
+const nextDeadline = deadlines[0]
+  ? `${deadlines[0].applicationOrDeadline} (${deadlines[0].dateOrStatus})`
+  : undefined;
 const sources = state.sources || [];
 const unverified = state.unverifiedItems || [];
 const gear = getGearForState(state);
@@ -73,6 +78,11 @@ const webPageSchema = {
   </section>
 
   <section class="container content-section" id="seasons">
+    <SeasonKitCard
+      stateName={state.name}
+      agencyName={agency.name}
+      agencyUrl={agency.url}
+    />
     <span class="section-kicker">2026–27 Dates</span>
     <h2>Hunting seasons by species and weapon</h2>
     <p class="lead">Statewide dates for the 2026–27 season. Click any species heading for scouting tips and tactics, and confirm exact unit rules in the linked {agency.name} regulations before heading afield.</p>
@@ -142,6 +152,11 @@ const webPageSchema = {
       <span class="fact-title">{item.applicationOrDeadline}</span><span>{item.dateOrStatus} {item.relevantYear ? `(${item.relevantYear})` : ''}</span>
       <a class="fact-source" href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Official source ↗ <span class="small">(checked {item.verifiedOn})</span></a>
     </li>)}</ul>
+    <DeadlineReminder
+      stateName={state.name}
+      stateSlug={state.slug}
+      nextDeadline={nextDeadline}
+    />
   </section>
 
   <section class="container content-section" id="gear">
