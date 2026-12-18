@@ -1,0 +1,370 @@
+{
+  "slug": "minnesota",
+  "name": "Minnesota",
+  "sortOrder": 19,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Minnesota hunting seasons 2026–27: DPA deer dates, turkey, North, Central and South waterfowl zones, upland birds, small game and deer registration.",
+  "homepageSummary": "Minnesota’s DPA deer system and North, Central and South waterfowl zones shape the 2026–27 hunting calendar.",
+  "intro": "Minnesota’s 2026–27 calendar combines Deer Permit Area rules with statewide archery and muzzleloader windows, structured firearms seasons, fall turkey, three waterfowl zones and a broad upland and small-game schedule. Harvest registration and site validation are central to lawful deer and turkey transport.",
+  "zoneNote": "Check the exact DPA, county ordinance and property or WMA schedule before hunting. Deer firearms dates differ among 100, 200, 300 and 600-series areas, while North, Central and South waterfowl zones have separate splits and species limits.",
+  "agency": {
+    "name": "Minnesota Department of Natural Resources",
+    "url": "https://www.dnr.state.mn.us/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-tailed Deer",
+      "method": "Archery",
+      "dates": "Sept. 19–Dec. 31, 2026, statewide except Itasca State Park (DPA 287).",
+      "status": "2026 statewide archery season",
+      "scopeAndExceptions": "Open DPAs statewide; the regular archery license is valid for an either-sex deer except in bucks-only areas. DPA bag designations control antlerless opportunity.",
+      "additionalRule": "Crossbows are legal for all archery deer hunters; deer may not be taken with bait.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Firearms",
+      "dates": "Nov. 7–22, 2026, in 100-series DPAs and DPAs 604, 679 and 684.",
+      "status": "2026 Season A firearms window",
+      "scopeAndExceptions": "Applies only to the listed 100-series and named DPAs; local shotgun-only ordinances may still apply. DPA bag limits range from bucks-only and lottery to two-, three- and five-deer designations.",
+      "additionalRule": "A regular firearms deer license is required, with an antlerless permit where the DPA requires one.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Firearms",
+      "dates": "Nov. 7–15, 2026, in 200-series DPAs and DPAs 338, 341, 605, 642–649, 655, 661, 666, 671 and 685.",
+      "status": "2026 Season A firearms window",
+      "scopeAndExceptions": "Applies to the listed 200-series and named DPAs; confirm the individual DPA’s bag designation and any local shotgun-only ordinance.",
+      "additionalRule": "The late southeast firearms segment is separately scheduled for listed southeastern DPAs Nov. 21–29, 2026.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Firearms",
+      "dates": "Nov. 21–29, 2026, late southeast firearms season in DPAs 338, 341, 605, 642–649.",
+      "status": "2026 late southeast firearms season",
+      "scopeAndExceptions": "Only the listed southeastern DPAs; DPA-specific bag limits and county firearm restrictions remain applicable.",
+      "additionalRule": "This is a separate late segment, not an extension of the Nov. 7–15 Season A dates.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Firearms",
+      "dates": "Nov. 7–29, 2026, in Metro deer management zone DPA 601.",
+      "status": "2026 Metro management zone season",
+      "scopeAndExceptions": "DPA 601 only; it is a five-deer-limit designation in the 2026 table, subject to license and permit rules.",
+      "additionalRule": "Confirm the DPA 601 map and any property-specific restrictions before hunting.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Nov. 28–Dec. 13, 2026, statewide.",
+      "status": "2026 statewide muzzleloader season",
+      "scopeAndExceptions": "Open DPAs statewide, subject to each DPA’s bag designation and any special-hunt restrictions.",
+      "additionalRule": "A person may purchase no more than one muzzleloader deer license in a calendar year; antlerless lottery areas require the applicable permit for an antlerless deer.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Youth / Early Antlerless",
+      "dates": "Oct. 15–18, 2026, statewide youth season and early antlerless season dates.",
+      "status": "2026 special deer seasons",
+      "scopeAndExceptions": "Youth season is statewide; early antlerless season is only in areas listed by DNR. Consult the current DPA and special-season list.",
+      "additionalRule": "The late CWD season is Dec. 18–20, 2026, in listed DPAs and any additional areas announced by DNR.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed Deer",
+      "method": "Site Validation / Electronic Registration",
+      "dates": "Applies throughout all 2026 deer seasons.",
+      "status": "Mandatory 2026 harvest process",
+      "scopeAndExceptions": "Every harvested deer must be site-validated before transport and registered within 48 hours and before private or commercial processing; antlers remain attached until registration.",
+      "additionalRule": "Use the MN DNR mobile app, paper site-validation form or ELS, then register at a station, online or in the app. Registration is separate from CWD testing.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Firearms",
+      "dates": "Sept. 1–Oct. 18, 2026, in permit areas and the no-quota area; baiting begins Aug. 14, 2026.",
+      "status": "2026 bear season",
+      "scopeAndExceptions": "Permit-area and no-quota-area rules differ; a bear license and the applicable permit-area authorization are required. Quotas and permit areas control opportunity.",
+      "additionalRule": "Check the DNR bear page and current permit status before hunting; season closure and quota information are dynamic.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow",
+      "dates": "Oct. 3–Nov. 1, 2026, fall season statewide in open permit areas.",
+      "status": "2026 fall turkey season",
+      "scopeAndExceptions": "One turkey of either sex per hunter for the fall season; shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "Wild turkeys must be registered within 24 hours; feathers, head and feet remain attached until registration.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/turkey/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring permit season",
+      "dates": "Spring 2027 season dates were not published on the official pages checked; DNR lists a Feb. 12, 2027 WMA-lottery deadline.",
+      "status": "2027 spring season date pending official publication",
+      "scopeAndExceptions": "Spring permits use multiple time periods and permit areas; consult the DNR calendar and turkey page when the 2027 schedule is posted.",
+      "additionalRule": "Do not rely on an unposted spring date; apply only through the official DNR process and follow the issued permit period.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/turkey/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks",
+      "method": "Migratory-bird methods",
+      "dates": "North Zone Sept. 26–Nov. 24, 2026; Central Zone Sept. 26–Oct. 4 and Oct. 10–Nov. 29; South Zone Sept. 26–Oct. 4 and Oct. 17–Dec. 6.",
+      "status": "2026–27 waterfowl zones",
+      "scopeAndExceptions": "Daily duck limit is 6; possession is three times the daily limit. Species caps include four mallards (two hens), three wood ducks, two redheads, two canvasbacks, two black ducks and three pintails.",
+      "additionalRule": "Central and South splits differ by species table; confirm the zone boundary and split before hunting.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Coots, Moorhens and Mergansers",
+      "method": "Migratory-bird methods",
+      "dates": "North Zone Sept. 26–Nov. 24, 2026; Central Zone Sept. 26–Oct. 4 and Oct. 11–Nov. 30; South Zone Sept. 26–Oct. 4 and Oct. 17–Dec. 6.",
+      "status": "2026–27 waterfowl zones",
+      "scopeAndExceptions": "Daily limits are 15 combined coots and moorhens, and 5 mergansers with no more than 2 hooded mergansers; possession is three times daily limits.",
+      "additionalRule": "The Central duck split differs by one day from the coot, moorhen and merganser table; use the species-specific table.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Teal",
+      "method": "Migratory-bird methods",
+      "dates": "Sept. 5–9, 2026, statewide early teal season.",
+      "status": "2026 early teal season",
+      "scopeAndExceptions": "Daily limit is 6 blue-winged, green-winged and cinnamon teal combined; possession is three times the daily limit.",
+      "additionalRule": "Shooting hours are sunrise to sunset, unlike the regular waterfowl seasons. Special reservation wild-rice restrictions may apply.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/waterfowl/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Geese",
+      "method": "Migratory-bird methods",
+      "dates": "Early goose Sept. 5–20, 2026; spring light-goose conservation order Feb. 18–Apr. 30, 2027.",
+      "status": "2026–27 goose opportunities",
+      "scopeAndExceptions": "Early goose and the spring conservation order have separate rules, species coverage and limits; verify the current regulations table before hunting.",
+      "additionalRule": "The spring light-goose dates are statewide on the DNR calendar; all applicable federal and state migratory-bird requirements remain in force.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/waterfowl/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Sept. 1–Nov. 29, 2026, statewide.",
+      "status": "2026 statewide migratory-bird season",
+      "scopeAndExceptions": "Daily limit is 15 and possession limit is 45; shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "Use nontoxic shot where required and follow federal migratory-bird identification and possession rules.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/upland-birds/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ruffed and Spruce Grouse",
+      "method": "Shotgun / Dogs",
+      "dates": "Sept. 19, 2026–Jan. 3, 2027, statewide.",
+      "status": "2026–27 upland bird season",
+      "scopeAndExceptions": "Statewide season; consult the regulations booklet for applicable combined grouse limits and public-land restrictions.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset unless a specific rule provides otherwise.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/upland-birds/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sharp-tailed Grouse",
+      "method": "Shotgun / Dogs",
+      "dates": "Sept. 19–Nov. 30, 2026, in the Northwest zone.",
+      "status": "2026 upland bird zone season",
+      "scopeAndExceptions": "Only the DNR-defined Northwest zone; verify the boundary and any local or public-land closure before hunting.",
+      "additionalRule": "This season is not statewide; do not substitute the ruffed/spruce grouse dates.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/upland-birds/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-necked Pheasant",
+      "method": "Shotgun / Dogs",
+      "dates": "Oct. 10, 2026–Jan. 3, 2027, statewide.",
+      "status": "2026–27 upland bird season",
+      "scopeAndExceptions": "Statewide season; daily and possession limits are set in the 2026 regulations booklet and may be more restrictive on special public properties.",
+      "additionalRule": "Pheasant hunters must carry the applicable small-game license and pheasant stamp when required.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/upland-birds/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Greater Prairie Chicken",
+      "method": "Shotgun / Dogs",
+      "dates": "Sept. 26–Oct. 4, 2026, in prairie chicken quota areas.",
+      "status": "2026 quota-area season",
+      "scopeAndExceptions": "Only quota areas and hunters with the required permit; daily and possession limits are controlled by the issued permit and regulations.",
+      "additionalRule": "The 2026 application deadline was Aug. 14; quota availability is not static.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/upland-birds/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail Rabbit and Snowshoe Hare",
+      "method": "Shotgun / Rimfire / Dogs",
+      "dates": "Sept. 19, 2026–Feb. 28, 2027, statewide.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Statewide; daily limit is 10 combined and possession limit is 20.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/smallgame/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Jack Rabbit",
+      "method": "Shotgun / Rimfire / Dogs",
+      "dates": "Sept. 19, 2026–Feb. 28, 2027, statewide.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Statewide; daily limit is 1 and possession limit is 3.",
+      "additionalRule": "The jack-rabbit limits are separate from the cottontail and snowshoe-hare limits.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/smallgame/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Gray and Fox Squirrel",
+      "method": "Shotgun / Rimfire / Dogs",
+      "dates": "Sept. 19, 2026–Feb. 28, 2027, statewide.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Statewide; daily limit is 7 combined and possession limit is 14 combined.",
+      "additionalRule": "Follow the statewide shooting-hours rule and any property-specific public-land restrictions.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/smallgame/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Common Snipe",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Sept. 1–Dec. 16, 2026, statewide.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Daily limit is 8 and possession limit is 24; shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "Migratory-bird license and federal requirements apply.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/smallgame/index.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident licenses",
+      "fact": "Minnesota hunting licenses are issued to residents and nonresidents through DNR sales channels; license types include deer, small game, waterfowl and species-specific privileges. The license year runs March 1 through Feb. 28 of the following year.",
+      "sourceUrl": "https://www.dnr.state.mn.us/licenses/hunting/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer licenses, permits and DPA limits",
+      "fact": "A hunter may purchase no more than one firearms, muzzleloader and archery deer license in a calendar year. A person may not take or tag deer without the appropriate license or permit; antlerless lottery areas require the issued antlerless permit for an antlerless deer.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Waterfowl and small-game licensing",
+      "fact": "Residents and nonresidents age 16 and older must have a valid small-game license to take small game, subject to stated exemptions. Ducks, geese and pheasants also require the applicable stamps listed in the regulations booklet.",
+      "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Mandatory tagging and harvest registration",
+      "fact": "Deer require site validation before transport and registration within 48 hours and before processing. Wild turkeys must be registered within 24 hours, with feathers, head and feet attached until registration; DNR provides station, online and mobile options.",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Anyone born after Dec. 31, 1979, and over age 12 must complete Minnesota hunter education and firearm safety or a comparable out-of-state course to purchase a firearms hunting license. Certification is valid at age 12.",
+      "sourceUrl": "https://www.dnr.state.mn.us/safety/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice hunter validation",
+      "fact": "Minnesota offers an apprentice hunter validation for qualifying hunters who have not completed the normal firearms safety certification; use the DNR apprentice page for current eligibility, supervision and license conditions.",
+      "sourceUrl": "https://www.dnr.state.mn.us/safety/apprentice/index.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 antlerless and special deer hunt lottery",
+      "dateOrStatus": "Deadline was Sept. 10, 2026; the official calendar lists the 2026 deadline and the lottery page states the deadline is the first Thursday after Labor Day.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 prairie chicken quota hunt",
+      "dateOrStatus": "Application deadline was Aug. 14, 2026; the 2026 quota-area season ran Sept. 26–Oct. 4.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 spring wild turkey WMA lottery",
+      "dateOrStatus": "Official DNR calendar lists Feb. 12, 2027 as the spring wild turkey WMA lottery deadline.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 deer antlerless and special hunt lottery",
+      "dateOrStatus": "Official calendar lists Sept. 9, 2027 as the antlerless and special hunt lottery deadline; this is outside the 2026–27 season and included for forward planning.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "Minnesota Hunting & Trapping Regulations, effective July 2026 through June 30, 2027",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf?v=26.08.11.18.10",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Season calendar",
+      "title": "Hunting and trapping season dates",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Deer hunting",
+      "title": "Deer hunting: 2026 seasons, DPAs and registration",
+      "url": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Waterfowl",
+      "title": "Waterfowl season dates",
+      "url": "https://www.dnr.state.mn.us/hunting/waterfowl/seasons.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licenses and education",
+      "title": "Hunting licenses and hunter education and safety",
+      "url": "https://www.dnr.state.mn.us/licenses/hunting/index.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Turkey, upland and small game",
+      "title": "Wild turkey, upland bird and small-game season pages",
+      "url": "https://www.dnr.state.mn.us/hunting/turkey/index.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "The official pages checked did not publish exact spring 2027 wild-turkey hunting-period dates; verify the DNR calendar and turkey regulations when posted.",
+    "Individual DPA bag designations, WMA schedules, special hunts, county shotgun-only ordinances and property closures can be more restrictive than statewide tables.",
+    "Dynamic bear, deer lottery, quota, CWD-surveillance and surplus-permit status must be checked in the live DNR system before purchase or hunting.",
+    "The 2026–27 regulations publication supplies waterfowl season tables, but zone boundaries, controlled-hunt locations and tribal-reservation restrictions require local verification."
+  ],
+  "gear": []
+}

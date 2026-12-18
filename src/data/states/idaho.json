@@ -1,0 +1,321 @@
+{
+  "slug": "idaho",
+  "name": "Idaho",
+  "sortOrder": 17,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Idaho hunting seasons 2026–27: GMU deer and elk hunts, capped elk zones, turkey, waterfowl, upland birds, resident tags, quotas and draw deadlines.",
+  "homepageSummary": "Idaho’s GMUs and elk zones determine general-season dates, controlled hunts and limited resident/nonresident tags.",
+  "intro": "Idaho’s 2026–27 hunting calendar is organized around Game Management Units, elk management zones and species-specific controlled hunts. General-season tags, capped elk zones, resident and nonresident quotas, and area-based waterfowl schedules must be matched to the current regulation table before a hunt.",
+  "zoneNote": "The big-game brochure assigns dates, weapon rules and limits by GMU, deer zone or elk zone; Hells Canyon is controlled-hunt-only and capped elk zones limit resident over-the-counter tags. Migratory birds use numbered areas, while turkey and upland seasons can also differ by unit. Verify the exact unit, WMA and tag status before traveling.",
+  "agency": {
+    "name": "Idaho Department of Fish and Game",
+    "url": "https://idfg.idaho.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Mule Deer and White-tailed Deer",
+      "method": "Archery / Any Weapon by tag and GMU",
+      "dates": "2026 Regular Deer Tag example: Unit 8 general any-weapon Oct. 10–Nov. 3; general archery in Units 1, 3, 4, 4A, 5, 6, 7 and 9: Aug. 30–Sept. 30, 2026.",
+      "status": "2026 GMU-specific season windows",
+      "scopeAndExceptions": "Dates, antler class and weapon are controlled by the exact GMU and tag table. In the cited Unit 8 example, antlered and antlerless deer are open; no more than one deer may be taken per valid tag. Controlled tags are valid only for the drawn hunt.",
+      "additionalRule": "The regular deer tag may cover mule deer or white-tailed deer where the table allows; a white-tailed deer tag is restricted to white-tailed deer. CWD rules and additional unit restrictions apply where listed.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "A-tag / B-tag archery and any weapon",
+      "dates": "Panhandle Zone (Units 1, 2, 3, 4A, 5, 6, 7 and 9): A-tag archery Aug. 30–Sept. 30; B-tag archery Sept. 6–12; A-tag any-weapon antlered Oct. 25–29; B-tag any-weapon antlered Oct. 10–24, 2026.",
+      "status": "Panhandle Zone 2026 A/B-tag windows",
+      "scopeAndExceptions": "Dates and legal antler class vary across Idaho’s elk management zones and GMUs. The Panhandle examples apply only to those units and tags; Hells Canyon Zone (Units 11, 13 and 18) is controlled-hunt only. Limit is one elk per valid tag.",
+      "additionalRule": "The A/B tag and any required archery or muzzleloader permit must match the season hunted.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Controlled Hunt; Archery-only by drawn tag",
+      "dates": "All 2026 pronghorn hunting, including archery, is by controlled hunt. Examples: Hunt 4001, area 29-1b, either-sex Sept. 25–Oct. 24; Hunt 4027, area 28-1a, archery-only Aug. 15–Sept. 15, 2026.",
+      "status": "2026 limited-quota controlled hunts",
+      "scopeAndExceptions": "There is no general-season pronghorn tag. Hunt number, area, sex class and weapon on the drawn tag control; many areas and date ranges differ. Take is limited to the animal authorized by the valid tag.",
+      "additionalRule": "Archery-only hunts require the archery permit validation; some areas have motorized-access or public-land restrictions.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Firearms; bait or hounds only where authorized",
+      "dates": "Unit 1: Aug. 30–Oct. 31, 2026 and Apr. 15–June 15, 2027. Other units have different fall and spring dates.",
+      "status": "Fall 2026 and spring 2027 unit-specific windows",
+      "scopeAndExceptions": "A valid bear tag is required and only the unit, season and method printed in the table apply. Unit 1 prohibits bait and dogs; females with young are protected. Grizzly-bear cautions and closures apply in listed areas.",
+      "additionalRule": "Check unit-specific bait, dog-training and electronic-call rules before hunting.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Moose, Bighorn Sheep and Mountain Goat",
+      "method": "Controlled Hunt",
+      "dates": "No matching 2026–27 moose, bighorn sheep or mountain goat date table was verified; hunt dates are controlled-hunt and hunt-number-specific.",
+      "status": "2026–27 dates unverified pending applicable publication",
+      "scopeAndExceptions": "These species are limited to controlled hunts. The issued tag determines species, sex/class, unit, dates and eligibility; verify the applicable current brochure before applying or hunting.",
+      "additionalRule": "The current IDFG rules page lists a separate 2025–26 brochure, which does not establish a 2026–27 schedule for this dataset.",
+      "sourceUrl": "https://idfg.idaho.gov/rules/moose-sheep-goat",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery / Controlled Hunt",
+      "dates": "Spring general youth hunts in 2027: Apr. 8–14 in listed GMUs or Apr. 8–May 25 in others; general adult male/bearded hunts: Apr. 15–May 25 in listed GMUs. Fall general season in Units 1, 2 (except Farragut), 3, 4, 4A, 5, 6, 7 and 9: Aug. 30, 2026–Jan. 31, 2027.",
+      "status": "2026 fall and spring 2027 unit-specific windows",
+      "scopeAndExceptions": "General and controlled hunts are GMU- and tag-specific. Spring daily limit is two male or bearded turkeys; fall daily limit equals the number of valid tags held. Tags are valid for the calendar year and hunt printed on them.",
+      "additionalRule": "Spring controlled-hunt applications run Feb. 1–Mar. 1; leftover tags go on sale Mar. 25 at 10:00 a.m. MDT.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Forest Grouse",
+      "method": "Shotgun / Archery",
+      "dates": "Area 1: Aug. 30, 2026–Jan. 31, 2027. Area 2: Aug. 30–Dec. 31, 2026.",
+      "status": "2026–27 upland season",
+      "scopeAndExceptions": "Area 1 covers named northern counties and specified portions of Adams and Idaho counties; Area 2 is the remainder of the state. Dusky, ruffed and spruce grouse share a daily limit of 4 in aggregate and possession limit of 12.",
+      "additionalRule": "Confirm the county/GMU boundary because the two forest-grouse areas have different closing dates.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "California and Bobwhite Quail",
+      "method": "Shotgun / Archery",
+      "dates": "Statewide: Sept. 15, 2026–Jan. 31, 2027.",
+      "status": "2026–27 upland season",
+      "scopeAndExceptions": "Daily limit 10 in aggregate and possession limit 30 in aggregate. Gambel’s and mountain quail are closed statewide.",
+      "additionalRule": "A hunting license is required; check public-land and WMA restrictions before hunting.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Chukar and Gray Partridge",
+      "method": "Shotgun / Archery",
+      "dates": "Statewide: Sept. 15, 2026–Jan. 31, 2027.",
+      "status": "2026–27 upland season",
+      "scopeAndExceptions": "Daily limit 8 chukar and 8 gray partridge; possession limit 24 of each species. County, WMA and access restrictions may further limit opportunity.",
+      "additionalRule": "A hunting license is required; preserve evidence needed for species identification while transporting birds.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sage-grouse",
+      "method": "Shotgun / Falconry",
+      "dates": "General season: Sept. 15–Oct. 31, 2026; falconry season: Aug. 15, 2026–Mar. 15, 2027.",
+      "status": "2026 designated-zone season",
+      "scopeAndExceptions": "General hunting is open only in Zones 1, 2, 3A, 3B, 4A, 4B, 5B, 6E, 6W, 7A, 7B and 8; all areas outside them are closed. Daily and season limit is 2; each tag is zone-specific and tag quotas apply.",
+      "additionalRule": "A sage-grouse tag and hunting license are required; attach and validate the tag immediately after harvest.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/sage-grouse-seasons-rules-2026-2027.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sharp-tailed Grouse",
+      "method": "Shotgun",
+      "dates": "Area 1: Oct. 1–Nov. 8, 2026; Area 2 is closed.",
+      "status": "2026–27 designated-area season",
+      "scopeAndExceptions": "Area 1 includes named southeastern counties and portions of listed counties east of I-15; daily limit 2 and possession limit 6. A sharp-tailed grouse permit validation is required.",
+      "additionalRule": "Use the current area description and retain the permit while hunting.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Shotgun / Archery",
+      "dates": "Statewide 2026: residents Oct. 15–Dec. 31; nonresidents Oct. 20–Dec. 31. Youth season: Oct. 8–14, 2026.",
+      "status": "2026–27 upland season",
+      "scopeAndExceptions": "Daily limit 3 roosters and possession limit 9; no season on hens. Only two of the daily three may be taken on Upland Game Bird Permit Release Areas. Nonresident licenses are not valid during the first five days of the resident season.",
+      "additionalRule": "Hunters age 18 or older need an Upland Game Bird Permit on stocked release areas and must wear at least 36 square inches of visible hunter orange above the waist there.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail and Snowshoe Hare",
+      "method": "Shotgun / Rimfire / Archery where legal",
+      "dates": "Statewide: Aug. 30, 2026–Mar. 31, 2027.",
+      "status": "2026–27 upland game season",
+      "scopeAndExceptions": "Daily limit 8 and possession limit 24 for each species. Pygmy rabbit is closed statewide; identify species carefully.",
+      "additionalRule": "Confirm regional closures and the species identification before taking or transporting a rabbit or hare.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Mergansers, Wilson’s Snipe and American Coots",
+      "method": "Shotgun with no more than three shells / Nontoxic shot",
+      "dates": "Ducks: Area 1 October 19, 2026–January 31, 2027; Area 2 October 3, 2026–January 15, 2027; Area 3 October 10, 2026–January 22, 2027. Wilson’s snipe daily limit 8; coot daily limit 25.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Duck daily limit 7 including mergansers, with species caps; possession is three times the daily limit. Scaup dates are separately restricted within each area.",
+      "additionalRule": "Hunters need a HIP permit; hunters 16 and older pursuing ducks, geese or coots also need the federal duck stamp.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Shotgun with no more than three shells / Nontoxic shot",
+      "dates": "Area 1 October 19, 2026–January 31, 2027; Area 2 October 3, 2026–January 15, 2027; Area 3 November 3, 2026–February 15, 2027; Area 4 September 1–15 and October 3–December 31, 2026.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Daily limit 5 and possession limit 15. Numbered areas are defined by counties and drainage boundaries in the official brochure; early Area 4 dates are separate from the regular segment.",
+      "additionalRule": "Use the correct area boundary and check refuge or WMA closures before hunting.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Light Geese",
+      "method": "Shotgun / Special conservation methods in late segments",
+      "dates": "Area 1 October 3, 2026–January 15, 2027; Area 2 October 19, 2026–January 31, 2027; Area 3 October 19–December 24, 2026 and February 1–March 10, 2027; Area 4 October 3–December 23, 2026 and February 16–March 10, 2027; Area 5 October 10, 2026–January 22, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Snow, blue and Ross’s geese have a daily limit 20 and possession limit 60. Recorded calls, electronic calls and unplugged shotguns over three shells are allowed only in the specified late Area 3 and Area 4 segments.",
+      "additionalRule": "Late-season closures listed for specific WMAs and refuges still apply.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and White-winged Dove",
+      "method": "Shotgun / Archery where legal",
+      "dates": "September 1–October 30, 2026 regular firearm season; January 23–March 10, 2027 is the extended falconry season.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Daily limit 15 and possession limit 45 for mourning and white-winged doves. Eurasian-collared doves do not count when identifiable with the required wing or head attached.",
+      "additionalRule": "A HIP permit is required for the regular dove season; the federal duck stamp is not required for doves.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sandhill Crane",
+      "method": "Shotgun with no more than three shells / Nontoxic shot",
+      "dates": "2026 hunt-area segments: Bear Lake September 1–30 and October 1–30; Teton September 1–15 and October 1–30; Fremont September 1–15, September 16–30 and October 1–30; Jefferson September 1–15, September 16–30 and October 1–30; Swan Lake and Malad September 1–30 and October 1–30.",
+      "status": "2026 tagged migratory-bird season",
+      "scopeAndExceptions": "Daily limit 2 and season limit 2. A Sandhill Crane tag and HIP permit with the first tag are required; only the eastern Idaho hunt areas listed in the brochure are open.",
+      "additionalRule": "Validate and securely attach the tag immediately after harvest; one crane may be taken per legal tag.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Trumpeter Swan",
+      "method": "Controlled Hunt / Shotgun with no more than three shells",
+      "dates": "October 10–December 1, 2026, in the controlled hunt area covering Benewah, Bonner, Boundary and Kootenai counties.",
+      "status": "2026 controlled migratory-bird hunt",
+      "scopeAndExceptions": "Daily and possession limit 1. A swan controlled-hunt tag, HIP permit, federal duck stamp, nontoxic shot and the required shotgun are mandatory; no more than 10 percent of controlled tags may go to nonresidents.",
+      "additionalRule": "A harvested swan must be presented for mandatory check and report within three days of the kill.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "Every hunter needs the appropriate Idaho hunting license. Resident and nonresident license, tag and permit products differ; a valid Idaho hunting license is required to apply for controlled hunts and the nonresident deer/elk draw.",
+      "sourceUrl": "https://idfg.idaho.gov/hunt",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Big-game and turkey tags",
+      "fact": "Big-game species and turkey require a species tag in addition to the hunting license. General and controlled tags identify the valid species, hunt area, dates and animal class; a turkey controlled tag is for the drawn hunt or an open same-year general season under the rules.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Resident capped elk and nonresident quotas",
+      "fact": "Resident capped elk-zone tags are limited and sold over the counter on designated dates; the 2026 sale was July 8, with Sawtooth split between July 10 in-person and online/phone releases. Nonresident general deer and elk tags are issued through the draw and quota process.",
+      "sourceUrl": "https://idfg.idaho.gov/tag/quotas-resident",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Before buying a hunting license, applicants born on or after January 1, 1975 must show proof of an approved hunter-education course unless they have held a valid Idaho or other-state hunting license as allowed by the brochure.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored options",
+      "fact": "The Hunting Passport is available to first-time hunters age 8 or older and requires an accompanying licensed adult. Resident youth under 12 and nonresident youth ages 10–17 using a Junior Mentored license must remain within normal conversation or hearing range of the qualifying adult; the nonresident mentor must hold a current same-species tag.",
+      "sourceUrl": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Tag validation and harvest reporting",
+      "fact": "Tags must be possessed and used for the exact species and hunt. Sandhill crane tags must be validated and attached immediately after harvest, swan kills require check and report within three days, and Idaho directs big-game hunters to complete the mandatory hunt report whether successful or not.",
+      "sourceUrl": "https://idfg.idaho.gov/hunt/report",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Spring controlled hunts: turkey, spring bear and related species",
+      "dateOrStatus": "Spring application period is February 1–March 1; turkey results are available by March 20 and leftover spring turkey tags go on sale March 25 at 10:00 a.m. MDT.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://idfg.idaho.gov/licenses/controlled/apply",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "First controlled-hunt drawing: deer, elk, pronghorn, fall bear, fall turkey and swan",
+      "dateOrStatus": "Applications are accepted May 1–June 5, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://idfg.idaho.gov/licenses/controlled/apply",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Second controlled-hunt drawing",
+      "dateOrStatus": "Moose, bighorn sheep and mountain goat second-drawing applications are June 15–25; deer, elk, pronghorn, fall bear and swan second-drawing applications are August 5–15.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://idfg.idaho.gov/licenses/controlled/apply",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 nonresident and DAV deer/elk general-tag draw",
+      "dateOrStatus": "First application period is December 5–15, 2026; results are announced in early January 2027 and awarded tags must be claimed by January 20, 2027. Second application period is February 5–15, 2027, with March 20, 2027 claim deadline.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 big-game regulations",
+      "title": "Idaho Big Game 2026 Seasons and Rules",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026–27 upland and turkey regulations",
+      "title": "Upland Game, Turkey & Furbearer 2026–2027 Seasons and Rules",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026–27 sage-grouse regulations",
+      "title": "Sage-grouse Seasons and Rules 2026–2027",
+      "url": "https://idfg.idaho.gov/sites/default/files/sage-grouse-seasons-rules-2026-2027.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026–27 migratory-bird regulations",
+      "title": "Idaho Migratory Game Bird Seasons and Rules 2026–2027",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Controlled-hunt applications",
+      "title": "Controlled Hunt Application Information",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Tag quotas and sales",
+      "title": "Resident Capped Elk Zones and Nonresident Deer and Elk Tags",
+      "url": "https://idfg.idaho.gov/tag/quotas-resident",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Exact deer, elk, pronghorn, bear, moose, sheep and goat dates remain GMU-, zone-, weapon- and hunt-number-specific; verify the applicable current table and any corrections before hunting.",
+    "Individual WMA, refuge, tribal, private-land and federal-land closures or access restrictions can be more restrictive than statewide or numbered-area seasons.",
+    "Live resident capped-elk inventory, returned tags, nonresident quota availability and controlled-hunt draw results are dynamic and require an Idaho Fish and Game account check.",
+    "Any 2027 supplemental nonresident general-tag proclamation or later emergency season correction should supersede the summarized 2026–27 planning information when posted.",
+    "The latest separate moose, bighorn sheep and mountain goat brochure located is labeled 2025–26; verify the updated official publication before relying on 2026–27 hunt dates."
+  ],
+  "gear": []
+}

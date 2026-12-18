@@ -1,0 +1,324 @@
+{
+  "slug": "virginia",
+  "name": "Virginia",
+  "sortOrder": 20,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Virginia hunting seasons for 2026: deer by Blue Ridge zone, bear, turkey, elk, waterfowl, dove, small game, licenses, WMAs and harvest reporting.",
+  "homepageSummary": "Blue Ridge deer zones, county-specific either-sex days, GoOutdoorsVirginia reporting, and public-land rules shape Virginia's 2026–27 seasons.",
+  "intro": "Virginia’s 2026–27 hunting calendar is organized around the Blue Ridge, county-specific deer and bear tables, and separate rules for National Forests, DWR-owned lands, and WMAs. Deer either-sex days can change by county and property, while GoOutdoorsVirginia handles electronic tagging and harvest reporting for required species.",
+  "zoneNote": "East and West of the Blue Ridge have different deer bag limits, season structures, and either-sex dates; National Forest and DWR-owned lands can be more restrictive than nearby private land. Check the county table and the individual WMA or National Forest rules before hunting. All deer, bear, turkey, elk, bobcat, and gray fox harvests require DWR reporting, with GoOutdoorsVirginia eNotch available for eligible deer, bear, and turkey tags.",
+  "agency": {
+    "name": "Virginia Department of Wildlife Resources",
+    "url": "https://dwr.virginia.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Early archery: Oct. 3–Nov. 13, 2026 statewide. Late archery: Dec. 13, 2026–Jan. 2, 2027 in Henry and Patrick counties and most areas west of the Blue Ridge; Nov. 29, 2026–Jan. 2, 2027 in listed western counties and specified National Forest/DWR lands; Dec. 1, 2026–Jan. 2, 2027 in Chesapeake, Suffolk east of the Dismal Swamp line, and Virginia Beach.",
+      "status": "2026–27 deer season",
+      "scopeAndExceptions": "Either-sex deer may be taken throughout the early and late archery seasons. Late-season county and public-land exclusions apply; see DWR’s locality table.",
+      "additionalRule": "Archery or crossbow tackle is required during the special archery seasons; dogs may track wounded deer but may not be used to hunt deer during archery seasons.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/deer/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Early muzzleloader: Oct. 31–Nov. 13, 2026 statewide where permitted. Late muzzleloader: Dec. 12, 2026–Jan. 2, 2027 in listed East and West of Blue Ridge areas, with county and public-land exceptions.",
+      "status": "2026–27 deer season",
+      "scopeAndExceptions": "Either-sex days vary by county and property: East of the Blue Ridge generally full season or Nov. 7, with National Forest lands in Amherst, Bedford, and Nelson limited to the youth/apprentice antlerless rule; West of the Blue Ridge ranges from full season to Nov. 7 or Jan. 2, and many National Forest/DWR lands are antlered-only except for youth/apprentice rules.",
+      "additionalRule": "A muzzleloading license is required for a designated muzzleloader season, and blaze color is required except for hunters physically in a tree stand or stationary hunting location.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/deer/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms",
+      "dates": "Private-land firearms season is Nov. 14–Dec. 12, 2026 or Nov. 14, 2026–Jan. 2, 2027 depending on county; Chesapeake, Suffolk east of the Dismal Swamp line, and Virginia Beach are Oct. 1–Nov. 30, 2026. National Forest deer season is Nov. 14–28, 2026 in listed counties.",
+      "status": "2026–27 deer season",
+      "scopeAndExceptions": "Either-sex dates are county-specific: examples include Nov. 14–Jan. 2 full season in many eastern counties, Nov. 21/28 and later periods in others, and antlered-only or limited dates in parts of Southwest Virginia. See the official county and public-land tables.",
+      "additionalRule": "Dogs may not be used west of the Blue Ridge and are prohibited in additional listed counties and WMAs. Firearms-season blaze-color rules apply.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/deer/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth / Apprentice",
+      "dates": "Sept. 26–27, 2026 statewide.",
+      "status": "2026 youth and apprentice weekend",
+      "scopeAndExceptions": "Youth hunters 15 and under and valid apprentice-license holders may take deer of either sex with any legal deer weapon while directly supervised by a licensed or exempt adult over 18. Harvest counts toward the hunter’s limits.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/deer/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Muzzleloader / Firearms",
+      "dates": "Archery: Oct. 3–Nov. 13, 2026 in listed counties and cities, or Oct. 17–Nov. 13 in the listed Blue Ridge counties. Muzzleloader: Nov. 7–13 or Nov. 10–13, 2026 by locality; firearms: Sept. 28–30 in Buchanan, Dickenson, Lee, Russell, Scott, Washington, and Wise; Nov. 23, 2026–Jan. 2, 2027 or Nov. 27–29 and Dec. 21, 2026–Jan. 2, 2027 in listed localities; Nov. 30, 2026–Jan. 2, 2027 in another listed group; closed in Accomack and Northampton.",
+      "status": "2026–27 bear season",
+      "scopeAndExceptions": "Bag limit is one bear per license year, at least 100 pounds live or 75 pounds dressed; females with cubs are protected. Dogs are prohibited in specified counties, WMAs, Sundays in the stated circumstances, and during listed archery/muzzleloader periods.",
+      "additionalRule": "Baiting or feeding bears is prohibited statewide year-round. Successful hunters must report the bear and submit a tooth.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/bear/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Youth / Apprentice",
+      "dates": "Oct. 10–11, 2026 statewide where bear season is open.",
+      "status": "2026 youth and apprentice weekend",
+      "scopeAndExceptions": "Youth hunters 15 and under and apprentice-license holders may hunt with legal firearms-season weapons under direct supervision; one-bear annual limit and weight restrictions apply. Dogs are allowed Saturday only in specified areas.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/bear/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "Special Lottery License",
+      "dates": "Oct. 10–16, 2026 in the Elk Management Zone.",
+      "status": "2026 managed elk hunt",
+      "scopeAndExceptions": "Five antlered-elk licenses are available by lottery for Buchanan, Dickenson, and Wise counties; bag limit is one elk per license year in the zone. Outside the zone, any elk may be taken on an open deer-season day with a deer tag or license exemption, with a one-elk-per-day limit.",
+      "additionalRule": "Successful elk hunters must report the harvest and contact DWR to arrange biological sample collection.",
+      "sourceUrl": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-lottery/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Archery",
+      "dates": "Oct. 3–Nov. 13, 2026 statewide except areas with a closed firearm turkey season.",
+      "status": "2026 fall turkey season",
+      "scopeAndExceptions": "Archery tackle only; general turkey bag limit is one per day and no more than three per license year, with no more than one beardless turkey in the annual total and only in fall.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/turkey/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Firearms",
+      "dates": "Oct. 17–30, 2026 plus locality-specific dates through Jan. 23, 2027; season is closed in Arlington County and Chesapeake, Norfolk, Portsmouth, and Virginia Beach. Exact county groups and added dates are listed by DWR.",
+      "status": "2026–27 fall turkey season",
+      "scopeAndExceptions": "One turkey per day and no more than three per license year, only one of which may be beardless. Modern firearms, archery, muzzleloaders, and arrowguns are allowed; electronic calls are prohibited.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/turkey/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Firearms / Archery",
+      "dates": "Youth and apprentice weekend: Apr. 3–4, 2027 statewide. Regular spring season: Apr. 10–25, 2027 statewide until noon, then Apr. 26–May 15, 2027 statewide until sunset.",
+      "status": "2027 spring turkey season",
+      "scopeAndExceptions": "Bearded turkeys only; one per day and the annual three-turkey total is reduced by fall harvests. Spring hours are one-half hour before sunrise to noon through Apr. 25, then to sunset. Youth/apprentice weekend allows one bird per hunter.",
+      "additionalRule": "Electronic calls and dogs are prohibited except dogs may track wounded or dead turkeys; shot larger than number 2 fine shot is prohibited in spring.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/turkey/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and White-Winged Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 5–Oct. 24, Nov. 21–29, and Dec. 19, 2026–Jan. 18, 2027 statewide.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Daily bag is 15 and possession limit is 45, singly or in combination. Opening day shooting begins at noon; later dates open one-half hour before sunrise.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Mergansers, and Coots",
+      "method": "Waterfowl Methods",
+      "dates": "Ducks and coots: Oct. 9–12, Nov. 18–29, and Dec. 19, 2026–Jan. 31, 2027. Mergansers: Oct. 9–12, Nov. 18–29, and Dec. 19, 2026–Jan. 31, 2027.",
+      "status": "2026–27 waterfowl season",
+      "scopeAndExceptions": "Duck daily bag is six with species caps; merganser daily bag is five; coot daily bag is 15. Harlequin ducks are closed. Non-toxic shot and HIP registration are required.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Waterfowl Methods",
+      "dates": "September season: Sept. 1–25, 2026 statewide. Atlantic Population zone: Nov. 24–29 and Dec. 24, 2026–Jan. 31, 2027. Resident Population zone: Nov. 18–29 and Dec. 19, 2026–Feb. 21, 2027.",
+      "status": "2026–27 waterfowl season",
+      "scopeAndExceptions": "September daily bag is 10 and possession 30. Atlantic Population daily bag is two and possession six; Resident Population daily bag is five and possession 15. Zone boundaries follow the DWR Blue Ridge/I-64/I-95/Route 460 description.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Light Goose",
+      "method": "Waterfowl Methods",
+      "dates": "Nov. 25, 2026–Mar. 10, 2027 statewide.",
+      "status": "2026–27 waterfowl season",
+      "scopeAndExceptions": "Greater and lesser snow geese and Ross’s geese; daily bag is 25 with no possession limit. The Light Goose Conservation Order is not offered in 2026–27.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Tundra Swan",
+      "method": "Permit Drawing",
+      "dates": "Nov. 15, 2026–Jan. 31, 2027.",
+      "status": "2026–27 permit season",
+      "scopeAndExceptions": "One swan per permittee per season in counties and portions east of I-95 and south of the Prince William/Stafford line. No more than 475 permits are issued by drawing.",
+      "additionalRule": "Permit applications were due Sept. 25, 2026; successful hunters must cancel the permit at kill and submit the post-season questionnaire by Feb. 15, 2027.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Archery / Dogs",
+      "dates": "Oct. 31, 2026–Feb. 28, 2027 statewide where open.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily bag limit is six. Dogs and listed legal methods are allowed, but individual WMAs and public properties may have more restrictive rules.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Archery / Dogs",
+      "dates": "Gray and red squirrels: Sept. 5, 2026–Feb. 28, 2027 statewide. Fox squirrels: Sept. 5, 2026–Jan. 31, 2027 in designated counties west of the Blue Ridge and listed eastern counties. Spring squirrel: June 5–19, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "All squirrels combined have a daily bag limit of six. Spring season is closed on National Forest lands; spring access is limited to listed WMAs and other areas unless posted otherwise.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Grouse / Quail / Pheasant",
+      "method": "Firearms / Archery / Dogs",
+      "dates": "Grouse: Oct. 24, 2026–Feb. 13, 2027 west of I-95. Quail and pheasant: Nov. 7, 2026–Jan. 31, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Grouse daily bag is three; quail daily bag is six; pheasant has no daily or seasonal bag limit. Grouse is closed east of I-95; quail is closed on public lands west of the Blue Ridge and until further notice on Flippo-Gentry WMA.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Crow",
+      "method": "Firearms / Archery",
+      "dates": "Aug. 15, 2026–Mar. 19, 2027 on Mondays, Wednesdays, Fridays, and Saturdays; Sept. 2, 2026–Mar. 10, 2027 on National Forest and Department lands on those weekdays and Saturdays.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Crows are federally regulated but do not require HIP registration. Electronic calls are allowed, subject to posted-property permission rules.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobcat / Fox / Raccoon and Other Furbearers",
+      "method": "Hunting",
+      "dates": "The 2026–27 guide and DWR full regulations provide species-specific furbearer hunting seasons; verify the applicable species table and locality before hunting.",
+      "status": "Official schedule requires species-table check",
+      "scopeAndExceptions": "Furbearer seasons, methods, bag limits, and reporting differ by species and may be more restrictive on public lands. The guide’s furbearer section is the official 2026–27 source.",
+      "sourceUrl": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license",
+      "fact": "The official fee page lists a one-year resident hunting license for licensees 16 or older at $28; additional deer/turkey, bear, archery, muzzleloader, and location permits may be required.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting license",
+      "fact": "The official fee page lists a nonresident annual hunting license for licensees 16 or older at $136 and a three-day trip license at $75; species licenses and stamps may also be required.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Big-game, archery, muzzleloader, and public-land permits",
+      "fact": "Bear, deer, or turkey hunting requires the applicable bear or deer/turkey license in addition to the basic hunting license. Archery and muzzleloader licenses apply during designated seasons. National Forest, State Forest, and Bonus Deer permits may also be required.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Carcass tagging and GoOutdoorsVirginia electronic reporting",
+      "fact": "Harvests of deer, turkey, bear, elk, bobcat, and gray fox must be reported by app, internet, or telephone. GoOutdoorsVirginia eNotch can electronically tag eligible deer, bear, and turkey even when offline; special-tag deer, elk, and bobcat cannot use eNotch.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/game-harvest-reporting/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Hunter education is required before buying a hunting license for people ages 12–15 and for anyone at least 16 who has not previously purchased a regular hunting license. Virginia recognizes official credentials from all states and countries.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/education/requirements/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "The one-time apprentice hunting license is valid for two years and can be purchased without hunter education. The apprentice must be accompanied and directly supervised by an adult over 18 with a valid Virginia hunting license; after completing education, the apprentice may hunt unsupervised unless another rule requires supervision.",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 tundra swan permit drawing",
+      "dateOrStatus": "Applications due September 25, 2026; up to 475 permits issued. Post-season questionnaire due February 15, 2027 for future eligibility.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 Hog Island WMA waterfowl quota hunt",
+      "dateOrStatus": "Applications due September 25, 2026; online-only quota application through GoOutdoorsVirginia.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/quota-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 Princess Anne WMA waterfowl quota hunt",
+      "dateOrStatus": "Applications due August 28, 2026.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/quota-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026–27 spring gobbler quota hunts",
+      "dateOrStatus": "Applications due December 11, 2026 for listed 400-series spring gobbler hunts, including Featherfin, Amelia, Merrimac Farm, New Kent, Ware Creek, Adams Daniel Farm, Mattaponi Bluffs, Hockley, and Land’s End.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dwr.virginia.gov/hunting/quota-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 Virginia elk hunt lottery",
+      "dateOrStatus": "Applications were open February 1–March 31, 2026; the managed hunt runs October 10–16, 2026. Five special licenses are available through the lottery.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-lottery/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "2026–2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons Guide",
+      "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Regulations index",
+      "title": "Hunting & Trapping Regulations | Virginia DWR",
+      "url": "https://dwr.virginia.gov/hunting/regulations/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Deer regulations",
+      "title": "Deer Hunting Regulations and Seasons | Virginia DWR",
+      "url": "https://dwr.virginia.gov/hunting/regulations/deer/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Migratory game birds",
+      "title": "Migratory Game Birds | Virginia DWR",
+      "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licenses and education",
+      "title": "Hunting Licenses & Fees | Virginia DWR",
+      "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Quota hunts and harvest reporting",
+      "title": "Quota Hunts and Game Harvest Reporting | Virginia DWR",
+      "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual WMA sub-schedules, managed-hunt conditions, access closures, posted boundaries, and property-specific rules can be more restrictive than statewide tables; confirm the exact WMA page before hunting.",
+    "National Forest and other public-land managers may implement Sunday hunting, access, or local firearm rules differently; verify the current property notice and posted rules.",
+    "Dynamic GoOutdoorsVirginia draw results, quota availability, emergency closures, CWD notices, and any later amendments were not treated as fixed season facts.",
+    "The 2027–28 season calendar was not used because DWR’s checked official guide covers July 2026 through June 2027; no dates were inferred beyond that period."
+  ],
+  "gear": []
+}

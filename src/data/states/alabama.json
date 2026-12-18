@@ -1,0 +1,314 @@
+{
+  "slug": "alabama",
+  "name": "Alabama",
+  "sortOrder": 18,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Alabama hunting seasons for 2026–27: deer zones A–E, turkey, waterfowl, dove, quail, small game, Game Check reporting and WMA public-land permit rules.",
+  "homepageSummary": "Alabama’s five deer zones anchor a 2026–27 calendar that also covers turkey, waterfowl, upland birds and small game.",
+  "intro": "Alabama’s 2026–27 hunting calendar combines five deer zones with species-specific turkey, migratory-bird, upland-bird and small-game seasons. Deer hunters must match the zone, land type and method, while public-land hunters need to check WMA permits and hunt-day requirements.",
+  "zoneNote": "Deer Zones A, B, C, D and E set different archery, muzzleloader, gun and either-sex windows. Open-permit public land can narrow the private-land calendar, and WMA permit maps or limited-quota notices can add stricter dates, check-in rules and limits. Game Check is mandatory for every deer and turkey harvest.",
+  "agency": {
+    "name": "Alabama Department of Conservation and Natural Resources",
+    "url": "https://www.outdooralabama.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-tailed deer — Zone A",
+      "method": "Archery / Muzzleloader / Gun stalk and dog hunting where allowed",
+      "dates": "Archery Oct. 15, 2026–Feb. 10, 2027; special youth gun Nov. 13–16; muzzleloader and air rifle Nov. 16–20; private-land gun Nov. 21–Feb. 10; open-permit public gun antlered-only Nov. 21–Dec. 11 and Jan. 4–Feb. 10, either-sex Dec. 12–Jan. 3; dog gun where allowed Nov. 21–Jan. 15.",
+      "status": "2026–27 Zone A season",
+      "scopeAndExceptions": "Zone A is the statewide map area excluding Zones C, D and E. Either-sex periods apply as stated by land type; open-permit public land has antlered-only segments. State limit is three antlered bucks combined, with at least one having four 1-inch points on one side; unantlered limits are generally two per day in Zone A.",
+      "additionalRule": "Special youth gun is for hunters under 16; confirm the applicable WMA permit and schedule before public-land hunting.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed deer — Zone B",
+      "method": "Archery / Muzzleloader / Gun stalk and dog hunting where allowed",
+      "dates": "Archery Oct. 15–24, 2026 antlered-only and Oct. 25, 2026–Feb. 10, 2027 either-sex; special youth gun Nov. 13–16; muzzleloader and air rifle Nov. 16–20; private-land gun Nov. 21–Feb. 10; open-permit public gun antlered-only Nov. 21–Dec. 11 and Jan. 4–Feb. 10, either-sex Dec. 12–Jan. 3; dog gun where allowed Nov. 21–Jan. 15.",
+      "status": "2026–27 Zone B season",
+      "scopeAndExceptions": "Zone B is the south/west map area described by ADCNR. Open-permit public land has different either-sex and antlered-only segments than private land. The statewide three-buck limit and Zone B unantlered daily limit apply.",
+      "additionalRule": "Use the zone map and current WMA permit for county or property boundaries and public-land exceptions.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed deer — Zone C",
+      "method": "Archery / Muzzleloader / Gun stalk and dog hunting where allowed",
+      "dates": "Archery Oct. 15, 2026–Feb. 10, 2027; special youth gun Nov. 13–16; muzzleloader and air rifle Nov. 16–20; private-land gun either-sex Nov. 21–29 and Dec. 12, 2026–Jan. 1, 2027, antlered-only Nov. 30–Dec. 11 and Jan. 2–Feb. 10; open-permit public gun antlered-only Nov. 21–Dec. 11 and Jan. 2–Feb. 10, either-sex Dec. 12–Jan. 1.",
+      "status": "2026–27 Zone C season",
+      "scopeAndExceptions": "Zone C covers the listed north-central county areas in the official map. In Zone C, the unantlered daily limit is one unantlered deer plus one antlered buck; land type controls gun dates and either-sex access.",
+      "additionalRule": "Dog deer hunting is only where allowed and has separate private/open-public windows; check the WMA permit for public land.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed deer — Zone D",
+      "method": "Archery / Muzzleloader / Gun stalk and dog hunting where allowed",
+      "dates": "Archery Oct. 1, 2026–Jan. 15, 2027 either-sex and Jan. 16–27 antlered-only; special youth gun Oct. 30–Nov. 2; muzzleloader and air rifle Nov. 2–6; private-land gun antlered-only Nov. 7–20 and Nov. 30–Dec. 11 and Jan. 2–27, either-sex Nov. 21–29 and Dec. 12–Jan. 1; open-permit public gun antlered-only Nov. 7–Dec. 11 and Jan. 2–27, either-sex Dec. 12–Jan. 1.",
+      "status": "2026–27 Zone D season",
+      "scopeAndExceptions": "Zone D covers the official portions of Cullman, Lawrence, Morgan and Winston counties. Public and private land have different gun segments; the statewide three-buck limit applies.",
+      "additionalRule": "The special youth gun dates are either-sex; dog hunting is where allowed and may have narrower dates than stalk hunting.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-tailed deer — Zone E",
+      "method": "Archery / Muzzleloader / Gun stalk and dog hunting where allowed",
+      "dates": "Archery Oct. 1, 2026–Jan. 15, 2027 either-sex and Jan. 16–27 antlered-only; special youth gun Oct. 30–Nov. 2; muzzleloader and air rifle Nov. 2–6; private-land gun either-sex Nov. 7, 2026–Jan. 15, 2027 and antlered-only Jan. 16–27; open-permit public gun antlered-only Nov. 7–Dec. 11 and Jan. 2–27, either-sex Dec. 12–Jan. 1; dog gun private land Nov. 7–Jan. 1 where allowed.",
+      "status": "2026–27 Zone E season",
+      "scopeAndExceptions": "Zone E covers the official portions of Barbour, Russell, Calhoun, Cherokee and Cleburne counties. Open-permit public land has antlered-only periods not present on private land; statewide three-buck and unantlered limits apply.",
+      "additionalRule": "Use the official zone map and WMA permit for exact boundaries and public-land restrictions.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild turkey — Zone 1",
+      "method": "Shotgun / Archery / Crossbow",
+      "dates": "Spring season March 20–May 3, 2027; special youth March 13–14 and disabled March 19, 2027.",
+      "status": "2027 spring turkey season",
+      "scopeAndExceptions": "Zone 1 is the listed statewide county group. Gobblers only; one per day and four combined fall/spring, with no more than two from any one WMA, CHA or National Forest Ranger District and no more than one during its first 10 days.",
+      "additionalRule": "Decoys are allowed in spring; hunting hours are daylight to 1 p.m. Record and report every harvest through Game Check.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild turkey — Zone 2",
+      "method": "Shotgun / Archery / Crossbow",
+      "dates": "Spring season March 27–May 3, 2027; special youth March 20–21 and disabled March 26, 2027.",
+      "status": "2027 spring turkey season",
+      "scopeAndExceptions": "Zone 2 includes Colbert, northern/western Cullman, Franklin, Lauderdale, Lawrence, Limestone, Madison, Morgan and Winston counties. Gobblers only; one per day and four combined fall/spring, subject to the WMA/forest sublimits.",
+      "additionalRule": "Decoys are allowed; hunting hours are daylight to 1 p.m. Confirm WMA dates and permits before hunting public land.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild turkey — Zone 3",
+      "method": "Shotgun / Archery / Crossbow",
+      "dates": "Fall Nov. 14–22 and Dec. 12–27, 2026; spring March 20–May 3, 2027; special youth March 13–14 and disabled March 19, 2027.",
+      "status": "2026–27 fall and 2027 spring turkey season",
+      "scopeAndExceptions": "Zone 3 includes Clarke, Clay, Covington, Monroe, Randolph and Talladega counties. Fall and spring are gobbler-only under the four-bird combined limit; fall decoys are prohibited.",
+      "additionalRule": "Spring decoys are allowed and hunting is daylight to 1 p.m.; Game Check applies to every turkey.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Special teal",
+      "method": "Shotgun with migratory-bird methods",
+      "dates": "Sept. 12–20, 2026.",
+      "status": "2026 early teal season",
+      "scopeAndExceptions": "Statewide subject to federal and Alabama migratory-bird rules; daily limit is 6 and shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "HIP certification is required for migratory birds; the official guide warned federal guidelines were not final at publication.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/waterfowl-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, coots and mergansers",
+      "method": "Shotgun with migratory-bird methods",
+      "dates": "Nov. 27–28 and Dec. 5, 2026–Jan. 31, 2027.",
+      "status": "2026–27 waterfowl season",
+      "scopeAndExceptions": "Statewide dates; duck daily limit 6 with species caps, coot limit 15, and merganser limit 5 including no more than 2 hooded mergansers. Shooting hours are one-half hour before sunrise to sunset except special area rules.",
+      "additionalRule": "HIP, required state and federal stamps, plugged shotgun and nonlead waterfowl-shot rules apply; federal guidelines were marked subject to updates.",
+      "sourceUrl": "https://www.outdooralabama.com/sites/default/files/2026-27%20Waterfowl%20Hunting%20Guide.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Geese",
+      "method": "Shotgun with migratory-bird methods",
+      "dates": "All geese Sept. 5–Oct. 4, Oct. 17–31, Nov. 27–28, and Dec. 5, 2026–Jan. 31, 2027.",
+      "status": "2026–27 goose season",
+      "scopeAndExceptions": "Statewide; dark geese aggregate daily limit 5 and light geese aggregate daily limit 5. Shooting hours are one-half hour before sunrise to sunset, subject to area restrictions.",
+      "additionalRule": "HIP and applicable state/federal waterfowl stamps are required; consult the guide for federal updates and area-specific rules.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/waterfowl-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rails and gallinule",
+      "method": "Migratory-bird methods",
+      "dates": "Sept. 12–20 and Nov. 27, 2026–Jan. 26, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Clapper rail, king rail, Virginia rail, sora and gallinule; daily limit 15 and shooting hours one-half hour before sunrise to sunset.",
+      "additionalRule": "HIP certification is required for these migratory birds.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/waterfowl-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and white-winged dove — North Zone",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Sept. 5, 2026 noon–sunset; Sept. 6–Oct. 18; Nov. 21–29; Dec. 12, 2026–Jan. 17, 2027.",
+      "status": "2026–27 North Zone dove season",
+      "scopeAndExceptions": "All counties except the listed South Zone counties; daily limit 15. HIP is required. Federal baiting and agricultural-operation exceptions apply.",
+      "additionalRule": "The opening day is afternoon-only; subsequent segments open one-half hour before sunrise.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/mourning-and-white-winged-dove-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and white-winged dove — South Zone",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Sept. 12, 2026 noon–sunset; Sept. 13–Oct. 25; Nov. 21–29; Dec. 12, 2026–Jan. 17, 2027.",
+      "status": "2026–27 South Zone dove season",
+      "scopeAndExceptions": "Baldwin, Coffee, Covington, Dale, Escambia, Geneva, Henry, Houston and Mobile counties; daily limit 15 and HIP required.",
+      "additionalRule": "The opening day is afternoon-only; verify the dove zone map and any public-area restrictions.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/mourning-and-white-winged-dove-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite quail",
+      "method": "Shotgun / Dogs",
+      "dates": "First Saturday in November 2026–last day in February 2027.",
+      "status": "2026–27 upland-bird season",
+      "scopeAndExceptions": "Daily limit 8 and possession limit 8; closed on Bankhead National Forest.",
+      "additionalRule": "Confirm WMA-specific schedules and permits before hunting public land.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/bobwhite-quail-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Archery / Dogs",
+      "dates": "Second Saturday in September 2026–last day in February 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily and possession limit 8. Fox squirrel is closed on Bankhead and Tuskegee National Forests.",
+      "additionalRule": "Public areas may have additional WMA dates or access requirements.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/squirrel-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Dogs",
+      "dates": "Second Saturday in September 2026–last day in February 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily and possession limit 8 statewide under the season page; public lands may impose additional rules.",
+      "additionalRule": "Check the WMA map and daily permit requirements before hunting a managed area.",
+      "sourceUrl": "https://www.outdooralabama.com/seasons-and-bag-limits/rabbit-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Woodcock",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Dec. 18, 2026–Jan. 31, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Daily limit 3; shooting hours one-half hour before sunrise to sunset.",
+      "additionalRule": "HIP certification is required.",
+      "sourceUrl": "https://www.outdooralabama.com/woodcock-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Common snipe",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Nov. 7, 2026–Feb. 21, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Daily limit 8; shooting hours one-half hour before sunrise to sunset.",
+      "additionalRule": "HIP certification is required for snipe.",
+      "sourceUrl": "https://www.outdooralabama.com/snipe-season",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license",
+      "fact": "Residents generally need an annual All Game license for deer and turkey or a Small Game license for other listed species; resident landowners and immediate family may hunt their property without a license, and residents 65 or older have listed exemptions. Bait privilege is separately required for deer or feral swine over bait.",
+      "sourceUrl": "https://www.outdooralabama.com/hunting-licenses/hunt-rec-res",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting license",
+      "fact": "Nonresidents age 16 and older need the appropriate Alabama license; the official schedule lists annual, 10-day and 3-day All Game and Small Game options. Deer or feral swine over bait require a separate bait privilege, and a WMA license applies on WMAs.",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/hunting-rec-nr",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "WMA permits and public-land access",
+      "fact": "For deer and turkey on a WMA, hunters need the hunting license, WMA license, AREA Permit and WMA Daily Permit, unless using the Outdoor Alabama app check-in/check-out; waterfowl also requires HIP and applicable state and federal stamps.",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/wildlife-management-areas",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Game Check and harvest record",
+      "fact": "Every deer and turkey hunter, licensed or exempt, must record the harvest before moving or field dressing it and obtain a Game Check confirmation number within 48 hours; a paper harvest record or approved app must be carried while hunting.",
+      "sourceUrl": "https://admincode.legislature.state.al.us/administrative-code/220-2-.146",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education and mentored option",
+      "fact": "Alabama offers traditional and all-online hunter safety courses that fulfill the hunter-education requirement for a hunting license. The official licensing materials also identify the Hunter’s Exempt License Privilege (H.E.L.P.) option; verify current eligibility and accompanying-hunter conditions before relying on it.",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/hunter-education-alabama",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "SOA deer, turkey, waterfowl and small-game registration",
+      "dateOrStatus": "For 2026–27, listed deer hunts and some youth small-game/dog-deer hunts opened Sept. 1, 2026 at 8:00 a.m. and closed Sept. 14 at 1:00 p.m.; drawings were listed for Sept. 15 at 2:00 p.m. The window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "SOA adult waterfowl, woodcock and quail registration",
+      "dateOrStatus": "For 2026–27, adult waterfowl and adult woodcock/quail registrations opened Oct. 13, 2026 at 8:00 a.m. and closed Oct. 26 at 1:00 p.m.; drawings were listed for Oct. 27 at 2:00 p.m. The window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "SOA youth waterfowl registration",
+      "dateOrStatus": "For 2026–27, youth waterfowl registration opened Dec. 1, 2026 at 8:00 a.m. and closed Dec. 14 at 1:00 p.m.; drawing results were listed for Dec. 15 at 2:00 p.m. Verify the live portal for current status.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "SOA small-game and turkey registration",
+      "dateOrStatus": "For 2026–27, listed small-game and turkey hunts opened Dec. 1, 2026 at 8:00 a.m. and closed Dec. 14 at 1:00 p.m.; drawing results were listed for Dec. 15 at 2:00 p.m. Verify live permit availability and selections.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official deer seasons",
+      "title": "Deer Season 2026–2027",
+      "url": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official turkey seasons",
+      "title": "Turkey Season 2026–2027",
+      "url": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official waterfowl regulations",
+      "title": "2026–2027 Alabama Waterfowl Hunting Guide",
+      "url": "https://www.outdooralabama.com/sites/default/files/2026-27%20Waterfowl%20Hunting%20Guide.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official licensing and education",
+      "title": "Hunting Licenses and Hunter Safety Education",
+      "url": "https://www.outdooralabama.com/licenses/hunting-licenses",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official harvest reporting rule",
+      "title": "Administrative Code Rule 220-2-.146: Game Check System",
+      "url": "https://admincode.legislature.state.al.us/administrative-code/220-2-.146",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official WMA and controlled hunts",
+      "title": "Wildlife Management Areas and Special Opportunity Areas",
+      "url": "https://www.outdooralabama.com/hunting/wildlife-management-areas",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual 2026–27 WMA maps, daily permits, hunt-day schedules, bonus-buck dates, access restrictions and area-specific bag limits can be more restrictive than statewide pages; verify the exact WMA before hunting.",
+    "The waterfowl page and 2026–27 guide state that federal guidelines were not final at publication; confirm current federal and Alabama updates before hunting waterfowl.",
+    "The live status of SOA drawings, permits, cancellations and any later emergency or quota notices is dynamic and should be checked in the Outdoor Alabama portal.",
+    "A separate published 2027 spring turkey application deadline or preference-point schedule was not verified in the official pages checked."
+  ],
+  "gear": []
+}
