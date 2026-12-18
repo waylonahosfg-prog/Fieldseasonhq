@@ -1,13 +1,11 @@
 ---
 interface Props {
   stateName: string;
-  stateSlug: string;
-  verifiedOn: string;
   agencyName: string;
   agencyUrl: string;
 }
 
-const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
+const { stateName, agencyName, agencyUrl } = Astro.props;
 ---
 <aside class="kit-card" aria-label={`Printable ${stateName} season kit`}>
   <div class="kit-left">
@@ -19,11 +17,7 @@ const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
     </p>
   </div>
   <div class="kit-actions">
-    <button
-      type="button"
-      class="kit-btn"
-      onclick="window.print()"
-    >
+    <button type="button" class="kit-btn" onclick="window.print()">
       Save / Print PDF
     </button>
     <a class="kit-link" href={agencyUrl} target="_blank" rel="noopener noreferrer">
@@ -42,8 +36,8 @@ const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
     background: #1b3b2b;
     color: #fcfbf7;
     border-radius: 14px;
-    padding: 1.5rem 1.75rem;
-    margin: 2rem 0;
+    padding: 1.45rem 1.7rem;
+    margin: 0 0 2rem;
   }
   .kit-left {
     flex: 1 1 300px;
@@ -55,11 +49,11 @@ const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
     font-weight: 700;
     letter-spacing: 0.09em;
     color: #f4a261;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.35rem;
   }
   .kit-left h3 {
     font-family: 'Fraunces', Georgia, serif;
-    font-size: 1.35rem;
+    font-size: 1.32rem;
     font-weight: 700;
     color: #fcfbf7;
     margin: 0 0 0.35rem;
@@ -76,13 +70,13 @@ const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.55rem;
+    gap: 0.5rem;
   }
   .kit-btn {
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     font-size: 0.92rem;
     font-weight: 700;
-    padding: 0.75rem 1.35rem;
+    padding: 0.72rem 1.3rem;
     border: 1.5px solid #fcfbf7;
     border-radius: 8px;
     background: #fcfbf7;
@@ -118,12 +112,19 @@ const { stateName, stateSlug, verifiedOn, agencyName, agencyUrl } = Astro.props;
     .site-header,
     .skip-link,
     .state-menu,
+    .quick-links,
+    .inline-gear-box,
+    #gear,
+    .related-guides,
     .footer-notices .affiliate-note {
       display: none !important;
     }
     body {
       background: #ffffff !important;
       color: #000000 !important;
+    }
+    .species-block {
+      break-inside: avoid;
     }
   }
 </style>
