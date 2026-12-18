@@ -10,6 +10,7 @@ const today = new Date().toISOString().slice(0, 10);
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const MISTRAL_API_KEY = process.env.MISTRAL_API_KEY || '';
+const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
 
 function loadHashes() {
   if (!fs.existsSync(HASH_FILE)) return {};
@@ -68,7 +69,8 @@ async function callLLM(prompt) {
     );
     if (res.ok) {
       const data = await res.json();
-      return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || '';
+      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+      if (text) return text;
     }
   }
 
@@ -87,7 +89,28 @@ async function callLLM(prompt) {
     });
     if (res.ok) {
       const data = await res.json();
-      return data?.choices?.[0]?.message?.content?.trim() || '';
+      const text = data?.choices?.[0]?.message?.content?.trim();
+      if (text) return text;
+    }
+  }
+
+  if (GROQ_API_KEY) {
+    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${GROQ_API_KEY}`
+      },
+      body: JSON.stringify({
+        model: 'openai/gpt-oss-120b',
+        temperature: 0.1,
+        messages: [{ role: 'user', content: prompt }]
+      })
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const text = data?.choices?.[0]?.message?.content?.trim();
+      if (text) return text;
     }
   }
 
@@ -149,7 +172,7 @@ async function run() {
       report.push(`✅ ${state.name}: unchanged — updated verifiedOn to ${today}`);
     } else if (changedUrls.length > 0) {
       let llmNote = 'No LLM key configured; manual check recommended.';
-      if (GEMINI_API_KEY || MISTRAL_API_KEY) {
+      if (GEMINI_API_KEY || MISTRAL_API_KEY || GROQ_API_KEY) {
         const prompt = `Compare whether these hunting season facts for ${state.name} appear to have materially changed based on the updated official webpage snippet below. Reply in 1–2 short sentences (either "NO_CHANGE" or a brief summary of what changed).
 
 Current dates:
@@ -173,7 +196,6 @@ ${changedUrls[0].snippet}`;
       report.push(`⚠️ ${state.name}: could not fetch ${failedUrls.join(', ')}`);
     }
 
-    // Small pause to be polite to .gov servers & free-tier RPM limits
     await new Promise((r) => setTimeout(r, 1500));
   }
 
