@@ -6,8 +6,11 @@ interface Props {
 }
 
 const { stateName, stateSlug, nextDeadline } = Astro.props;
-// Replace with your free Formspree / Buttondown / Web3Forms endpoint URL
-const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+const subject = encodeURIComponent(`${stateName} Draw Deadline Alert Request`);
+const body = encodeURIComponent(
+  `Please send me a 1-week reminder before ${stateName} draw and tag application deadlines close.\n\nPage: https://fieldseasonhq.com/${stateSlug}/`
+);
+const mailtoHref = `mailto:hello@fieldseasonhq.com?subject=${subject}&body=${body}`;
 ---
 <section class="reminder-card" aria-labelledby={`reminder-heading-${stateSlug}`}>
   <div class="reminder-accent" aria-hidden="true"></div>
@@ -20,24 +23,15 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
       Never miss a {stateName} tag deadline
     </h3>
     <p>
-      Get one short email a week before {stateName} controlled hunts, quota permits,
-      and application windows close. Zero spam—just dates.
+      Want one short email a week before {stateName} controlled hunts, quota permits,
+      and application windows close? Request an alert and we’ll add you to the list.
     </p>
-    <form class="reminder-form" action={FORM_ENDPOINT} method="POST">
-      <input type="hidden" name="state" value={stateName} />
-      <input type="hidden" name="source" value={`https://fieldseasonhq.com/${stateSlug}/`} />
-      <label class="sr-only" for={`email-${stateSlug}`}>Email address</label>
-      <input
-        id={`email-${stateSlug}`}
-        type="email"
-        name="email"
-        placeholder="you@example.com"
-        required
-        autocomplete="email"
-      />
-      <button type="submit">Notify Me</button>
-    </form>
-    <p class="reminder-footnote">Unsubscribe in one click anytime.</p>
+    <div class="reminder-actions">
+      <a class="reminder-btn" href={mailtoHref}>
+        Email Me {stateName} Deadlines →
+      </a>
+    </div>
+    <p class="reminder-footnote">Sent from hello@fieldseasonhq.com. Zero spam—just dates.</p>
   </div>
 </section>
 
@@ -49,7 +43,7 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
     background: #fcfbf7;
     border: 1.5px solid #d9d2c5;
     border-radius: 14px;
-    margin: 2.25rem 0;
+    margin: 1.75rem 0 0;
     box-shadow: 0 8px 24px rgba(27, 59, 43, 0.06);
   }
   .reminder-accent {
@@ -58,7 +52,7 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
     background: linear-gradient(180deg, #d9531e 0%, #1b3b2b 100%);
   }
   .reminder-content {
-    padding: 1.5rem 1.75rem;
+    padding: 1.4rem 1.65rem;
     width: 100%;
   }
   .reminder-meta {
@@ -66,7 +60,7 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
     flex-wrap: wrap;
     align-items: center;
     gap: 0.75rem;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.55rem;
   }
   .reminder-pill {
     font-family: 'JetBrains Mono', monospace;
@@ -86,7 +80,7 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
   }
   .reminder-content h3 {
     font-family: 'Fraunces', Georgia, serif;
-    font-size: 1.45rem;
+    font-size: 1.4rem;
     font-weight: 700;
     color: #1b3b2b;
     margin: 0 0 0.45rem;
@@ -97,47 +91,31 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
     font-size: 0.95rem;
     color: #3f4a44;
     line-height: 1.55;
-    margin: 0 0 1.15rem;
+    margin: 0 0 1rem;
     max-width: 56ch;
   }
-  .reminder-form {
+  .reminder-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.65rem;
   }
-  .reminder-form input[type='email'] {
-    flex: 1 1 220px;
-    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    font-size: 0.95rem;
-    padding: 0.75rem 1rem;
-    border: 1.5px solid #c5bdb0;
-    border-radius: 8px;
-    background: #ffffff;
-    color: #16241c;
-    outline: none;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-  .reminder-form input[type='email']:focus {
-    border-color: #1b3b2b;
-    box-shadow: 0 0 0 3px rgba(27, 59, 43, 0.14);
-  }
-  .reminder-form button {
+  .reminder-btn {
+    display: inline-block;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     font-size: 0.95rem;
     font-weight: 700;
-    padding: 0.75rem 1.4rem;
-    border: none;
+    padding: 0.75rem 1.35rem;
     border-radius: 8px;
     background: #d9531e;
     color: #fcfbf7;
-    cursor: pointer;
+    text-decoration: none;
     white-space: nowrap;
     transition: background 0.15s ease, transform 0.1s ease;
   }
-  .reminder-form button:hover {
+  .reminder-btn:hover {
     background: #b84214;
   }
-  .reminder-form button:active {
+  .reminder-btn:active {
     transform: translateY(1px);
   }
   .reminder-footnote {
@@ -145,23 +123,13 @@ const FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
     color: #6b746f !important;
     margin: 0.65rem 0 0 !important;
   }
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-  }
   @media (max-width: 540px) {
     .reminder-content {
-      padding: 1.25rem;
+      padding: 1.2rem;
     }
-    .reminder-form button {
+    .reminder-btn {
       width: 100%;
+      text-align: center;
     }
   }
   @media print {
