@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Contact Field Season HQ | Date Corrections & Partnerships';
+const description = 'Report a hunting regulation update, ask a question about 2026–2027 season guides, or inquire about local outfitter sponsorships.';
+const canonical = 'https://fieldseasonhq.com/contact/';
+
+const contactSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  name: 'Contact Field Season HQ',
+  url: canonical,
+  description
+};
+---
+<BaseLayout title={title} description={description} canonical={canonical} structuredData={contactSchema}>
+  <section class="section">
+    <div class="container" style="max-width: 760px;">
+      <span class="eyebrow">Get in Touch</span>
+      <h1>Contact Field Season HQ</h1>
+      <p>Spotted a mid-season regulation change, emergency closure, or new draw deadline? Send the official state agency link and we will verify and update the guide.</p>
+
+      <div class="info-grid" style="margin: 2rem 0;">
+        <div class="info-card">
+          <span class="info-card-index">Readers &amp; Corrections</span>
+          <h3>General Inquiries</h3>
+          <p>Date corrections, broken agency links, or requests for your state.</p>
+          <p><a class="card-link" href="mailto:hello@fieldseasonhq.com">hello@fieldseasonhq.com →</a></p>
+        </div>
+        <div class="info-card">
+          <span class="info-card-index">Sponsors &amp; Outfitters</span>
+          <h3>Partnerships</h3>
+          <p>Local guide listings, deer processor placements, or gear reviews.</p>
+          <p><a class="card-link" href="mailto:partners@fieldseasonhq.com">partners@fieldseasonhq.com →</a></p>
+        </div>
+        <div class="info-card">
+          <span class="info-card-index">Data &amp; Disclosure</span>
+          <h3>Privacy</h3>
+          <p>Affiliate disclosure, privacy, or email removal questions.</p>
+          <p><a class="card-link" href="mailto:privacy@fieldseasonhq.com">privacy@fieldseasonhq.com →</a></p>
+        </div>
+      </div>
+
+      <aside class="callout" aria-label="Verification note">
+        <h2>Before You Head Afield</h2>
+        <p>Field Season HQ is an independent reference guide. We do not sell hunting licenses or issue tags—always confirm bag limits, public-land boundaries, and emergency closures directly with your state wildlife agency.</p>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
