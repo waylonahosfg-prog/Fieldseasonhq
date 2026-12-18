@@ -42,12 +42,19 @@ async function fetchPageText(url) {
       signal: controller.signal,
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-        'Accept': 'text/html,application/xhtml+xml'
+        'Accept': 'text/html,application/xhtml+xml,application/pdf,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.9',
+        'Cache-Control': 'no-cache'
       }
     });
     if (!res.ok) return { ok: false, status: res.status, text: '' };
+    const contentType = res.headers.get('content-type') || '';
+    if (contentType.includes('application/pdf') || url.toLowerCase().endsWith('.pdf')) {
+      const buf = Buffer.from(await res.arrayBuffer());
+      return { ok: true, status: res.status, isPdf: true, text: buf.toString('base64') };
+    }
     const html = await res.text();
-    return { ok: true, status: res.status, text: stripHtml(html) };
+    return { ok: true, status: res.status, isPdf: false, text: stripHtml(html) };
   } catch (err) {
     return { ok: false, status: 0, error: err.message, text: '' };
   } finally {
@@ -162,7 +169,11 @@ async function run() {
       hashes[url] = newHash;
 
       if (oldHash && oldHash !== newHash) {
-        changedUrls.push({ url, snippet: result.text.slice(0, 6000) });
+        changedUrls.push({
+          url,
+          isPdf: result.isPdf,
+          snippet: result.isPdf ? 'PDF file bytes changed.' : result.text.slice(0, 6000)
+        });
       }
     }
 
@@ -173,7 +184,9 @@ async function run() {
       report.push(`✅ ${state.name}: unchanged — updated verifiedOn to ${today}`);
     } else if (changedUrls.length > 0) {
       let llmNote = 'No LLM key configured; manual check recommended.';
-      if (GEMINI_API_KEY || MISTRAL_API_KEY || GROQ_API_KEY) {
+      if (changedUrls.some((c) => c.isPdf)) {
+        llmNote = 'Official PDF changed — spot-check dates manually.';
+      } else if (GEMINI_API_KEY || MISTRAL_API_KEY || GROQ_API_KEY) {
         const prompt = `Compare whether these hunting season facts for ${state.name} appear to have materially changed based on the updated official webpage snippet below. Reply in 1–2 short sentences (either "NO_CHANGE" or a brief summary of what changed).
 
 Current dates:
