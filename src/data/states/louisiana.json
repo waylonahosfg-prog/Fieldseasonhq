@@ -1,0 +1,293 @@
+{
+  "slug": "louisiana",
+  "name": "Louisiana",
+  "sortOrder": 21,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Louisiana 2026 hunting seasons: deer Areas 1–10, turkey, East/West waterfowl, dove, small game, tagging and WMA permits, with exact 2026–27 dates.",
+  "homepageSummary": "Deer Areas 1–10, East/West waterfowl zones and parish-specific schedules shape Louisiana’s 2026–27 hunting seasons.",
+  "intro": "Louisiana’s 2026–27 hunting calendar is organized around Deer Areas 1–10, parish boundaries and rut-timed firearms windows, with separate turkey areas and migratory-bird zones. Hunters must match the date and method to the parish or public property, obtain the required species license and tags, and follow LDWF validation and access rules.",
+  "zoneNote": "Deer Areas 1–10 use different archery, primitive-firearms and firearms windows, including special CWD-zone dates and area-specific bag limits. Waterfowl uses East and West zones with separate regular-season splits and youth/veteran days. Every activity on an LDWF WMA, refuge or conservation area requires a self-clearing permit, and individual WMA, federal-land and parish schedules can be narrower than the statewide tables.",
+  "agency": {
+    "name": "Louisiana Department of Wildlife and Fisheries",
+    "url": "https://www.wlf.louisiana.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Primitive Firearms / Firearms",
+      "dates": "Deer Areas 1 and 4: archery Oct. 1, 2026–Jan. 31, 2027; primitive firearms Nov. 14–20 and Jan. 25–31; firearms Nov. 21–Dec. 11 and Jan. 4–24, with firearms with or without dogs Dec. 12–Jan. 3. Area 2: archery Oct. 1–Jan. 31; primitive firearms Oct. 24–30 and Jan. 18–24; firearms Oct. 31–Dec. 9 and Dec. 10–Jan. 17. Area 5: archery Oct. 1–Feb. 15, with bucks-only Oct. 1–15; primitive firearms Nov. 14–20 and Jan. 25–31; firearms split across Nov. 21–Jan. 24.",
+      "status": "2026–27 deer-area schedule",
+      "scopeAndExceptions": "Areas 1, 2, 4 and 5 cover the parishes shown on the official deer-area map. Area 5’s either-sex archery window begins Oct. 16 after the bucks-only period; firearms dates alternate between either-sex and bucks-only segments. Statewide deer daily limit is one antlered and one antlerless deer when legal; possession is six per season, subject to area exceptions.",
+      "additionalRule": "Area 1 has a special CWD-zone bucks-only archery season Sept. 12–20, 2026; Area 2 has the same Sept. 12–20 CWD-zone season and an additional Aug. 29–Sept. 6 CWD-zone season shown in the official table. Verify the parish and WMA schedule before hunting.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Primitive Firearms / Firearms",
+      "dates": "Deer Areas 3, 7 and 8: archery Sept. 19, 2026–Jan. 15, 2027; primitive firearms Oct. 10–16 and Jan. 4–10; firearms Oct. 17–Nov. 29 and Nov. 30–Jan. 3. Area 6: archery Oct. 1–Feb. 15, with bucks-only Oct. 1–15; primitive firearms Nov. 14–20 and Jan. 25–31; firearms Nov. 21–Dec. 11 and Dec. 12–Jan. 24.",
+      "status": "2026–27 deer-area schedule",
+      "scopeAndExceptions": "Areas 3, 6, 7 and 8 apply by the official parish-based deer-area descriptions. Area 6 has a CWD-zone bucks-only archery season Sept. 12–20, 2026 and an either-sex archery season beginning Oct. 16. Daily limit is one antlered and one antlerless deer when legal; the normal possession limit is six per season unless an area exception applies.",
+      "additionalRule": "Hunters 65 or older, disabled veterans and properly licensed disabled hunters may use any legal weapon during primitive-firearms season as provided in the guide. Individual WMAs can impose shorter dates or different methods.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/assets/Resources/Publications/Regulations/26LAHD.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Primitive Firearms / Firearms",
+      "dates": "Deer Areas 9 and 10: Area 9 archery Oct. 1, 2026–Feb. 15, 2027, with bucks-only Oct. 1–15; primitive firearms Nov. 14–20 and Jan. 25–31; firearms Nov. 21–Jan. 24 in alternating either-sex and bucks-only segments. Area 10: archery Sept. 19, 2026–Jan. 15, 2027; primitive firearms Oct. 10–16 and Jan. 4–10; firearms Oct. 17, 2026–Jan. 3, 2027.",
+      "status": "2026–27 deer-area schedule",
+      "scopeAndExceptions": "Area 9 follows the official parish map and has alternating either-sex and bucks-only firearms segments. Area 10 has a three-deer seasonal limit, not more than two antlered or two antlerless; Area 9 follows the six-deer statewide possession limit unless a property rule is more restrictive.",
+      "additionalRule": "Youth and honorably discharged veteran deer hunts are Oct. 31–Nov. 6, 2026 in Areas 1, 4, 5, 6 and 9; Sept. 26–Oct. 2 in Areas 3, 7, 8 and 10; and Oct. 10–16 in Area 2. These dates remain subject to property-specific schedules.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow",
+      "dates": "Private land spring season: Areas A, B and C April 3, 2027–May 2, 2027; Area B April 3–25, 2027; Area C April 3–18, 2027. Youth and physically challenged private-land hunt: March 26–28, 2027.",
+      "status": "Spring 2027 turkey season",
+      "scopeAndExceptions": "Seasons open in the listed turkey areas on private lands only; WMAs, refuges and federal lands use their separate schedules. The official guide’s turkey regulations and limits apply by area and property.",
+      "additionalRule": "A Turkey license includes turkey tags and is required in addition to Basic Hunting, including for youth actively hunting turkey through the Youth Hunting license structure. Tag and report the harvest as directed by LDWF.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning, White-Winged and Eurasian Collared Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone: Sept. 5–27, Oct. 10–Nov. 15 and Dec. 19, 2026–Jan. 17, 2027. South Zone: Sept. 5–20, Oct. 17–Nov. 29 and Dec. 12, 2026–Jan. 10, 2027.",
+      "status": "2026–27 migratory-bird schedule",
+      "scopeAndExceptions": "Daily limit is 15 doves in aggregate and possession limit is 45 in aggregate. The North/South boundary is shown on LDWF’s official dove-zone map; confirm the parish before hunting.",
+      "additionalRule": "Hunters age 18 and older must be HIP certified and hold all applicable licenses. WMA and federal-property rules can add hunter-orange, hours or access requirements.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Coots and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "East Zone regular season Nov. 21–Dec. 6 and Dec. 19, 2026–Jan. 31, 2027; youth and veterans Nov. 14, 2026 and Feb. 6, 2027. West Zone regular season Nov. 14–Dec. 6 and Dec. 19, 2026–Jan. 24, 2027; youth and veterans Nov. 7, 2026 and Jan. 30, 2027.",
+      "status": "2026–27 East/West waterfowl season",
+      "scopeAndExceptions": "Duck daily limit is six with species caps: no more than four mallards, two females, three wood ducks, two canvasbacks, two redheads, one black duck and three pintails with no more than one female. Coot limit is 15; merganser limit is five, no more than two hooded. Possession is three times the daily limit.",
+      "additionalRule": "The East/West boundary is official LDWF zone geography. Extended falconry dates are separately listed in the guide; federal waterfowl rules and a Federal Duck Stamp apply at age 16 and older.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/news/202627-louisiana-duck-season-opens-in-november-ldwf-announces",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Light, White-Fronted and Canada Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "East and West Zones: Nov. 14–Dec. 6 and Dec. 19, 2026–Feb. 7, 2027. Light-goose Conservation Order: Dec. 7–18, 2026 and Feb. 8–Mar. 7, 2027 in both zones.",
+      "status": "2026–27 goose season",
+      "scopeAndExceptions": "Daily limits are 20 light geese, three white-fronted geese and one Canada goose. Possession limits are none for light geese, nine white-fronted geese and three Canada geese. During the Conservation Order there are no daily or possession limits for light geese.",
+      "additionalRule": "The Conservation Order applies only to snow, blue and Ross’s geese and allows electronic calls and unplugged shotguns under its terms; HIP and other migratory-bird requirements still apply.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Teal and Black-Bellied Whistling Duck",
+      "method": "Migratory-Bird Methods",
+      "dates": "Blue-, green- and cinnamon-teal season Sept. 19–27, 2026. Black-bellied whistling duck season Oct. 3–11, 2026.",
+      "status": "2026 early-season migratory birds",
+      "scopeAndExceptions": "Teal daily limit is six and possession limit 18. Black-bellied whistling duck daily limit is four and possession limit 12. The black-bellied whistling duck permit is required in addition to other applicable requirements.",
+      "additionalRule": "Verify current federal shooting-hour and species-identification requirements and complete post-season effort and harvest reporting for black-bellied whistling duck.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rails, Gallinules, Snipe and Woodcock",
+      "method": "Migratory-Bird Methods",
+      "dates": "Rails and gallinules Sept. 19–27 and Nov. 7, 2026–Jan. 6, 2027; extended falconry Oct. 31–Nov. 6 and Jan. 7–31. Snipe Oct. 31, 2026–Jan. 10, 2027 and Jan. 25–Feb. 28, 2027. Woodcock Dec. 18, 2026–Jan. 31, 2027; extended falconry Nov. 1–Dec. 17.",
+      "status": "2026–27 migratory-bird schedule",
+      "scopeAndExceptions": "King and clapper rail aggregate daily limit is 15, sora and Virginia rail 25, and gallinules 15; possession limits are 45, 75 and 45 respectively. Snipe daily limit is eight and woodcock three, with possession limits 24 and nine.",
+      "additionalRule": "Extended-falconry aggregate limits are three daily and nine possession for permitted migratory game birds. Hunters age 18 and older must be HIP certified.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Quail",
+      "method": "Shotgun / Dogs",
+      "dates": "Nov. 21, 2026–Feb. 28, 2027.",
+      "status": "2026–27 resident game-bird season",
+      "scopeAndExceptions": "Daily limit is 10 quail and possession limit is 30. WMA, refuge and federal-land schedules may be shorter or have additional restrictions.",
+      "additionalRule": "Check the individual public-land schedule before hunting; a Self-Clearing Permit is required for activities on LDWF WMAs and applicable refuges or conservation areas.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Shotgun / Dogs",
+      "dates": "Oct. 3, 2026–Feb. 28, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily limit is eight rabbits and possession limit is 24. Individual WMAs and federal lands can establish more restrictive dates, methods or access rules.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Shotgun / Rifle / Dogs",
+      "dates": "Fall season Oct. 3, 2026–Feb. 28, 2027; spring season May 1–23, 2027; private-land youth season Sept. 26–27, 2026.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Fall daily limit is eight and possession limit 24; spring daily limit is three and possession limit nine; private-land youth daily limit is eight and possession limit 16. Spring season is closed on Kisatchie National Forest, some refuges, Corps property and some WMAs.",
+      "additionalRule": "Select public lands may open youth squirrel hunting under their own schedules; verify the WMA or federal-land table before hunting.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobcat",
+      "method": "Legal Hunting and Trapping Methods",
+      "dates": "Experimental year-round season during calendar year 2026–27; one bobcat per calendar year.",
+      "status": "2026–27 furbearer season",
+      "scopeAndExceptions": "Harvest limit is one bobcat per calendar year. Trapping and possession rules in the current trapping regulations also apply where relevant.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Raccoon and Opossum",
+      "method": "Legal Hunting and Trapping Methods",
+      "dates": "Year-round during the 2026–27 regulatory year.",
+      "status": "2026–27 furbearer season",
+      "scopeAndExceptions": "Daily limit is two raccoons and two opossums. Any applicable method, public-land and trapping restrictions remain in force.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Crow",
+      "method": "Shotgun / Rifle / Legal Methods",
+      "dates": "Sept. 1, 2026–Jan. 1, 2027.",
+      "status": "2026–27 resident game season",
+      "scopeAndExceptions": "There is no daily or possession limit in the official quick-reference table. Public-land and federal-property rules can impose additional restrictions.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "American Alligator",
+      "method": "Lottery / Permit Hunt",
+      "dates": "Recreational lottery season: Oct. 1–31, 2026, in each of Louisiana’s eight recreational alligator hunting zones.",
+      "status": "Permit and lottery opportunity",
+      "scopeAndExceptions": "Up to 5,000 hunters may be selected; successful applicants receive two non-transferable hide tags for each awarded zone. Applicants must be Louisiana residents, hunter-education certified and at least 16; nonresidents may participate only in the physical presence of the winning hunter.",
+      "additionalRule": "A recreational hunter needs Basic Hunting, the Resident Alligator Sports Hunter license, valid recreational hide tags and written landowner permission. Attach the hide tag immediately and report the tag number, length, date and parish within 72 hours.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/recreational-alligator-hunting",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "Basic Hunting is $20 for residents and $200 for nonresidents. Deer is $15 resident/$100 nonresident, Waterfowl $12/$50, and Turkey $12/$50; nonresident native 10-day and 5-day options are listed separately by LDWF.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/hunting-licenses-permits-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer and turkey tags",
+      "fact": "All deer hunters, regardless of age or license status, must obtain deer tags before hunting; the Deer license includes tags. The Turkey license includes turkey tags, and youth actively hunting deer or turkey need the Youth Hunting license, which includes both tag types.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/deer-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer carcass tagging and electronic validation",
+      "fact": "Immediately after harvest, attach the appropriate carcass tag before moving the deer and record the kill date and parish. Validate the kill within 72 hours by phone at 225-267-9998 or through LDWF’s online/electronic tag system; DMAP lands have additional instructions.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/deer-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Waterfowl, HIP and federal stamp",
+      "fact": "Waterfowl hunters need Basic Hunting plus the Waterfowl license; licensed hunters age 18 and older pursuing migratory birds must be HIP certified. A Federal Duck Stamp is required at age 16 and older, and the black-bellied whistling duck permit is required for that species.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/hunting-licenses-permits-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "WMA access and self-clearing permits",
+      "fact": "A WMA Access Permit is required for users age 18 and older on LDWF-administered lands; the annual permit is $20 and the five-day permit is $5, with exemptions and combination-license inclusions listed by LDWF. A free Self-Clearing Permit is required for all activities on WMAs, most refuges and conservation areas: check in before the activity and check out immediately when leaving.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/wmarefugeconservation-area-licenses-and-permits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education and supervised apprentice option",
+      "fact": "Anyone born on or after Sept. 1, 1969 must complete an LDWF-approved hunter education course before hunting unless directly supervised by a qualified hunter. Direct supervision requires audible voice range and direct line of sight; a qualified hunter is a licensed Louisiana hunter born before that cutoff or an adult 18 or older with a valid unrestricted Louisiana hunting license.",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/hunter-and-trapper-education",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Turkey youth and general lottery",
+      "dateOrStatus": "LDWF lists approximate availability from early January to early February; exact 2027 dates were not published on the official lottery page checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/lottery-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Recreational alligator lottery",
+      "dateOrStatus": "LDWF lists approximate availability from early August to late August; exact 2027 dates were not published on the official lottery page checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/lottery-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Black bear lottery",
+      "dateOrStatus": "LDWF lists approximate availability from late July to late August; exact 2027 dates were not published on the official lottery page checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/lottery-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Youth deer and waterfowl lotteries",
+      "dateOrStatus": "LDWF lists approximate availability from mid-July to late August; exact 2027 application dates were not published on the official lottery page checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/lottery-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Commercial alligator WMA/public-lakes lottery",
+      "dateOrStatus": "LDWF lists approximate availability from early May to mid-June; exact 2027 dates were not published on the official lottery page checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wlf.louisiana.gov/page/lottery-hunts",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "Louisiana 2026–2027 Hunting & WMA Regulations",
+      "url": "https://www.wlf.louisiana.gov/assets/Resources/Publications/Regulations/26LAHD.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Season tables and maps",
+      "title": "LDWF Seasons and Regulations",
+      "url": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licenses and permits",
+      "title": "Hunting Licenses, Permits, and Tags",
+      "url": "https://www.wlf.louisiana.gov/page/hunting-licenses-permits-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Harvest tagging",
+      "title": "Deer Tags",
+      "url": "https://www.wlf.louisiana.gov/page/deer-tags",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Hunter education",
+      "title": "Hunter and Trapper Education in Louisiana",
+      "url": "https://www.wlf.louisiana.gov/page/hunter-and-trapper-education",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Public-land access and lotteries",
+      "title": "WMA/Refuge/Conservation Area Licenses and Permits",
+      "url": "https://www.wlf.louisiana.gov/page/wmarefugeconservation-area-licenses-and-permits",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Exact 2027 lottery application opening and closing dates were not published on the official LDWF lottery page checked; its windows are approximate and should not be treated as deadlines.",
+    "Individual WMA, refuge, federal-land and parish sub-schedules can be more restrictive than statewide tables, including dates, methods, noon closures, check-in rules and bag limits; verify the property schedule before hunting.",
+    "No general statewide 2026–27 bear or elk season was identified in the official Louisiana 2026–27 guide and season tables checked; bear opportunities are handled through LDWF lottery information where offered, and elk is not listed as a Louisiana season.",
+    "Emergency closures, quota changes, CWD-zone boundaries and live lottery availability can change after publication; check LDWF notices and the current license/lottery portal before the hunt."
+  ],
+  "gear": []
+}

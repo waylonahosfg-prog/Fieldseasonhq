@@ -1,0 +1,311 @@
+{
+  "slug": "iowa",
+  "name": "Iowa",
+  "sortOrder": 24,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Iowa hunting seasons 2026–27: deer zones, shotgun and muzzleloader dates, turkey, waterfowl, upland birds, furbearers, reporting and official rules.",
+  "homepageSummary": "Iowa's two resident deer zones and species-specific season tables shape the 2026–27 hunting year.",
+  "intro": "Iowa's 2026–27 hunting calendar combines two resident deer zones with distinct license-sex rules, separate Shotgun 1 and Shotgun 2 windows, early and late muzzleloader seasons, and zone-based migratory-bird dates. The Iowa DNR guide also sets nonresident deer Zone 1–10 quotas, application windows, license requirements and mandatory deer/turkey harvest reporting.",
+  "zoneNote": "For resident deer, Zone A general licenses are valid for either sex, while Zone B general licenses are forked-antler buck only; a Zone B county Any-Deer license is the either-sex exception. Shotgun 1 runs Dec. 5–9, 2026, and Shotgun 2 runs Dec. 12–20, 2026; qualifying Iowa residents may party hunt in those regular gun seasons, but party hunting is prohibited in Zone B and nonresidents must tag their own deer. Early Muzzleloader is Oct. 17–25 and Late Muzzleloader is Dec. 21, 2026–Jan. 10, 2027. Nonresident general deer/mandatory-antlerless combination quotas are divided among Zones 1–10, and every successful deer or turkey hunter must report by midnight the day after tagging and before moving the animal to a locker, taxidermist, processing, or out of state.",
+  "agency": {
+    "name": "Iowa Department of Natural Resources",
+    "url": "https://www.iowadnr.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth / Disabled Hunter",
+      "dates": "Sept. 19–Oct. 4, 2026.",
+      "status": "2026–27 statewide season window",
+      "scopeAndExceptions": "Resident youth and qualifying disabled hunters; license and method rules vary by eligibility. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "The hunter must shoot and tag the deer personally; see the guide for permit and license details.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Oct. 1–Dec. 4, 2026, and Dec. 21, 2026–Jan. 10, 2027.",
+      "status": "2026–27 statewide season window",
+      "scopeAndExceptions": "Resident Zone A or Zone B license and county rules apply; paid antlerless licenses are county/season specific. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "Zone B general licenses are antlered-buck only; the hunter must tag the deer personally.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Early Muzzleloader",
+      "dates": "Oct. 17–25, 2026.",
+      "status": "2026–27 quota-limited season",
+      "scopeAndExceptions": "Zone A or Zone B resident deer licenses; 7,500 general deer licenses are sold first-come-first-served until the quota or season end. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "The hunter must shoot and tag the deer personally; muzzleloader legal-method restrictions in the guide apply.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Late Muzzleloader",
+      "dates": "Dec. 21, 2026–Jan. 10, 2027.",
+      "status": "2026–27 statewide season window",
+      "scopeAndExceptions": "Zone A or Zone B license; general licenses are either-sex in Zone A and forked-antler buck only in Zone B, with Zone B county Any-Deer licenses as the either-sex exception. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "The hunter must shoot and tag the deer personally.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Shotgun 1",
+      "dates": "Dec. 5–9, 2026.",
+      "status": "2026–27 Regular Gun 1 season",
+      "scopeAndExceptions": "One deer per unfilled transportation tag issued to a hunter present in the party. Zone A general licenses are either-sex; Zone B general licenses are forked-antler buck only, except county Any-Deer licenses. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "Iowa residents may party hunt in Regular Gun 1, but party hunting is prohibited in Zone B; nonresidents must shoot and tag their own deer.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Shotgun 2",
+      "dates": "Dec. 12–20, 2026.",
+      "status": "2026–27 Regular Gun 2 season",
+      "scopeAndExceptions": "One deer per unfilled transportation tag issued to a hunter present in the party. Zone A general licenses are either-sex; Zone B general licenses are forked-antler buck only, except county Any-Deer licenses. Shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "Iowa residents may party hunt in Regular Gun 2, but party hunting is prohibited in Zone B; nonresidents must shoot and tag their own deer.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Nonresident Holiday / January Antlerless",
+      "dates": "Nonresident Holiday: Dec. 24, 2026–Jan. 2, 2027. Population Management and Excess Tag January Antlerless: Jan. 11–24, 2027.",
+      "status": "2026–27 quota- and county-dependent seasons",
+      "scopeAndExceptions": "Holiday antlerless-only licenses are subject to quota. January antlerless seasons are available only in participating counties and when the applicable quota conditions are met; antlerless-only means no forked antler.",
+      "additionalRule": "Check Iowa DNR quota availability before purchase; shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall combination gun/bow",
+      "dates": "Oct. 12–Dec. 4, 2026.",
+      "status": "2026 fall turkey season",
+      "scopeAndExceptions": "Valid combination gun/bow license and transportation tag; daily and season possession limit is one bearded or male wild turkey for each valid license and tag. Shooting is one-half hour before sunrise to sunset.",
+      "additionalRule": "Every successful turkey hunter must report the harvest by midnight the day after tagging.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring combination gun/bow / archery",
+      "dates": "Youth: Apr. 9–11, 2027. Combination gun/bow Season 1: Apr. 12–15; Season 2: Apr. 16–20; Season 3: Apr. 21–27; Season 4: Apr. 28–May 16. Resident archery-only: Apr. 12–May 16, 2027.",
+      "status": "2027 spring turkey seasons",
+      "scopeAndExceptions": "Youth season is residents only. Daily bag and season possession limit is one bearded or male wild turkey for each valid license and transportation tag; shooting is one-half hour before sunrise to sunset.",
+      "additionalRule": "Every successful turkey hunter must report by midnight the day after tagging.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rooster Pheasant",
+      "method": "Shotgun / Upland methods",
+      "dates": "Youth: Oct. 24–25, 2026. Regular: Oct. 31, 2026–Jan. 10, 2027.",
+      "status": "2026–27 statewide upland season",
+      "scopeAndExceptions": "Youth daily limit 1 and possession limit 2; regular daily limit 3 and possession limit 12. Shooting hours are 8 a.m.–4:30 p.m.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Shotgun / Upland methods",
+      "dates": "Oct. 31, 2026–Jan. 31, 2027.",
+      "status": "2026–27 statewide upland season",
+      "scopeAndExceptions": "Daily limit 8 and possession limit 16; shooting hours are 8 a.m.–4:30 p.m.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Shotgun / Small-game methods",
+      "dates": "Sept. 5, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game season",
+      "scopeAndExceptions": "Daily limit 10 and possession limit 20; jack rabbit is closed. Shooting hours are sunrise to sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Fox and Gray Squirrel",
+      "method": "Small-game methods",
+      "dates": "Sept. 5, 2026–Jan. 31, 2027.",
+      "status": "2026–27 statewide small-game season",
+      "scopeAndExceptions": "Daily limit 6 and possession limit 12; no shooting-hour restrictions are listed in the Iowa DNR season table.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Furbearers",
+      "method": "Hunting / Trapping",
+      "dates": "Most listed furbearers: Nov. 7, 2026–Feb. 28, 2027. Beaver: Nov. 7, 2026–Apr. 15, 2027. Coyote and private-land raccoon: continuous open season.",
+      "status": "2026–27 furbearer seasons",
+      "scopeAndExceptions": "Opossum, badger, mink, striped skunk, muskrat, red/gray fox and weasel have no listed daily or possession limit; bobcat and otter have guide-specific limits. Public-land raccoon is Nov. 7–Feb. 28. Gray wolf and civet cat are continuously closed.",
+      "additionalRule": "A furharvester license and habitat fee are required for furbearers when normally required; coyote and groundhog may be hunted with a hunting or furharvester license.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Doves",
+      "method": "Migratory-bird methods",
+      "dates": "Sept. 1–Nov. 29, 2026.",
+      "status": "2026–27 statewide migratory-bird season",
+      "scopeAndExceptions": "Daily limit 15 and possession limit three times the daily limit; Iowa Migratory Game Bird Fee and HIP registration requirements apply as applicable.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Coots and Mergansers",
+      "method": "Migratory-bird methods",
+      "dates": "North: Oct. 3–9 and Oct. 17–Dec. 8, 2026. Central: Oct. 10–16 and Oct. 24–Dec. 15. South: Oct. 17–23 and Oct. 31–Dec. 22.",
+      "status": "2026–27 three-zone waterfowl season",
+      "scopeAndExceptions": "Ducks daily limit 6 with species caps; scaup is 1 for the first 15 days and 2 for the remaining 45. Merganser daily limit 5, no more than 2 hooded; coot daily limit 15. Shooting is one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Dark and Light Geese",
+      "method": "Migratory-bird methods",
+      "dates": "North: Sept. 26–Oct. 11, Oct. 17–Dec. 8, and Dec. 12, 2026–Jan. 9, 2027. Central: Oct. 3–18, Oct. 24–Dec. 15, and Dec. 19–Jan. 16. South: Oct. 10–25, Oct. 31–Dec. 22, and Dec. 26–Jan. 23, 2027.",
+      "status": "2026–27 three-zone waterfowl season",
+      "scopeAndExceptions": "Dark goose daily limit 5, with Canada-goose sublimits by season segment; light goose daily limit 20 and possession limit is unlimited. Shooting is one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Teal",
+      "method": "Migratory-bird methods",
+      "dates": "Sept. 5–13, 2026.",
+      "status": "2026 special September teal season",
+      "scopeAndExceptions": "Blue-winged, green-winged and cinnamon teal only; daily limit 6. Shooting hours are sunrise to sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Snipe, Rails and Woodcock",
+      "method": "Migratory-bird methods",
+      "dates": "Snipe: Sept. 5–Nov. 30, 2026. Rails: Sept. 5–Nov. 13. Woodcock: Oct. 3–Nov. 16.",
+      "status": "2026–27 statewide migratory-bird seasons",
+      "scopeAndExceptions": "Daily limits are 8 snipe, 12 rails and 3 woodcock; possession limits are three times daily limits. Woodcock shooting hours are sunrise to sunset; other listed migratory seasons use one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting, habitat and big-game licenses",
+      "fact": "The 2026/27 guide lists resident hunting age 16+ at $23, habitat fee age 16–64 at $15.50, general deer at $34.50, antlerless-only at $29.75 for the first license and $15.50 for later licenses, and paid wild turkey at $29.75. Deer and turkey licenses and habitat fees are required as applicable.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting and deer/turkey licenses",
+      "fact": "Nonresidents need a hunting license and habitat fee for deer or turkey. The guide lists nonresident hunting age 18+ at $137, habitat fee at $15.50, general deer/mandatory-antlerless combination at $498, optional antlerless-only at $266.50, and paid turkey at $119; nonresident apprentice cannot be used for deer or turkey.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident deer Zone 1–10 quotas",
+      "fact": "For 2026, 6,000 nonresident general deer/mandatory-antlerless combination licenses are divided among ten zones: Zone 1 90, Zone 2 90, Zone 3 560, Zone 4 1,280, Zone 5 1,600, Zone 6 800, Zone 7 360, Zone 8 240, Zone 9 880 and Zone 10 100. No more than 35% of each zone quota may be bow licenses; 4,450 optional antlerless-only licenses are separate.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1704/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Carcass tagging and mandatory harvest reporting",
+      "fact": "The transportation tag must be attached within 15 minutes of harvest or before moving the deer or turkey, whichever comes first. Successful hunters must report by midnight the day after tagging and before taking the animal to a locker or taxidermist, processing it, or transporting it out of state; reporting is available by text, online or phone.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/report-your-harvest",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Anyone born after Jan. 1, 1972 must complete an approved hunter education program before purchasing an Iowa hunting license. Iowa recognizes certificates issued by another state and some foreign nations; residents under 12 may receive a deer or turkey license when accompanied by a licensed adult.",
+      "sourceUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/hunter-education-safety",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "The apprentice hunting license is available to hunters age 16 and older who have not completed hunter education, includes hunting and habitat fees, and may not be used for deer or turkey. Mentored and youth exceptions remain subject to the Iowa guide's supervision and age rules.",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 nonresident general deer/mandatory-antlerless application",
+      "dateOrStatus": "6 a.m. CDT May 2–June 7, 2026; drawing applies if applications exceed a zone or bow quota.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.iowadnr.gov/media/1704/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 nonresident deer excess licenses",
+      "dateOrStatus": "If quotas remain, first-come online sales begin 6 a.m. CDT July 25, 2026, and continue until quota fills or ten days before the respective season.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.iowadnr.gov/media/1704/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 optional nonresident antlerless-only licenses",
+      "dateOrStatus": "Sales begin July 25, 2026, subject to county quotas; holiday antlerless-only sales, if quota allows, begin Dec. 15, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.iowadnr.gov/media/1704/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 nonresident spring turkey application",
+      "dateOrStatus": "Jan. 1 through the last Sunday in January 2027; the exact closing date is not stated in the cited guide text beyond that rule.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "2026-27 Iowa Hunting, Trapping & Migratory Game Bird Regulations",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official season dates",
+      "title": "Iowa Hunting Seasons",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/iowa-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official migratory-bird card",
+      "title": "2026/27 Iowa Migratory Game Bird Seasons & Limits Card",
+      "url": "https://www.iowadnr.gov/media/1702/download?inline",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Nonresident licensing and quotas",
+      "title": "Nonresident Hunting Licenses",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Report Your Harvest",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/report-your-harvest",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Hunter education",
+      "title": "Hunter Education & Safety",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunter-education-safety",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual WMA, county, metropolitan Canada Goose and other local sub-schedules can add boundaries, closures, access, shooting-hour or method restrictions; verify the applicable Iowa DNR map and property notice before hunting.",
+    "The 2027 nonresident deer Zone 1–10 quotas, 2027 optional antlerless quotas and 2027 license-sale details were not published in the 2026 sources checked.",
+    "Dynamic quota availability, draw results, remaining licenses and any post-publication emergency changes must be checked in Go Outdoors Iowa before applying or hunting.",
+    "Iowa has no open 2026–27 bear, alligator or elk hunting season in the official Iowa DNR season tables checked; those species are not included as open-season facts here."
+  ],
+  "gear": []
+}

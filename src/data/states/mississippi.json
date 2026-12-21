@@ -1,0 +1,294 @@
+{
+  "slug": "mississippi",
+  "name": "Mississippi",
+  "sortOrder": 22,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Mississippi hunting seasons 2026–27: four deer zones, Game Check, turkey, alligator status, waterfowl, dove, small game and WMA draws today.",
+  "homepageSummary": "Four deer management zones shape Mississippi’s 2026–27 deer rules, while Game Check and WMA draws govern public-land access.",
+  "intro": "Mississippi’s 2026–27 calendar combines four Deer Management Units with statewide turkey, migratory-bird, small-game and trapping rules. The Delta, Hills, Southeast and North Central units set deer dates, antler criteria and bag limits; public land can carry narrower WMA schedules. Game Check supports harvest reporting, and MDWFP’s limited-entry WMA draw hunts require applications during published windows.",
+  "zoneNote": "The Delta Unit lies west of I-55 and north of I-20 plus south of I-20 and west of U.S. 61; the North Central Unit covers Alcorn, Benton, DeSoto, Marshall, Tate and Tippah counties; the Southeast Unit is south of U.S. 84 and east of MS 35; the Hills Unit is the remainder. Delta bucks generally require a 12-inch inside spread or 15-inch main beam for two of three antlered deer, while Hills and Southeast require 10 inches or 13 inches for two of three. North Central has no antler restriction, with four antlered deer on private land and three on the North Central portion of Holly Springs National Forest. Check Game Check and the individual WMA rules before hunting; draw hunts are limited-entry lotteries with separate application periods.",
+  "agency": {
+    "name": "Mississippi Department of Wildlife, Fisheries, and Parks",
+    "url": "https://www.mdwfp.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer — Delta, Hills and North Central Units",
+      "method": "Archery / Primitive Weapon / Firearms",
+      "dates": "Archery Oct. 1–Nov. 20, 2026; early primitive weapon, antlerless only on private land, Nov. 9–20; gun with dogs Nov. 21–Dec. 1; primitive weapon Dec. 2–15; gun without dogs Dec. 16–23; gun with dogs Dec. 24, 2026–Jan. 20, 2027; archery/primitive weapon Jan. 21–31, 2027.",
+      "status": "2026–27 deer season window",
+      "scopeAndExceptions": "Delta, Hills and North Central units. Archery is either-sex on private and open public land; firearm seasons are either-sex on private land, with legal-buck rules on most open public land. The early primitive hunt is antlerless only on private land and requires 500 square inches of solid fluorescent orange or pink.",
+      "additionalRule": "Hills excludes the Delta, North Central and Southeast units; North Central covers Alcorn, Benton, DeSoto, Marshall, Tate and Tippah counties.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer — Southeast Unit",
+      "method": "Archery / Primitive Weapon / Firearms",
+      "dates": "Archery Oct. 15–Nov. 20, 2026; gun with dogs Nov. 21–Dec. 1; primitive weapon Dec. 2–15; gun without dogs Dec. 16–23; gun with dogs Dec. 24, 2026–Jan. 20, 2027; archery/primitive weapon Jan. 21–Feb. 15, 2027.",
+      "status": "2026–27 Southeast deer season window",
+      "scopeAndExceptions": "Southeast Unit is south of U.S. Highway 84 and east of Mississippi Highway 35. Archery and primitive weapon are either-sex on private land and open public land during the stated periods; gun is either-sex on private land and legal-buck only on open public land. Feb. 1–15 is legal bucks only on private and open public land.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-06/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%202.2%202026-27%20Deer%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer — Velvet Season",
+      "method": "Archery",
+      "dates": "Sept. 11–13, 2026.",
+      "status": "2026 special permit season",
+      "scopeAndExceptions": "Private lands, authorized state and federal lands, and specified WMAs. One legal buck counts toward the annual antlered-deer limit. A Velvet Season Permit, mandatory Game Check report by 10 p.m. on harvest day and CWD sampling within five days are required unless exempt.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-06/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%202.2%202026-27%20Deer%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer — Youth Hunt",
+      "method": "Youth Gun / Legal Deer Weapons",
+      "dates": "Private lands: Nov. 7, 2026–Jan. 31, 2027 in Northeast, North Central, East Central, Southwest, Hills and Delta units; Nov. 7, 2026–Feb. 15, 2027 in Southeast. Authorized state and federal lands: Saturday two weeks before gun season through the Friday before Thanksgiving.",
+      "status": "2026–27 youth deer dates",
+      "scopeAndExceptions": "Youth are 15 or younger. Bucks and antlerless deer may be taken; youth may harvest any antlered buck for all three of their three-buck limit. Youth 12–15 need hunter education to hunt alone, or direct supervision by a licensed or exempt hunter at least 21; under-12 hunters require that supervision.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-06/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%202.2%202026-27%20Deer%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer — Antler Criteria and Bag Limits",
+      "method": "All legal deer methods",
+      "dates": "Applicable during the 2026–27 unit seasons: Delta Oct. 1, 2026–Jan. 31, 2027; Hills and North Central Oct. 1, 2026–Jan. 31, 2027; Southeast Oct. 15, 2026–Feb. 15, 2027.",
+      "status": "2026–27 unit-specific legal-buck rules",
+      "scopeAndExceptions": "Delta: one buck per day, three annually; two must have 12-inch inside spread or 15-inch main beam, while one may be any antlered deer on private land. Hills and Southeast: one per day, three annually; two must have 10-inch spread or 13-inch beam, while one may be any antlered deer on private land (and Holly Springs National Forest for Hills). North Central: any antlered buck; four annually on private land and three on its Holly Springs National Forest portion. Antlerless statewide annual limit is five unless the rule states otherwise.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-06/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%202.2%202026-27%20Deer%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery / Crossbow",
+      "dates": "Youth: Mar. 8–14, 2027. Spring season: Mar. 15–May 1, 2027.",
+      "status": "Spring 2027 turkey season",
+      "scopeAndExceptions": "Youth season is for hunters 15 and younger on private and authorized state/federal public lands. Residents and lifetime license holders may take one adult gobbler or gobbler with a 6-inch beard per day, three per spring; nonresidents may take two per spring, only one before Apr. 1. Youth may take one gobbler of choice per day, three per spring, or two for nonresident youth.",
+      "additionalRule": "Nonresidents must be drawn to hunt open public lands before Apr. 1; the 2026 spring season introduced a Wild Turkey Stamp for non-exempt hunters age 16 and older.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%203.1%202026-27%20Wild%20Turkey%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and White-Winged Doves",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 5–Oct. 4, Oct. 24–Nov. 22, and Dec. 26, 2026–Jan. 24, 2027.",
+      "status": "2026–27 dove season",
+      "scopeAndExceptions": "North Zone is north of U.S. Highway 84 plus areas south of U.S. 84 and west of MS Highway 35; South Zone is south of U.S. 84 and east of MS 35. Daily limit is 15 singly or in aggregate; possession limit is 45.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Mergansers and Coots",
+      "method": "Migratory-Bird Methods",
+      "dates": "Nov. 27–29, Dec. 4–6, and Dec. 9, 2026–Jan. 31, 2027.",
+      "status": "2026–27 waterfowl season",
+      "scopeAndExceptions": "Duck daily limit is six with species caps; merganser daily limit is five, no more than two hooded; coot daily limit is 15. Possession limit is three times the daily limit. Shooting hours are one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. Canada Goose: Sept. 1–30, 2026. Regular goose: Nov. 13–29, Dec. 4–6, and Dec. 9, 2026–Jan. 31, 2027.",
+      "status": "2026–27 goose season",
+      "scopeAndExceptions": "September Canada Goose daily limit is five and possession limit 15, but the September season is closed on Roebuck Lake in Leflore County. Regular-season limits are Canada five, Snow/Blue/Ross’s 20, White-fronted three and Brant one; Snow/Blue/Ross’s have no possession limit.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Light Geese — Conservation Order",
+      "method": "Migratory-Bird Methods with Special Permit",
+      "dates": "Oct. 1–Nov. 12, Nov. 30–Dec. 3, 2026; Feb. 1–5 and Feb. 8–Mar. 31, 2027.",
+      "status": "2026–27 conservation order",
+      "scopeAndExceptions": "Only Snow, Blue and Ross’s geese may be taken; no daily or possession limit. A Mississippi hunting license, state waterfowl stamp and free Light Goose Conservation Order permit number are required. Electronic calls and unplugged shotguns are allowed; non-toxic shot is required.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Early Teal",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 19–27, 2026.",
+      "status": "2026 early teal season",
+      "scopeAndExceptions": "Daily limit is six and possession limit 18. Federal migratory-bird methods and shooting hours apply.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Woodcock and Snipe",
+      "method": "Migratory-Bird Methods",
+      "dates": "Snipe: Nov. 14, 2026–Feb. 28, 2027. Woodcock: Dec. 18, 2026–Jan. 31, 2027.",
+      "status": "2026–27 migratory-bird seasons",
+      "scopeAndExceptions": "Daily limit is eight snipe and three woodcock; possession limits are 24 and nine. Shooting hours are one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Dogs / Archery",
+      "dates": "Youth: Sept. 24–30, 2026. Fall: Oct. 1, 2026–Feb. 28, 2027. Spring: May 15–June 1, 2027.",
+      "status": "2026–27 squirrel seasons",
+      "scopeAndExceptions": "Daily limit is eight in fall and youth seasons and four in spring. Youth season is for hunters 15 and younger on private and authorized state/federal lands in areas open for squirrel hunting.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%204.1%202026-27%20Small%20Game%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Dogs / Archery",
+      "dates": "Oct. 17, 2026–Feb. 28, 2027.",
+      "status": "2026–27 rabbit season",
+      "scopeAndExceptions": "The rule defines the opening as the Saturday nearest Oct. 15 and the 2026–27 official season page lists Oct. 17; daily limit is eight. Individual WMAs may impose narrower dates and methods.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Firearms / Dogs",
+      "dates": "Nov. 26, 2026–Mar. 7, 2027.",
+      "status": "2026–27 quail season",
+      "scopeAndExceptions": "The season runs from Thanksgiving Day through the first Sunday in March; daily limit is eight. WMA weapon, check-in and area-specific rules may be more restrictive.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Frog",
+      "method": "Hand / Legal Frog Methods",
+      "dates": "Apr. 1–Sept. 30, 2026.",
+      "status": "2026 frog season",
+      "scopeAndExceptions": "No more than 25 frogs may be taken in one night; a valid hunting or fishing license is required.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%204.1%202026-27%20Small%20Game%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Furbearers — Opossum, Raccoon and Bobcat",
+      "method": "Dogs / Guns",
+      "dates": "Raccoon: July 1–Sept. 30, 2026. Opossum, raccoon and bobcat: Oct. 1–31, 2026 for food and sport; Nov. 1, 2026–Mar. 15, 2027 for food, sport and pelt.",
+      "status": "2026–27 furbearer seasons",
+      "scopeAndExceptions": "Raccoon limit is one per party per night. During the first opossum/raccoon/bobcat segment the limit is five per day and eight per party; during the second segment there is no limit. Trapping season is Nov. 1–Mar. 15 with no limit.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%204.1%202026-27%20Small%20Game%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "American Alligator",
+      "method": "Permit / Legal Alligator Methods",
+      "dates": "No final 2026–27 season date was officially published in the sources checked by 2026-12-08.",
+      "status": "2026–27 final schedule unverified",
+      "scopeAndExceptions": "MDWFP’s posted 2026–27 private-lands document is labeled PROPOSED, not final; it describes a private-land permit season and does not establish an announced final date. Do not treat the proposed last-Friday-in-August formula as a final season date.",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-04/2026-27%20Alligator%20Hunting%20Season%20for%20Private%20Lands%20PROPOSED.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident licenses and stamps",
+      "fact": "Resident All Game Hunting/Freshwater Fishing is $25 and Sportsman is $45; deer, turkey and hog hunters must buy an All Game or Sportsman license. A WMA User Permit is $15, State Waterfowl Stamp $10 and Wild Turkey Stamp $10 for non-exempt hunters age 16 and older.",
+      "sourceUrl": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident licenses",
+      "fact": "Nonresidents may use the $300 annual All Game Hunting license or $150 seven-day All Game license; the posted price page also lists the required add-on privileges, including WMA User Permit, deer permit, archery/primitive/crossbow permit, waterfowl stamp and turkey stamp where applicable.",
+      "sourceUrl": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "WMA permits and draw hunts",
+      "fact": "A current WMA User Permit, lifetime hunting license, or youth/senior/disabled exempt license is required to apply for a WMA draw hunt; applications are free and winners are selected by randomized lottery. A WMA User Permit is also required before using a WMA unless an exemption applies.",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/wma-draw-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Carcass tagging and Game Check",
+      "fact": "Deer Game Check is voluntary except during Velvet Season, when every harvest must be reported by 10 p.m. on harvest day. Turkey harvests must be reported before moving the bird, and physical turkey tags or digital Game Check are available through MDWFP systems.",
+      "sourceUrl": "https://www.mdwfp.com/gamecheck",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Mississippi’s license page requires valid hunter-education information for residents and nonresidents born after Jan. 1, 1972. The MDWFP education portal provides in-person classes and a complete online course.",
+      "sourceUrl": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "A resident who has never completed hunter education may buy a one-time apprentice license valid for one year. The apprentice must be accompanied by a licensed or exempt resident hunter at least 21 years old; apprentice licenses do not automatically include WMA, waterfowl or turkey privileges listed separately.",
+      "sourceUrl": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "WMA deer, early teal, rabbit and dove draw applications",
+      "dateOrStatus": "Annual application period: July 15–Aug. 15; verify the live 2026–27 draw listing before applying.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/wma-draw-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "WMA waterfowl draw applications",
+      "dateOrStatus": "Annual application period: Oct. 1–15; verify the live 2026–27 draw listing before applying.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/wma-draw-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "WMA turkey draw applications",
+      "dateOrStatus": "Annual application period: Jan. 15–31; the published 2026 turkey draw schedule is available, but a separate 2027 schedule was not published in the sources checked.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.mdwfp.com/wildlife-hunting/wma-draw-hunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Private-land alligator application",
+      "dateOrStatus": "No final 2027 deadline was verified. The posted 2026–27 document is marked PROPOSED and describes an annual May 1–July 1 application period; confirm a final rule before relying on it.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.mdwfp.com/sites/default/files/2026-04/2026-27%20Alligator%20Hunting%20Season%20for%20Private%20Lands%20PROPOSED.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official season dates and bag limits",
+      "title": "MDWFP Hunting Seasons and Bag Limits — 2026–2027 Seasons",
+      "url": "https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official deer regulation",
+      "title": "2026–2027 White-Tailed Deer Hunting Seasons and Bag Limits",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-06/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%202.2%202026-27%20Deer%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official turkey regulation",
+      "title": "2026–2027 Wild Turkey Seasons and Bag Limits",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%203.1%202026-27%20Wild%20Turkey%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official small-game regulation",
+      "title": "2026–2027 Small Game Seasons and Bag Limits",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-05/40%20Miss.%20Admin.%20Code%2C%20Part%202%2C%20Rule%204.1%202026-27%20Small%20Game%20Seasons%20and%20Bag%20Limits%20FINAL.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "MDWFP Game Check",
+      "url": "https://www.mdwfp.com/gamecheck",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Public-land draw hunts",
+      "title": "MDWFP WMA Draw Hunts",
+      "url": "https://www.mdwfp.com/wildlife-hunting/wma-draw-hunts",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "The 2026–27 private-land alligator document checked is labeled PROPOSED, so no final alligator season date is presented here.",
+    "Individual WMA brochures, draw-hunt dates, quotas, check-in rules and weapon restrictions can be narrower than statewide seasons; review the current property-specific listing before hunting.",
+    "A separate 2027 WMA turkey draw schedule and any emergency closures or rule amendments were not published in the official sources checked on 2026-12-08.",
+    "Bear and elk seasons were not listed as open statewide seasons in the official 2026–27 MDWFP season materials checked; Mississippi’s WMA rules state that black bears are protected and hunting or disturbing them is prohibited."
+  ],
+  "gear": []
+}

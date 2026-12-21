@@ -1,0 +1,341 @@
+{
+  "slug": "illinois",
+  "name": "Illinois",
+  "sortOrder": 23,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Illinois 2026 hunting seasons: deer permits, turkey, North/Central/South waterfowl zones, dove, upland game, furbearers and harvest reporting.",
+  "homepageSummary": "County deer permits, two CWD-related late seasons and three waterfowl zones define Illinois hunting in 2026–27.",
+  "intro": "Illinois’s 2026–27 hunting calendar is organized around county-specific deer permits, statewide archery and turkey programs, and species-specific migratory-bird and small-game rules. The first and second firearm deer seasons are fixed statewide dates, while permit availability and some public-land opportunities depend on the county, special hunt area or IDNR site.",
+  "zoneNote": "Firearm deer permits are county-specific for both the first and second firearm seasons; Late-Winter Antlerless and Special CWD Deer seasons also use listed counties, permit types and site-specific public-land rules. Waterfowl is divided into North, Central and South zones with separate duck and goose splits. Illinois requires hunters to tag deer immediately and report deer and turkey harvest by 10 p.m. the same calendar day; verify every IDNR site schedule and permit quota before hunting.",
+  "agency": {
+    "name": "Illinois Department of Natural Resources",
+    "url": "https://dnr.illinois.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Oct. 1–Nov. 19, Nov. 23–Dec. 2, and Dec. 7, 2026–Jan. 17, 2027 in counties with a firearm season and west of Route 47 in Kane County; Oct. 1, 2026–Jan. 17, 2027 in Cook, DuPage, Lake and Kane County east of Route 47.",
+      "status": "2026–27 archery season",
+      "scopeAndExceptions": "All Illinois counties; one deer per legally authorized permit. No more than two antlered deer may be harvested during the July 1, 2026–June 30, 2027 deer year. Champaign, Douglas, Macon and Piatt (except Allerton Park) are antlered-only Oct. 1–31.",
+      "additionalRule": "A temporary tag must be attached and sealed immediately after harvest and before moving or field dressing; report by 10 p.m. the same calendar day.",
+      "sourceUrl": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026deerarcheryharvestreportinginsert.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms",
+      "dates": "First Firearm Deer Season: Nov. 20–22, 2026. Second Firearm Deer Season: Dec. 3–6, 2026.",
+      "status": "2026 county-permit firearm seasons",
+      "scopeAndExceptions": "Open only in counties designated by IDNR; a valid county-specific firearm permit is required for the county hunted. Bag limit is one deer per legally authorized either-sex, antlered-only or antlerless-only permit, subject to the annual two-antlered-deer restriction.",
+      "additionalRule": "Firearm permit lotteries are followed by first-come, first-served over-the-counter county quotas beginning Oct. 20, 2026, while supplies last.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Muzzleloader-Only Deer Season: Dec. 11–13, 2026; a muzzleloader permit also authorizes muzzleloading rifle use during the Second Firearm Season, Dec. 3–6, 2026.",
+      "status": "2026 muzzleloader season",
+      "scopeAndExceptions": "County-specific permit and county opening rules apply. One deer per legally authorized permit; either-sex and antlered permits remain subject to the annual two-antlered-deer restriction.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth Firearm",
+      "dates": "Oct. 10–12, 2026.",
+      "status": "2026 statewide youth deer season",
+      "scopeAndExceptions": "Youth permit rules and county opening rules apply. The youth combination permit provides one either-sex and one antlerless-only permit; see the youth permit information and current site rules before hunting.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/youth-deer-information.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Late-Winter Antlerless",
+      "dates": "Dec. 31, 2026–Jan. 3, 2027, and Jan. 15–17, 2027.",
+      "status": "2026–27 listed-county antlerless season",
+      "scopeAndExceptions": "Private-land season in 31 listed counties; one antlerless deer per legally authorized permit. Residents may buy a county-specific permit; nonresidents need a valid unfilled deer permit. Public sites require county- or site-specific authorization.",
+      "additionalRule": "A successful hunter must check in by 10 p.m. the same calendar day and write the confirmation number on the temporary tag.",
+      "sourceUrl": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027latewinterhuntinginformation.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Special CWD Deer",
+      "dates": "Dec. 31, 2026–Jan. 3, 2027, and Jan. 15–17, 2027.",
+      "status": "2026–27 listed-county CWD season",
+      "scopeAndExceptions": "Private-land season in listed CWD counties; one deer per legally authorized either-sex or antlerless-only permit, not subject to the antlered bag restrictions of other deer seasons. Public sites have site- or county-specific permit rules.",
+      "additionalRule": "The resident and nonresident OTC permit is county-specific, antlerless-only and available Dec. 8, 2026–Jan. 17, 2027; same-day 10 p.m. harvest reporting is mandatory.",
+      "sourceUrl": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Shotgun / Archery",
+      "dates": "2027 South Zone: Apr. 5–9, Apr. 10–15, Apr. 16–21, Apr. 22–28, and Apr. 29–May 6. North Zone: Apr. 12–16, Apr. 17–22, Apr. 23–28, Apr. 29–May 5, and May 6–13.",
+      "status": "2027 five-segment spring season",
+      "scopeAndExceptions": "County-specific spring permit; one bearded turkey per permit and no more than three spring permits total. North and South zone segment dates differ; public sites may have narrower rules.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Shotgun",
+      "dates": "Oct. 24–Nov. 1, 2026.",
+      "status": "2026 fall shotgun turkey season",
+      "scopeAndExceptions": "Maximum of two fall shotgun permits; hunting is permitted in all 102 counties, but firearm deer-season closures and county or site restrictions apply.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/turkeymanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Archery",
+      "dates": "Oct. 1, 2026–Jan. 17, 2027.",
+      "status": "2026–27 fall archery turkey season",
+      "scopeAndExceptions": "Maximum of two fall archery permits; season is closed during firearm deer season in counties open to firearm deer hunting.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/turkeymanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and White-Winged Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Nov. 14 and Dec. 26, 2026–Jan. 9, 2027.",
+      "status": "2026–27 statewide split season",
+      "scopeAndExceptions": "Statewide; daily limit 15 and possession limit 45. Eurasian-collared doves, ringed turtle doves and pigeons may be taken year-round without limits, subject to the field restriction after the dove daily limit is reached.",
+      "additionalRule": "A hunting license, State Habitat Stamp and HIP certification are required unless an exemption applies; federal migratory-bird rules also apply.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks and Coots",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone: Oct. 24–25 and Oct. 31, 2026–Jan. 27, 2027. Central Zone: Oct. 31–Dec. 13 and Dec. 19, 2026–Jan. 3, 2027. South Zone: Nov. 14–Dec. 20, 2026 and Jan. 9–31, 2027.",
+      "status": "2026–27 North/Central/South waterfowl zones",
+      "scopeAndExceptions": "North, Central and South duck zones have different splits; the statewide basic duck limit is six with species-specific caps, and coot, shooting-hour, possession and federal rules apply.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/waterfowlhunting.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone: Sept. 1–15, Oct. 24–25 and Oct. 31, 2026–Jan. 26, 2027. Central Zone: Sept. 1–15, Oct. 31–Dec. 13 and Dec. 19, 2026–Jan. 31, 2027. South Zone: Sept. 1–15 and Nov. 14, 2026–Jan. 31, 2027.",
+      "status": "2026–27 North/Central/South goose zones",
+      "scopeAndExceptions": "Goose dates and splits vary by zone; light goose, brant and white-fronted goose seasons differ from Canada goose dates. Confirm current daily and possession limits in the 2026–27 digest.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/waterfowlhunting.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Early Teal",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 5–13, 2026, statewide within the applicable waterfowl zones.",
+      "status": "2026 early teal season",
+      "scopeAndExceptions": "Blue-winged and green-winged teal only; federal migratory-bird licensing, HIP, shooting hours and daily/possession limits apply.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/waterfowlhunting.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Archery",
+      "dates": "North Zone: Nov. 7, 2026–Jan. 8, 2027. The official IDNR table displays South Zone: Nov. 7, 2025–Jan. 15, 2027; confirm the 2026–27 South Zone opening before hunting.",
+      "status": "2026–27 zone upland season",
+      "scopeAndExceptions": "Roosters only except at controlled pen-raised pheasant sites; daily limit two and possession limit six. Zone map and IDNR-site restrictions apply.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Shotgun / Archery",
+      "dates": "North Zone: Nov. 7, 2026–Jan. 8, 2027. The official IDNR table displays South Zone: Nov. 7, 2025–Jan. 15, 2027; confirm the 2026–27 South Zone opening before hunting.",
+      "status": "2026–27 zone upland season",
+      "scopeAndExceptions": "Zone map applies; daily limit eight and possession limit 20. Some IDNR sites require permits or impose more restrictive dates and equipment rules.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail and Swamp Rabbit",
+      "method": "Shotgun / Archery",
+      "dates": "Nov. 7, 2026–Feb. 15, 2027.",
+      "status": "2026–27 statewide rabbit season",
+      "scopeAndExceptions": "Statewide; daily limit four and possession limit 10. Public-land sites may have more restrictive schedules and equipment requirements.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Fox and Gray Squirrel",
+      "method": "Shotgun / Rimfire / Archery",
+      "dates": "Aug. 1, 2026–Feb. 15, 2027; closed Nov. 20–22 and Dec. 3–6, 2026 in counties open for firearm deer hunting.",
+      "status": "2026–27 statewide squirrel season",
+      "scopeAndExceptions": "Daily limit five and possession limit 10. IDNR sites may have more restrictive dates, firearms or permit requirements.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Woodcock",
+      "method": "Migratory-Bird Methods",
+      "dates": "Oct. 17–Nov. 30, 2026.",
+      "status": "2026 statewide migratory season",
+      "scopeAndExceptions": "Statewide; daily limit three and possession limit nine. HIP certification, federal migratory-bird rules and the requirement to retain the head or one fully feathered wing during transport apply.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Coyote",
+      "method": "Firearms / Archery / Trapping",
+      "dates": "Year-round; closed Nov. 20–22 and Dec. 3–6, 2026 in counties open for firearm deer hunting.",
+      "status": "2026–27 furbearer opportunity",
+      "scopeAndExceptions": "No limit. Normal hours are one-half hour before sunrise to one-half hour after sunset; no time restriction applies Nov. 10, 2026–Mar. 15, 2027. Unfilled firearm deer permit holders may take coyotes during firearm deer season with deer-legal weapons.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/furbearers-management.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Raccoon, Opossum and Red Fox",
+      "method": "Firearms / Archery / Trapping",
+      "dates": "Nov. 10, 2026–Feb. 15, 2027; closed Nov. 20–22 and Dec. 3–6, 2026 in counties open for firearm deer hunting.",
+      "status": "2026–27 furbearer season",
+      "scopeAndExceptions": "No limit. Raccoon and opossum are open 24 hours; red fox is open 24 hours, but bow hunting during archery deer season follows deer hours. Gray fox hunting is closed.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/furbearers-management.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobcat",
+      "method": "Hunting / Trapping",
+      "dates": "Nov. 10, 2026–Feb. 15, 2027; closed Nov. 20–22 and Dec. 3–6, 2026 in counties open for firearm deer hunting.",
+      "status": "2026–27 permit-only furbearer season",
+      "scopeAndExceptions": "One bobcat by permit per successful applicant; a Bobcat Hunting and Trapping Permit is required before attempting to take one and a registration permit must be purchased within 48 hours of harvest. Closed-zone and site rules apply.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/furbearers-management.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Woodchuck",
+      "method": "Firearms / Archery / Trapping",
+      "dates": "June 1, 2026–March 31, 2027; closed Nov. 20–22 and Dec. 3–6, 2026 in counties open for firearm deer hunting.",
+      "status": "2026–27 statewide game-mammal season",
+      "scopeAndExceptions": "No limit; legal hours are one-half hour before sunrise to one-half hour after sunset. Public IDNR sites may impose more restrictive equipment and schedule rules.",
+      "sourceUrl": "https://dnr.illinois.gov/conservation/wildlife/furbearers-management.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license and habitat stamp",
+      "fact": "Illinois residents need a valid hunting license unless exempt; deer, turkey and most small-game opportunities also require the State Habitat Stamp or a listed exemption. Use IDNR’s license and permit tables for current fees and eligibility.",
+      "sourceUrl": "https://dnr.illinois.gov/lpr/residentlicensespermitsfees.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting license and habitat stamp",
+      "fact": "Nonresidents may hunt with the applicable Illinois nonresident license and required State Habitat Stamp, plus species permits or stamps. License and permit availability, fees and exemptions are maintained by IDNR.",
+      "sourceUrl": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Big-game and public-land permits",
+      "fact": "Deer permits are county-specific for firearm, muzzleloader, Late-Winter and Special CWD opportunities; turkey permits are county- or site-specific. Some IDNR public sites require a windshield card or site-specific quota permit.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Carcass tagging and electronic harvest reporting",
+      "fact": "Deer hunters must attach and seal the temporary harvest tag immediately after the kill and report deer by 10 p.m. the same calendar day by phone at 866-452-4325 or through IDNR’s online check-in; turkey harvest reporting is also required.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/harvestreporting.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education birth-date cutoff",
+      "fact": "Anyone born on or after Jan. 1, 1980 must complete hunter-safety certification or show evidence of an Illinois hunting license issued in a prior year before purchasing a hunting license, subject to youth and apprentice exceptions.",
+      "sourceUrl": "https://dnr.illinois.gov/safety/huntersafety.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "An Apprentice Hunter License is available to residents and nonresidents of any age. The apprentice must hunt under supervision of a licensed hunter age 21 or older; public-land supervision also requires the mentor to hold hunter education certification.",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/apprenticelicense.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2027 spring turkey Lottery 2",
+      "dateOrStatus": "Dec. 11, 2026–Jan. 11, 2027; residents and nonresidents may apply for one permit and group applications are accepted.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey Lottery 3",
+      "dateOrStatus": "Jan. 22–Feb. 9, 2027; all hunters may apply, no group applications, and no hunter may exceed three spring permits total.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey over-the-counter permits",
+      "dateOrStatus": "Remaining county-specific permits begin sale at license vendors Mar. 9, 2027 and remain available until quotas or the relevant segment closes.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 deer firearm and muzzleloader Lottery 3",
+      "dateOrStatus": "July 13–Aug. 21, 2026; residents and nonresidents may apply without a firearm or muzzleloader application limit, but group applications are not accepted.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 Late-Winter and Special CWD public-land lotteries",
+      "dateOrStatus": "Oct. 27–Nov. 23, 2026; Illinois residents only, one site-specific antlerless-only application limit for each listed season.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations index",
+      "title": "Illinois Hunting and Trapping Regulations",
+      "url": "https://dnr.illinois.gov/hunting/hunttrapdigest.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Deer seasons and permits",
+      "title": "Deer Firearm and Muzzleloader Hunting",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Turkey seasons and lotteries",
+      "title": "2027 Spring Turkey Hunting",
+      "url": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Waterfowl zones",
+      "title": "Waterfowl Hunting and Zone Descriptions",
+      "url": "https://dnr.illinois.gov/hunting/waterfowlhunting.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Upland and small game",
+      "title": "Hunt Illinois—Upland & Small Game",
+      "url": "https://dnr.illinois.gov/conservation/wildlife/uplandwildlfemanagement.html",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Furbearer seasons",
+      "title": "Hunt Illinois—Furbearer Hunting",
+      "url": "https://dnr.illinois.gov/conservation/wildlife/furbearers-management.html",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual IDNR public-land, WMA, IRAP and special hunt-area sub-schedules, check-in requirements, site permits and local closures can be more restrictive than statewide or zone tables; verify the current hunter fact sheet before hunting.",
+    "The 2027 fall turkey and 2027–28 deer, waterfowl, upland-game and furbearer schedules were not treated as announced unless an official 2027 date was published on the IDNR pages checked.",
+    "Waterfowl dates are zone-specific and federal daily, possession, species-cap, shooting-hour and license rules remain controlling; consult the current 2026–27 digest before a hunt.",
+    "The official IDNR upland-game table checked on 2026-12-08 displays the South Zone pheasant, quail and Hungarian partridge opening as Nov. 7, 2025 while the season row otherwise spans 2026–27; resolve this apparent publication inconsistency with IDNR before hunting.",
+    "Permit quotas, remaining OTC inventory, lottery results and CWD sampling locations are dynamic and were not represented as fixed facts."
+  ],
+  "gear": []
+}
