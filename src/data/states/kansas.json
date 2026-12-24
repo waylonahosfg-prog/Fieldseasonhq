@@ -1,0 +1,280 @@
+{
+  "slug": "kansas",
+  "name": "Kansas",
+  "sortOrder": 26,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Kansas hunting seasons for 2026 include DMU deer permits, spring and fall turkey, zoned waterfowl, pheasant, quail, dove and WIHA public access.",
+  "homepageSummary": "Kansas combines 19 deer units, draw permits, zoned waterfowl and extensive WIHA access.",
+  "intro": "Kansas’s 2026–27 hunting calendar pairs Deer Management Units 1–19 with species-specific permits and public-access rules. Nonresident deer hunters apply through the draw and may seek a Whitetail permit plus a limited Mule Deer stamp, while High Plains and Low Plains waterfowl zones divide dates. The state’s WIHA and iWIHA network adds private lands leased for public hunting, but each tract’s access period and check-in rules still control.",
+  "zoneNote": "Deer permits and legal opportunities are tied to Kansas’s DMUs 1–19, with permit-specific unit, species and public-land restrictions; the official 2026–27 weapon-date sub-schedule was not posted in the agency pages checked. Waterfowl is split into the High Plains Unit and Low Plains Early, Late and Southeast zones, each with separate split seasons. WIHA/iWIHA tracts remain private property, open only during posted access periods; iWIHA requires electronic check-in and check-out.",
+  "agency": {
+    "name": "Kansas Department of Wildlife and Parks",
+    "url": "https://ksoutdoors.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "The official KDWP pages checked had not published the exact 2026–27 archery sub-schedule; do not substitute the prior-year dates.",
+      "status": "2026–27 statewide window pending official sub-schedule",
+      "scopeAndExceptions": "DMUs 1–19, subject to the species, unit and access restrictions printed on the deer permit; one permit allowing an antlered deer maximum per hunter.",
+      "additionalRule": "A valid hunting license and deer permit are required; deer must be tagged immediately and required electronic check-in completed before transport.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Muzzleloader",
+      "dates": "The official KDWP pages checked had not published the exact 2026–27 muzzleloader sub-schedule; do not substitute the prior-year dates.",
+      "status": "2026–27 DMU permit window pending official sub-schedule",
+      "scopeAndExceptions": "Mule deer opportunity is primarily western Kansas and is limited by the permit’s designated DMU and species authorization; one deer per permit.",
+      "additionalRule": "Nonresidents must apply in the deer draw; a Mule Deer stamp is separately limited and can convert an eligible western-unit archery or muzzleloader permit to either-species/either-sex.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "The official KDWP pages checked had not published the exact 2026–27 regular-firearms sub-schedule; do not substitute the prior-year dates.",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "DMUs 1–19 as designated by the permit; a hunter may not purchase more than one permit allowing an antlered deer, and antlerless permit validity varies by unit and property.",
+      "additionalRule": "Hunter orange is required where specified for firearm seasons; public wildlife areas and WIHA/iWIHA tracts can impose additional restrictions.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth / Disability",
+      "dates": "The official KDWP pages checked had not published the exact 2026–27 youth/disability sub-schedule; do not substitute the prior-year dates.",
+      "status": "2026–27 statewide window pending official sub-schedule",
+      "scopeAndExceptions": "Youth 17 and younger and qualifying disability hunters may use a valid deer permit under the permit’s equipment and unit conditions; one deer per permit.",
+      "additionalRule": "Youth hunters must be under immediate supervision of an adult 18 or older; hunter orange is required when applicable.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall firearm / archery",
+      "dates": "October 31–December 1, 2026 and December 14, 2026–January 31, 2027.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Kansas residents only; one bearded turkey per permit, subject to unit and permit conditions.",
+      "additionalRule": "The fall season was re-established for residents for 2026; permits went on sale October 1, 2026.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring 2027 season",
+      "dates": "Spring 2027 dates not yet published in the official KDWP materials checked.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "The official KDWP turkey page had not posted the spring 2027 dates, unit availability, permits, bag limit or method details; verify the current regulations before hunting.",
+      "additionalRule": "Do not carry forward the April 2026 youth, archery or regular-season dates.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks and Mergansers",
+      "method": "Migratory-bird methods",
+      "dates": "High Plains: October 10, 2026–January 3, 2027 and January 22–31, 2027; Low Plains Early: October 10–December 6, 2026 and December 19, 2026–January 3, 2027; Low Plains Late: October 31, 2026–January 3, 2027 and January 23–31, 2027; Low Plains Southeast: November 7, 2026–January 3, 2027 and January 16–31, 2027.",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily bag 6 ducks and/or mergansers in combination, with caps of 5 mallards (2 female), 3 wood ducks, 3 pintails, 2 redheads, 2 canvasbacks and 1 scaup; possession 18.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; nonresidents on KDWP-managed public lands and waters must stop before noon and leave by 1 p.m., except stated rule exceptions.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/ducks",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Teal",
+      "method": "Migratory-bird methods",
+      "dates": "High Plains Unit: September 19–27, 2026; Low Plains Unit, all zones: September 12–20, 2026.",
+      "status": "Zone-specific 2026 season",
+      "scopeAndExceptions": "Daily bag 6 teal; possession 18, subject to federal and Kansas migratory-bird rules.",
+      "additionalRule": "The nonresident noon/1 p.m. KDWP-public-land restriction does not apply to the September teal season.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/ducks",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Waterfowl",
+      "method": "Extended falconry",
+      "dates": "Low Plains Early, Late and Southeast zones: February 24–March 10, 2027; High Plains Unit closed to extended falconry.",
+      "status": "Zone-specific 2027 season",
+      "scopeAndExceptions": "Only the listed Low Plains zones are open; applicable falconry bag and possession limits control.",
+      "additionalRule": "Confirm current federal falconry and migratory-bird requirements before hunting.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/ducks",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / legal upland methods",
+      "dates": "November 14, 2026–January 31, 2027; youth season November 7–8, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily bag 4 roosters and possession 16. Youth season daily bag 4 and possession 8.",
+      "additionalRule": "A general hunting license is required; a pheasant in transport must retain an intact foot, plumage or other sex-identifying part.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/upland-birds-small-game/pheasant",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Shotgun / legal upland methods",
+      "dates": "November 14, 2026–January 31, 2027; youth season November 7–8, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily bag 8 and possession 32. Youth season daily bag 8 and possession 16.",
+      "additionalRule": "Youth hunters must be 17 or younger and accompanied by a non-hunting adult 18 or older.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/hunting-forecasts/upland-bird-forecast",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Greater Prairie-Chicken",
+      "method": "Shotgun / legal upland methods",
+      "dates": "September 15, 2026–January 31, 2027.",
+      "status": "2026–27 unit-specific window",
+      "scopeAndExceptions": "Prairie-Chicken Hunting Unit only; daily bag 2 and possession 8.",
+      "additionalRule": "Only greater prairie-chickens can be hunted; confirm the unit map and any local property restrictions.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/hunting-forecasts/upland-bird-forecast",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning and White-Winged Dove",
+      "method": "Migratory-bird methods",
+      "dates": "September 1–November 29, 2026.",
+      "status": "2026 statewide migratory-bird window",
+      "scopeAndExceptions": "Daily bag 15 total in combination; possession 45 total in combination.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; HIP certification is required for hunters who must have a Kansas hunting license.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/dove",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail and Jackrabbit",
+      "method": "Shotgun / rimfire / archery",
+      "dates": "January 1–December 31, 2026; the running-rabbits season is March 1–November 1, 2026.",
+      "status": "2026 statewide small-game window",
+      "scopeAndExceptions": "Statewide; daily bag 10 and possession 40.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; a general hunting license is required.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/upland-birds-small-game/cottontail-jack-rabbits",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Gray and Fox Squirrel",
+      "method": "Shotgun / rimfire / archery",
+      "dates": "June 1, 2026–February 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Statewide; daily bag 5 and possession 20.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; a general hunting license is required.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/upland-birds-small-game/fox-gray-squirrel",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "Resident hunters ages 16–74 generally need a resident hunting license; all nonresident hunters need a nonresident hunting license. Residents 75 and older are exempt from the hunting-license requirement, subject to species-specific permit rules.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer permits and Whitetail/Mule Deer stamps",
+      "fact": "Every deer hunter needs a hunting license and deer permit. Nonresident deer permits are draw-only; the application can include a Mule Deer stamp request, while a successful white-tailed deer draw remains the issued permit if the limited stamp is not drawn.",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Waterfowl stamps and HIP",
+      "fact": "Hunters required to have a Kansas license and pursuing migratory game birds need Kansas HIP certification. Waterfowl hunters age 16 and older also need the Kansas State Waterfowl Stamp and Federal Migratory Bird Hunting and Conservation Stamp.",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Anyone born on or after July 1, 1957 must complete an approved hunter-education course unless 15 or younger and directly supervised by an adult age 18 or older; Kansas accepts qualifying certificates from other jurisdictions.",
+      "sourceUrl": "https://ksoutdoors.com/Services/Education/Hunter",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "Hunters age 16 or older may use an Apprentice hunting license for a two-time hunter-education deferral while supervised by a licensed adult; youth 15 and younger may hunt without hunter education under direct adult supervision.",
+      "sourceUrl": "https://ksoutdoors.com/Services/Education/Hunter",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Carcass tagging and electronic harvest reporting",
+      "fact": "Deer must be tagged immediately after harvest and required electronic check-in steps completed before transport. Go Outdoors KS E-tagging records harvest date, time, species, weapon, unit and county and returns a confirmation number.",
+      "sourceUrl": "https://ksoutdoors.com/licenses-permits-fees/hunting-licenses-permit-fees/e-tagging",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Nonresident deer permit draw",
+      "dateOrStatus": "April 1–24, 2026; the 2026 application window is closed. The application includes the Whitetail choice and may request the limited Mule Deer stamp.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Resident either-species/either-sex firearms deer draw",
+      "dateOrStatus": "May 12–June 12, 2026; the 2026 resident draw window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Nonresident spring turkey permit draw",
+      "dateOrStatus": "January 13–February 13, 2026; the 2026 application window is closed. Nonresident permits are limited to Units 1, 2, 3, 5 or 6.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Spring 2027 turkey draw and season dates",
+      "dateOrStatus": "Not yet published in the official KDWP pages checked; do not substitute 2026 dates. Recheck KDWP before applying or planning a spring 2027 hunt.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/turkey",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Deer permits and seasons",
+      "title": "Kansas Deer Hunting Information",
+      "url": "https://ksoutdoors.com/Hunting/Big-Game-Information/Deer",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Turkey permits and seasons",
+      "title": "Kansas Turkey Hunting",
+      "url": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Waterfowl regulations",
+      "title": "Kansas Duck Seasons and Regulations",
+      "url": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/ducks",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Upland bird regulations",
+      "title": "Kansas Upland Bird Forecast and 2026–27 Season Table",
+      "url": "https://ksoutdoors.com/outdoor-activities/hunting-in-kansas/hunting-forecasts/upland-bird-forecast",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licenses and education",
+      "title": "Kansas Hunter Education",
+      "url": "https://ksoutdoors.com/Services/Education/Hunter",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Public access",
+      "title": "Kansas Public Lands and WIHA/iWIHA Hunting Atlas",
+      "url": "https://www.ksoutdoors.gov/outdoor-activities/hunting-in-kansas/where-to-hunt",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "KDWP’s live deer page still displayed prior-year weapon dates in its season widget during this verification session; the exact 2026–27 deer youth, muzzleloader, archery, firearms and January extended sub-schedules must be confirmed when the agency posts them.",
+    "Spring 2027 turkey application dates, permits and season details were not yet published in the official KDWP turkey page checked; do not carry forward 2026 dates.",
+    "WIHA and iWIHA access periods vary by tract and can begin September 1 or November 1 and end January 31, March 31 or May 31; use the 2026–27 Hunting Atlas and posted signs for the exact property schedule.",
+    "Individual KDWP wildlife-area special restrictions, check-in requirements, non-toxic-shot fields and emergency closures can be more restrictive than statewide summaries."
+  ],
+  "gear": []
+}

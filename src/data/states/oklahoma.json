@@ -1,0 +1,360 @@
+{
+  "slug": "oklahoma",
+  "name": "Oklahoma",
+  "sortOrder": 27,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Oklahoma hunting seasons for 2026–27: ten antlerless deer zones, E-Check reporting, controlled hunts, turkey, waterfowl and upland game dates.",
+  "homepageSummary": "Ten antlerless deer zones and regional waterfowl splits shape Oklahoma’s 2026–27 hunting calendar.",
+  "intro": "Oklahoma’s 2026–27 calendar combines statewide big-game windows with ten antlerless deer zones, county-limited elk and bear opportunities, and regional waterfowl dates. Every deer, elk, antelope and turkey harvest must be field-tagged and entered through E-Check within 24 hours of leaving the hunt area. ODWC’s Controlled Hunts lottery covers elk, antelope, deer and turkey, while Panhandle waterfowl dates differ from Zones 1 and 2.",
+  "zoneNote": "Antlerless deer rules are organized into Zones 1–10: muzzleloader and gun antlerless limits range from one to four by zone, and the holiday antlerless gun season adds two bonus deer where specified. Public-land limits can be more restrictive than the statewide zone table. Waterfowl uses the Panhandle counties of Cimarron, Texas and Beaver as a separate High Plains Mallard Management Unit; all other counties are in Zones 1 and 2. Elk is open only in listed private-land zones with harvest quotas, and bear is limited to named southeastern counties and portions of adjoining counties.",
+  "agency": {
+    "name": "Oklahoma Department of Wildlife Conservation",
+    "url": "https://www.wildlifedepartment.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Oct. 1, 2026–Jan. 15, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; combined deer season limit is six deer, no more than two antlered. Public-area rules may be more restrictive.",
+      "additionalRule": "Deer must be field-tagged immediately and E-Checked within 24 hours of leaving the hunt area.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth Gun",
+      "dates": "Oct. 16–18, 2026",
+      "status": "2026 youth season window",
+      "scopeAndExceptions": "Youth 17 and younger; two deer, no more than one antlered; antlerless mule deer prohibited. Included in the combined six-deer limit but not regular gun limit.",
+      "additionalRule": "Youth must be accompanied by an adult 18 or older with a current hunting license.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Oct. 24–Nov. 1, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Statewide season; four deer, no more than one antlered. Antlerless limit is one in Zone 1 and Zone 10, four in Zones 2, 7 and 8, and two in Zones 3, 4, 5, 6 and 9.",
+      "additionalRule": "Antlerless mule deer harvest is prohibited; public-land limits may vary.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "Nov. 21–Dec. 6, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Statewide season; four deer, no more than one antlered. Antlerless gun limits are one in Zone 1 and Zone 10, four in Zones 2, 7 and 8, and two in Zones 3, 4, 5, 6 and 9.",
+      "additionalRule": "Antlerless mule deer harvest is prohibited; all deer count toward the combined six-deer limit.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Holiday Antlerless Gun",
+      "dates": "Dec. 18–31, 2026",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Antlerless only; two deer. In Zones 2, 7, 8, 3, 4, 5, 6 and 9, these are bonus deer outside the combined season limit; Zone 1 and Zone 10 rules differ as stated in the zone table.",
+      "additionalRule": "Antlerless mule deer harvest is prohibited.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery",
+      "dates": "Oct. 1, 2026–Jan. 15, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Open zones only on private lands; combined season limit is two either-sex elk, subject to zone bag limits and harvest quotas.",
+      "additionalRule": "Written landowner permission is required unless exempt; hunters must check zone quota status before hunting.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/elk-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "Muzzleloader / Firearms",
+      "dates": "Muzzleloader: Oct. 24–Nov. 1, 2026; gun: Nov. 21–Dec. 6, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Open private-land zones only; ordinary combined limit is two either-sex elk, but zone limits and quotas apply. Special Southwest dates and limits are separate.",
+      "additionalRule": "Elk taken in controlled hunts do not count toward the combined season limit; E-Check is required within 24 hours.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/elk-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Archery",
+      "dates": "Oct. 1–14, 2026",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Cimarron County and the portion of Texas County west of State Highway 136; combined limit is two, no more than one buck.",
+      "additionalRule": "Written landowner permission is required; antelope must be field-tagged and E-Checked.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/antelope-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Firearms / Draw Permit",
+      "dates": "Either-sex: Sept. 3–6, 2026; doe-only controlled hunt: Sept. 7–16, 2026; doe-only landowner permit: Nov. 28, 2026–Jan. 15, 2027",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Open area is Cimarron County and part of Texas County; gun hunting is draw/permit only and combined limit is two, no more than one buck.",
+      "additionalRule": "Legal sex and dates are designated by the controlled-hunt or landowner permit.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/antelope-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery",
+      "dates": "Oct. 1–18, 2026",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Only named southeastern counties and portions south/east of specified highways; combined season limit is one bear, either sex.",
+      "additionalRule": "No baiting on WMAs, no cubs or females with cubs, no collared bears, den pursuit or dogs; call ODWC and check the bear immediately after harvest.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/bear-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Muzzleloader",
+      "dates": "Oct. 24–Nov. 1, 2026",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Same named southeastern open areas as bear archery; one-bear combined season limit, either sex. As of June 2026, ODWC stated no muzzleloader quota.",
+      "additionalRule": "Bear licenses must be purchased before the first day of the season; carcass head and sex organs must remain naturally attached until checked.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/bear-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Archery",
+      "dates": "Oct. 1, 2026–Jan. 15, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; one tom turkey regardless of method. Controlled-hunt turkeys do not count toward the regular fall limit.",
+      "additionalRule": "Field-tag immediately and E-Check within 24 hours; no hunting within 100 yards of bait.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/fall-turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Gun",
+      "dates": "Oct. 31–Nov. 20, 2026",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Open counties shown on ODWC’s fall turkey map; one tom turkey regardless of method.",
+      "additionalRule": "Shotgun or archery methods are legal; public-land seasons can be more restrictive.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/fall-turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Youth",
+      "dates": "Apr. 10–11, 2027",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Youth 17 and younger; one tom statewide, and the youth harvest counts toward the regular spring limit of one.",
+      "additionalRule": "An adult 18 or older with a current license must accompany the youth; the adult may not hunt or possess hunting equipment.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/spring-turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Archery / Shotgun",
+      "dates": "Apr. 16–May 16, 2027",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Statewide; one tom turkey, and non-bearded turkeys are prohibited. Controlled-hunt harvests do not count toward the regular limit.",
+      "additionalRule": "Rifles and handguns are prohibited; legal shotgun shot is no larger than BB.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/spring-turkey",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Mergansers and Coots",
+      "method": "Migratory-Bird Methods",
+      "dates": "Panhandle: Oct. 10, 2026–Jan. 13, 2027. Zones 1 & 2: Nov. 14–Dec. 6 and Dec. 12, 2026–Jan. 31, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Panhandle is Cimarron, Texas and Beaver counties; Zones 1 & 2 are all other counties. Duck/merganser daily limit is six combined with species caps; coot daily limit is 15.",
+      "additionalRule": "State waterfowl stamp, HIP and federal migratory bird stamp requirements apply as listed by ODWC.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/ducks-mergansers-coots",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose and Other Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "White-fronted geese: Nov. 7–Dec. 6 and Dec. 12, 2026–Feb. 7, 2027. Dark and light geese: Nov. 7–Dec. 6 and Dec. 12, 2026–Feb. 14, 2027",
+      "status": "2026–27 waterfowl window",
+      "scopeAndExceptions": "Statewide dates and species rules follow ODWC’s migratory-game-bird table; daily and possession limits are species-specific.",
+      "additionalRule": "Non-toxic shot and all applicable migratory-bird licenses and stamps are required.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning, White-Winged and Eurasian Collared Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Oct. 31 and Dec. 1–29, 2026",
+      "status": "2026 migratory-bird window",
+      "scopeAndExceptions": "Statewide; 15 daily and 30 in possession after the first day combined for mourning, white-winged and fully dressed Eurasian collared doves.",
+      "additionalRule": "HIP permit and hunting license are required; Eurasian collared doves retain no bag limit only when head or a fully feathered wing remains attached during transport.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/dove-mourning-white-winged-eurasian-collared",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite and Scaled Quail",
+      "method": "Shotgun / Archery",
+      "dates": "Nov. 14, 2026–Feb. 15, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; 10 daily and 20 in possession after the first day. Some WMAs close to nonresidents after Jan. 31.",
+      "additionalRule": "Pot shooting is prohibited; nonresidents hunting game birds on WMAs need a game bird permit.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/quail-bobwhite-scaled-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Archery",
+      "dates": "Dec. 1, 2026–Jan. 31, 2027",
+      "status": "2026–27 regional window",
+      "scopeAndExceptions": "Listed northwest and north-central counties only; cocks only, two daily and four in possession after the first day.",
+      "additionalRule": "Head or one foot must remain attached until final destination; public-land rules may vary.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/pheasant-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Archery",
+      "dates": "May 15, 2026–Feb. 28, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; fox and gray squirrels combined, 25 daily and 50 in possession after the first day.",
+      "additionalRule": "Falconry is open year-round; public-land schedules may be more restrictive.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/small-game-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Firearms / Archery",
+      "dates": "Oct. 1, 2026–Mar. 15, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide except no jackrabbit season east of Interstate 35. Cottontail: 10 daily/20 possession; swamp rabbit: three/ six; jackrabbit: three/six, or 10/20 in Cimarron, Texas and Beaver counties.",
+      "additionalRule": "Shooting hours are one-half hour before official sunrise to official sunset.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/small-game-regulations",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Furbearers",
+      "method": "Firearms / Trapping",
+      "dates": "Beaver, nutria, raccoon and striped skunk: year-round. Bobcat, badger, fox, mink, muskrat, opossum, river otter and weasel: Dec. 1, 2026–Feb. 28, 2027",
+      "status": "2026–27 furbearer window",
+      "scopeAndExceptions": "Statewide subject to species-specific limits: bobcat season limit 20; fox combined daily limit two and season limit six; river otter season limit six; several species have no limit.",
+      "additionalRule": "Bobcat and river otter pelts require permanent tagging before export, sale or possession beyond the statutory period.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/furbearercoyote-regulations",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license and species licenses",
+      "fact": "Residents use an annual hunting license or another qualifying resident license; deer, elk, antelope, bear and turkey also require the appropriate species/season license. Youth generally use the Youth Annual Super Hunting License.",
+      "sourceUrl": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting license and game-bird credentials",
+      "fact": "Adult nonresidents generally need the Nonresident Annual Hunting License for big game, turkey, quail and waterfowl, plus the species license where required. Nonresidents hunting game birds on a WMA need a game bird permit; waterfowl also requires HIP, state and federal stamps.",
+      "sourceUrl": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident deer waiting period",
+      "fact": "A nonresident deer license bought after the applicable deer season begins has a mandatory two-calendar-day waiting period before it is valid; licenses bought before opening day are not subject to that waiting period.",
+      "sourceUrl": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Field tagging and mandatory E-Check",
+      "fact": "Every deer, elk, antelope, turkey and bear must receive an immediate field tag with the hunter’s name and customer ID; deer, elk, antelope and turkey must be checked within 24 hours of leaving the hunt area before processing.",
+      "sourceUrl": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Anyone 31 or older is exempt from hunter education, as are honorably discharged or active-duty U.S. Armed Forces members and National Guard members. Others must be certified to hunt without an apprentice designation.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/hunter-education-requirements",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "Hunters 30 or younger without certification may use an apprentice-designated license. An accompanying qualified adult 18 or older must remain within arm’s length for big game or in sight and normal voice range for small game and turkey.",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/hunter-education-requirements",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Controlled Hunts lottery application",
+      "dateOrStatus": "April 1–May 20, 2026 application period; closed for 2026. The $10 application covers deer, elk, antelope/pronghorn and spring turkey categories.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/controlledhunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 Controlled Hunts application period",
+      "dateOrStatus": "The 2027 application period was not yet published on the official page checked; do not substitute the 2026 dates.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/controlledhunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Bear archery license purchase",
+      "dateOrStatus": "Must be purchased before Oct. 1, 2026, the first day of bear archery season; no archery bear licenses are sold on or after opening day.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/bear-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Bear muzzleloader license purchase",
+      "dateOrStatus": "Must be purchased before Oct. 24, 2026, the first day of bear muzzleloader season; an unfilled archery license is valid for muzzleloader season.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.wildlifedepartment.com/hunting/regs/bear-big-game-season",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "2026–27 Oklahoma Fishing and Hunting Regulations",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official season index",
+      "title": "Oklahoma Hunting Seasons",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Deer regulations",
+      "title": "Deer – Big Game Season",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Waterfowl regulations",
+      "title": "Ducks, Mergansers & Coots",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/ducks-mergansers-coots",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Controlled Hunts lottery",
+      "title": "Controlled Hunts",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licensing and education",
+      "title": "License Requirements and Hunter Education Requirements",
+      "url": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual WMA, GMA, PHA, OLAP and other department-managed-area schedules can impose narrower dates, methods, quotas, access or bag limits; verify the property-specific rules before hunting.",
+    "ODWC had not published a 2027 Controlled Hunts application window on the official page checked; verify the agency page before planning a 2027 draw application.",
+    "Live elk quota status, bear harvest status, public-area check-in requirements and emergency closures are dynamic and must be checked immediately before a hunt.",
+    "The 2026–27 guide and season index provide statewide spring 2027 turkey dates, but any later property-specific or controlled-hunt sub-schedules must be verified with ODWC."
+  ],
+  "gear": []
+}

@@ -1,0 +1,324 @@
+{
+  "slug": "indiana",
+  "name": "Indiana",
+  "sortOrder": 25,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "Indiana hunting seasons for 2026–27: county deer quotas, One-Buck Rule, Reduction Zones, CheckIN Game, turkey, waterfowl zones and small game.",
+  "homepageSummary": "Indiana combines county antlerless quotas, Reduction Zones and three waterfowl zones with mandatory CheckIN Game reporting.",
+  "intro": "Indiana’s 2026–27 calendar is shaped by county-level Bonus Antlerless limits, a statewide One-Buck Rule and urban Deer Reduction Zone opportunities. Hunters must match licenses to the season, report required harvests through CheckIN Game, and follow the North, Central or South waterfowl-zone table rather than treating dates as statewide.",
+  "zoneNote": "For deer, the county antlerless bag limit applies across youth, archery, firearms and muzzleloader seasons, while the statewide total is six antlerless deer and the regular statewide antlered limit is one buck. Deer Reduction Zones add a separate opportunity in designated areas, with a 10-deer zone limit and earn-a-buck requirement; Porter County’s zone is suspended for 2026–27. Waterfowl dates and youth weekends differ among Indiana’s North, Central and South zones, whose boundaries are defined by state highways and other mapped lines.",
+  "agency": {
+    "name": "Indiana Department of Natural Resources",
+    "url": "https://www.in.gov/dnr/fish-and-wildlife/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth Only",
+      "dates": "Sept. 26–27, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Hunters age 17 or younger may take one antlered deer and antlerless deer subject to the county antlerless limit; only one antlerless deer is allowed on listed DNR properties, Mississinewa, Salamonie and Patoka lakes.",
+      "additionalRule": "An adult at least 18 must accompany the youth; both must wear hunter orange. The adult may not take deer or carry a bow, crossbow or firearm except a lawfully carried handgun.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Oct. 1, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide regular season; one antlered deer statewide and up to six antlerless deer statewide, subject to each county’s antlerless bag limit. A separate license is required for each deer except as allowed by bundle or other license terms.",
+      "additionalRule": "Vertical bows and crossbows are legal. Hunter orange is required from the opening of firearms season through the end of archery season.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "Nov. 14–29, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide regular firearms season; a firearms license is buck-only, while antlerless deer require an eligible bundle, multi-season antlerless, youth, lifetime or exempt status and remain subject to county limits.",
+      "additionalRule": "Only one firearms license may be purchased and it cannot be combined with a deer license bundle; hunter orange is required.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Dec. 5–20, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide regular muzzleloader season; one antlered deer statewide and antlerless deer within the county and six-deer statewide antlerless limits. A separate muzzleloader license is needed for each deer unless another license provision applies.",
+      "additionalRule": "Legal muzzleloaders only; hunter orange is required.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Reduction Zone",
+      "dates": "Sept. 15, 2026–Jan. 31, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Designated Deer Reduction Zones only; separate zone bag limit is 10 deer, either 10 antlerless or one antlered plus nine antlerless, in addition to regular limits. Each deer requires a separate license.",
+      "additionalRule": "Earn-a-buck requires an antlerless deer first. Firearms are allowed from Nov. 14 where local ordinances permit; Porter County’s Reduction Zone is suspended for 2026–27.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/white-tailed-deer/deer-reduction-zones",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Youth Only",
+      "dates": "April 17–18, 2027",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Statewide youth spring opportunity for hunters age 17 or younger; one bearded or male turkey during spring, including the youth and regular spring seasons.",
+      "additionalRule": "An adult at least 18 must accompany the youth. Some DNR properties administer youth turkey hunts through reserved draws.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/youth-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Shotgun / Bow",
+      "dates": "2027 regular spring dates not yet published in the official materials checked",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "When published, the regular spring season is statewide with a one-bird limit for one bearded or male turkey; hunting hours are one-half hour before sunrise to sunset, with shorter hours on some DNR properties.",
+      "additionalRule": "Do not substitute 2026 dates for 2027; verify the Indiana DNR 2027 guide before hunting.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/wild-turkey-hunting-biology-and-management/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Archery / Firearms",
+      "dates": "Archery: Oct. 1–Nov. 1, 2026 and Dec. 5, 2026–Jan. 3, 2027; firearms in select counties: Oct. 21–Nov. 1, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Open counties and statewide archery rules follow the guide; one bird of either sex per hunter for the fall season.",
+      "additionalRule": "A separate fall turkey license and Game Bird Habitat stamp privilege are required unless a qualifying lifetime or youth license applies.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Early Teal",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 5–13, 2026",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Statewide early teal season; daily limit is six teal. Shooting hours are sunrise to sunset.",
+      "additionalRule": "HIP registration and applicable migratory-bird licensing requirements apply.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks, Coots and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone: Oct. 24–Dec. 13 and Dec. 19–27, 2026; Central Zone: Oct. 31–Nov. 8, 2026 and Nov. 21, 2026–Jan. 10, 2027; South Zone: Nov. 7–8 and Nov. 28, 2026–Jan. 24, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "North, Central and South waterfowl zones use separate dates. Daily duck limit is six with species caps; coot limit is 15; merganser limit is five, including no more than two hooded mergansers.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; zone boundaries follow the official Indiana map and highway descriptions.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose, Light Geese and Brant",
+      "method": "Migratory-Bird Methods",
+      "dates": "North/Central: Sept. 5–13, Oct. 24–Nov. 1 or Oct. 31–Nov. 8, and Nov. 21, 2026–Feb. 14, 2027; South: Sept. 1–13, Nov. 7–11, and Nov. 21, 2026–Feb. 14, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Dates vary by North, Central and South zones. Canada goose and brant daily limit is five in aggregate; light geese daily limit is 20 with no possession limit.",
+      "additionalRule": "White-fronted goose season is Nov. 21, 2026–Feb. 14, 2027 with a daily limit of two.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Youth and Veteran Waterfowl",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone: Oct. 17–18, 2026; Central Zone: Oct. 24–25, 2026; South Zone: Oct. 31–Nov. 1, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Youth and veteran dates use the regular-season daily bag for the applicable zone; youth hunters must be accompanied by an adult.",
+      "additionalRule": "HIP registration is required for youth; a federal duck stamp is required for anyone age 16 or older.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/youth-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Oct. 18, Nov. 1–29, and Dec. 19–31, 2026",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Statewide; daily limit is 15 mourning and white-winged doves in aggregate.",
+      "additionalRule": "Migratory-bird hunting hours are one-half hour before sunrise to sunset and HIP registration is required.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun",
+      "dates": "Nov. 1–Dec. 15, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide cock-only season; daily limit is two and possession limit is four, with some property-specific restrictions.",
+      "additionalRule": "Put-and-take reservations are a separate program; only pheasants may be harvested during those hunts.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Shotgun / Dogs",
+      "dates": "North of I-74: Nov. 1–Dec. 15, 2026; South of I-74: Nov. 1, 2026–Jan. 10, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily limit is four north of I-74 and eight south of I-74; possession limit is twice the daily limit, and DNR properties may have lower limits.",
+      "additionalRule": "Check property-specific rules before hunting public land.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Shotgun / Dogs",
+      "dates": "Nov. 1, 2026–Feb. 28, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit is five and possession limit is 10, subject to property-specific restrictions.",
+      "additionalRule": "Verify individual DNR property schedules and access rules before hunting.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Gray and Fox Squirrel",
+      "method": "Shotgun / Rimfire / Air Rifle",
+      "dates": "Aug. 15, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit is five and possession limit is 10, subject to DNR-property restrictions.",
+      "additionalRule": "The free youth weekends also allow legal small game under their special accompanying-adult rules.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Red and Gray Fox",
+      "method": "Hunting / Trapping",
+      "dates": "Hunting: Oct. 15, 2026–Feb. 28, 2027; trapping: Oct. 15, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide open-season furbearer opportunity under the hunting and trapping rules; consult the guide for species-specific methods and limits.",
+      "additionalRule": "Trapping on FWAs, reservoirs and other public properties can require a drawing or property permission.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Raccoon and Opossum",
+      "method": "Hunting / Trapping",
+      "dates": "Hunting and trapping: Nov. 8, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide regulated furbearer season; dog-running season is a separate chase-only period and does not authorize hunting or trapping.",
+      "additionalRule": "Public-land trapping rules vary; FWAs generally allow water/wetland trapping through an annual drawing.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobcat",
+      "method": "Hunting / Trapping",
+      "dates": "Nov. 8, 2026–Jan. 31, 2027, or earlier closure if quota is reached",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "Limited counties only; one bobcat per license holder and a statewide quota of 400. The season may close early when the quota is reached.",
+      "additionalRule": "Register the harvest through CheckIN Game within 24 hours, then present the pelt for physical registration and CITES tagging within 15 days after the harvest month.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/bobcat-season",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "Indiana requires a valid hunting license or statutory exemption for regulated hunting. The DNR license system and sport license finder identify resident and nonresident hunting, deer, turkey, trapping and migratory-bird privileges.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer licenses and One-Buck Rule",
+      "fact": "Indiana deer licenses include archery, firearms, muzzleloader, multi-season antlerless, bundle, Reduction Zone and youth hunt/trap options. Outside specified hunts, a hunter may take only one buck and may purchase only one firearms license or deer license bundle.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-licenses-exemptions",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Game Bird Habitat and waterfowl privileges",
+      "fact": "Spring and fall turkey require the applicable turkey license and Game Bird Habitat stamp privilege unless a qualifying lifetime or youth license applies. Waterfowl and migratory-bird hunters need the applicable stamp or privilege, HIP registration, and a federal duck stamp at age 16 or older.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Mandatory CheckIN Game reporting and temporary tagging",
+      "fact": "Hunters must report required harvests through CheckIN Game/GoOutdoorsIN, a traditional check station or the phone option, and keep the confirmation number with the temporary transportation tag. Bobcats must be checked within 24 hours; deer and turkey instructions are provided by DNR.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/indiana-checkin-game",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education and apprentice hunting",
+      "fact": "When buying by mail, Indiana asks for a hunter-education certificate or card if the applicant was born after Dec. 31, 1986. Apprentice versions of deer licenses are available for eligible hunters who have not completed hunter education, subject to Indiana’s apprentice rules and required supervision.",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Early waterfowl, teal and early goose reserved hunts",
+      "dateOrStatus": "Application period July 6–29, 2026; closed for the 2026 season.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Regular waterfowl, late waterfowl, deer and gamebird reserved hunts",
+      "dateOrStatus": "Application period Aug. 17–Sept. 16, 2026; closed for the 2026 season.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 state park deer management draw",
+      "dateOrStatus": "Application period Aug. 17–Sept. 16, 2026; hunt dates Nov. 16–17 and Nov. 30–Dec. 1, 2026; application is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-State-Park-Deer.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 put-and-take pheasant reservations",
+      "dateOrStatus": "Sales opened in phases Sept. 9, 16 and 23, 2026 at 7 a.m. ET and ended when full or Nov. 9, 2026, whichever came first; hunts ran Nov. 21–29.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-pt-hunt.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 seasons publication",
+      "title": "Indiana April 2026–March 2027 Hunting & Trapping Seasons",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official hunting guide page",
+      "title": "Indiana 2026–2027 Hunting & Trapping Guide",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/hunting-trapping-guide/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Deer regulations",
+      "title": "Deer Hunting Seasons and County Antlerless Bag Limits",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Waterfowl regulations",
+      "title": "Waterfowl & Migratory Game Bird Hunting",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Indiana CheckIN Game",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/indiana-checkin-game",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Reserved hunts",
+      "title": "Indiana DNR Reserved Hunt Information",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Indiana DNR’s regular spring 2027 turkey dates were not published in the official materials checked on 2026-12-08; do not substitute the 2026 dates.",
+    "Individual Fish & Wildlife Area, state park, refuge, military-property and other public-land sub-schedules can impose different access, check-in, equipment, hours or bag rules; confirm the property listing before hunting.",
+    "County antlerless limits can change before the season because of disease or other management action; recheck the Indiana DNR county map before hunting.",
+    "Live bobcat quota status, reserved-hunt availability and reservation inventory are dynamic and should be checked in GoOutdoorsIN or the relevant Indiana DNR property notice."
+  ],
+  "gear": []
+}

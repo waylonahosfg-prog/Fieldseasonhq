@@ -1,0 +1,340 @@
+{
+  "slug": "west-virginia",
+  "name": "West Virginia",
+  "sortOrder": 28,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "West Virginia hunting seasons 2026 cover county buck windows, Class N/NN antlerless permits, Electronic Game Checking, turkey, bear and WMA rules.",
+  "homepageSummary": "County-specific deer windows, Class N/NN permits and public-land rules shape West Virginia’s 2026–27 hunting calendar.",
+  "intro": "West Virginia’s 2026–27 calendar combines a traditional statewide buck firearms window with county-by-county antlerless opportunities, Class N/NN permits and split public-land schedules. Hunters also need to plan for Electronic Game Checking, spring turkey, migratory birds and National Forest or WMA restrictions that can be tighter than the statewide table.",
+  "zoneNote": "The regular buck firearms season runs November 23–December 6, 2026, but antlerless deer use four split windows and only selected counties; traditional counties, limited counties and closed antlerless areas are not interchangeable. Class N/NN lottery permits identify eligible counties and public lands. National Forests, State Forests and WMAs can change bag limits, antler requirements, weapons or open dates—for example, some public areas close antlerless deer or require a minimum 14-inch spread—so the property-specific pages in the regulations summary control.",
+  "agency": {
+    "name": "West Virginia Division of Natural Resources",
+    "url": "https://wvdnr.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery / Crossbow",
+      "dates": "September 26–December 31, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide where lawful; deer bag and antler rules vary by county and public property. The regulations summary’s county tables and public-land pages control the applicable daily and season limits.",
+      "additionalRule": "A bow may be substituted for a firearm in established firearms seasons, but a crossbow may not be used in Logan, McDowell, Mingo or Wyoming counties without a Class Y permit. Harvest must be field-tagged and electronically checked.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "November 23–December 6, 2026.",
+      "status": "Traditional 2026–27 buck firearms window",
+      "scopeAndExceptions": "Statewide regular buck firearms season; no more than two antlered deer may be taken during regular deer seasons and Mountaineer Heritage combined, with a possible third antlered deer only when the CWD Containment Area condition is met. County and public-land rules can be more restrictive.",
+      "additionalRule": "Only one antlered deer may be taken on a given day. Small-game hunting is closed during the first three days of buck firearms season, except specified waterfowl, bear and coyote opportunities.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Antlerless / Class N or NN",
+      "dates": "October 22–25; November 23–December 6; December 10–13; and December 28–31, 2026, in selected counties and permit areas.",
+      "status": "County-specific 2026–27 window",
+      "scopeAndExceptions": "Antlerless deer require the appropriate Class N or NN stamp, Class DT license, or applicable eligibility card/permit. Open counties, public-land portions and bag limits are listed in the county and public-land tables; some areas are limited or closed.",
+      "additionalRule": "No person may actively participate in antlerless deer hunting without a valid Class N or NN privilege. Class N/NN lottery permits do not replace the required license or stamp.",
+      "sourceUrl": "https://wvdnr.gov/hunting/wv-lottery-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "December 14–20, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide where the county is open; applicable deer license, stamp and county/public-land bag limits apply. Class RM and RRM privileges are valid only as specified in the regulations tables.",
+      "additionalRule": "A bow may not be substituted for a gun during muzzleloader season. Deer must be field-tagged and electronically checked within the required reporting period.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Youth / Class Q / Class XS",
+      "dates": "October 17–18 and December 26–27, 2026.",
+      "status": "2026–27 special split season",
+      "scopeAndExceptions": "Special split seasons follow the page 27 eligibility, county, weapon and bag-limit rules for youth, Class Q and Class XS hunters.",
+      "additionalRule": "For 2026–27, youth and Class Q permit holders may take one antlered deer during the special split seasons; the harvest still requires field tagging and electronic checking.",
+      "sourceUrl": "https://wvdnr.gov/hunting/hunting-regulations/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Mountaineer Heritage Season",
+      "dates": "January 14–17, 2027.",
+      "status": "Winter 2027 season",
+      "scopeAndExceptions": "Statewide where lawful; limit is one deer, with the sex, weapon and public-land restrictions in the Mountaineer Heritage tables. One either-sex deer may be taken on specified public areas.",
+      "additionalRule": "The combined regular-season antlered-deer limit applies, and Logan, McDowell, Mingo and Wyoming counties have special bear and turkey weapon provisions during this season.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / Crossbow",
+      "dates": "September 26–December 31, 2026.",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide where open under the bear regulations; daily limit one and possession limit two. County and public-land weapon, dog and date restrictions apply.",
+      "additionalRule": "Bear harvest requires electronic checking within 24 hours and submission of a first premolar tooth to WVDNR by January 31, 2027.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Firearms / Dog Hunt",
+      "dates": "August 29–September 7; September 19–25; October 3–9; October 22–25; November 23–December 6; and December 7–31, 2026, in selected counties.",
+      "status": "County-specific 2026–27 window",
+      "scopeAndExceptions": "Selected counties only; daily limit one and possession limit two. Legal weapons, dog use and county openings differ, so the bear county tables and public-land rules control.",
+      "additionalRule": "Baiting or feeding bear is prohibited. Electronic check is required within 24 hours of harvest.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Turkey",
+      "dates": "October 10–18; October 26–November 1; and October 26–November 15, 2026, in selected counties.",
+      "status": "County-specific 2026–27 window",
+      "scopeAndExceptions": "Selected counties only; daily limit one. County tables determine which of the split periods applies, and public-land schedules may be narrower.",
+      "additionalRule": "Turkey harvest must be field-tagged and electronically checked within 72 hours or 24 hours after season close, whichever comes first.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Youth Only",
+      "dates": "April 17–18, 2027.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Youth hunters under 18 may participate; daily limit one and spring turkey season limit two as stated in the regulations. Ages 15–17 remain subject to licensing requirements.",
+      "additionalRule": "The accompanying and licensing rules for youth hunters apply, and each harvest must be electronically checked by the hunter’s own account.",
+      "sourceUrl": "https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Gobbler",
+      "dates": "April 19–May 23, 2027.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Statewide bearded-only season; daily limit one and season limit two, subject to county, WMA and public-land restrictions in the regulations.",
+      "additionalRule": "Electronic check is required within 72 hours of harvest or 24 hours after the season ends, whichever comes first.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Boar",
+      "method": "Archery / Crossbow",
+      "dates": "September 26–December 31, 2026, and February 5–7, 2027.",
+      "status": "2026–27 split season",
+      "scopeAndExceptions": "Open under the statewide wild-boar regulations; daily limit one. Public-land and county rules can add restrictions.",
+      "additionalRule": "Wild boar must be electronically checked within 24 hours of harvest and field-tagged before transport.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Boar",
+      "method": "Firearms / Rifle",
+      "dates": "October 24–31, 2026, and February 5–7, 2027.",
+      "status": "2026–27 split season",
+      "scopeAndExceptions": "Open under the wild-boar regulations; daily limit one. The first three days of buck firearms season have separate small-game restrictions, and public-land rules apply.",
+      "additionalRule": "Night hunting and electronic calls are not generally lawful for deer, bear or boar; confirm the legal method and area before hunting.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Firearms / Dogs",
+      "dates": "September 12, 2026–February 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Gray, black, albino and fox squirrels; daily limit six and possession limit 24. WMAs can have additional restrictions.",
+      "additionalRule": "A youth squirrel season runs September 5–6, 2026, with a six-squirrel daily and 12-squirrel possession limit.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ruffed Grouse",
+      "method": "Firearms / Dogs",
+      "dates": "October 17, 2026–February 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Statewide where lawful; daily limit four and possession limit 16. Public-land closures and concurrent-season restrictions apply.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Bobwhite Quail",
+      "method": "Firearms / Dogs",
+      "dates": "November 7, 2026–January 2, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Daily limit three and possession limit nine; bobwhite quail hunting is closed on Tomblin WMA.",
+      "additionalRule": "Individual WMAs and the first three days of buck firearms season may impose additional restrictions.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Firearms / Dogs",
+      "dates": "November 7, 2026–February 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Statewide where lawful; daily limit five and possession limit 20. WMA restrictions and the first three days of buck firearms season apply.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Firearms / Dogs",
+      "dates": "November 7, 2026–January 2, 2027; Hillcrest WMA: November 14–December 5, 2026.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "Cock birds only; statewide daily and possession limit two, while Hillcrest WMA has daily and possession limit one.",
+      "additionalRule": "Confirm WMA entry and weapon conditions before hunting public land.",
+      "sourceUrl": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "September 1–October 11; November 2–15; and December 7, 2026–January 10, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Daily limit 15 and possession limit 45. Shooting hours are noon to sunset on the first opening day, then one-half hour before sunrise to sunset; special WMA rules apply.",
+      "additionalRule": "HIP registration is required. Stonewall Jackson WMA controlled fields are permit-only September 1–2, 2026, with applications due August 1, 2026.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks and Coots",
+      "method": "Migratory-Bird Methods",
+      "dates": "Ducks: October 3–11; November 7–15; and December 21, 2026–January 31, 2027. Coots follow the duck season.",
+      "status": "2026–27 waterfowl window",
+      "scopeAndExceptions": "Duck daily limit six and possession limit 18, with species caps; coot daily limit 15 and possession limit 45. Coots, mergansers, scaup and area-specific WMA rules have separate provisions.",
+      "additionalRule": "HIP registration and nontoxic shot are required; waterfowl hunting is permitted Sundays on private and public lands where otherwise lawful.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose and White-Fronted Goose",
+      "method": "Migratory-Bird Methods",
+      "dates": "September 1–13; October 3–18; November 7–15; and December 8, 2026–January 31, 2027.",
+      "status": "2026–27 waterfowl window",
+      "scopeAndExceptions": "Daily limit five and possession limit 15 for the listed Canada goose/white-fronted goose seasons; species and segment rules are in the migratory-bird summary.",
+      "additionalRule": "HIP registration and nontoxic shot are required; controlled WMA hunt areas may require a permit and limit hours.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Woodcock and Wilson’s Snipe",
+      "method": "Migratory-Bird Methods",
+      "dates": "Woodcock: October 17–November 21 and November 30–December 8, 2026. Wilson’s snipe: September 1–December 16, 2026.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "Woodcock daily limit three and possession limit nine; Wilson’s snipe daily limit eight and possession limit 24. Shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "HIP registration is required before hunting migratory game birds.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident base licenses",
+      "fact": "Resident and nonresident hunters must hold the appropriate West Virginia hunting license unless a stated landowner, youth, senior or other exemption applies. Nonresidents need a nonresident license even when they own West Virginia property; additional species stamps and licenses may be required.",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Deer stamps and Class N/NN antlerless permits",
+      "fact": "Antlerless deer hunting requires the applicable Class N resident or Class NN nonresident stamp, Class DT privilege, or a valid limited-hunt eligibility card/permit. Class N/NN lottery selections identify specific county and public-land opportunities and do not erase other licensing requirements.",
+      "sourceUrl": "https://wvdnr.gov/hunting/wv-lottery-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "National Forest and public-land credentials",
+      "fact": "A Class I National Forest stamp is required for applicable National Forest hunting, and WMA or State Forest hunts can require a district biologist permit or special eligibility card. Public land may have different antler, bag, season or weapon rules than private land.",
+      "sourceUrl": "https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Hunters born on or after January 1, 1975 must present proof of an approved hunter education course, prior certified West Virginia license, or online attestation as allowed before receiving a base hunting license. Students must be at least 10 by the written-test date to receive permanent certification.",
+      "sourceUrl": "https://wvdnr.gov/programs-publications/hunter-education/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "A person who has never held a base hunting license may use a Class AH, AHJ, AAH or AAHJ apprentice license without completing hunter education, but must carry required stamps and be directly supervised by a licensed adult. Youth and other exempt hunters still have reporting obligations.",
+      "sourceUrl": "https://wvdnr.gov/hunting/hunting-regulations/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Field tagging and Electronic Game Checking",
+      "fact": "Deer, bear, turkey and wild boar must be field-tagged before movement and electronically checked through WVhunt.com, 1-844-WVCHECK or a license agent. Deer and turkey are due within 72 hours or 24 hours after season close, whichever comes first; bear and boar are due within 24 hours, and the 13-digit confirmation number stays with the animal.",
+      "sourceUrl": "https://wvdnr.gov/electronic-game-check-guide/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Class N/NN antlerless deer lottery hunt application",
+      "dateOrStatus": "2026 applications accepted through September 4, 2026; selected applicants could view permit status beginning September 15, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wvdnr.gov/hunting/wv-lottery-hunts/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "Stonewall Jackson WMA controlled mourning-dove field permit",
+      "dateOrStatus": "Applications were due August 1, 2026, for the permit-only September 1–2, 2026 hunt.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey or other 2027 limited-hunt application dates",
+      "dateOrStatus": "No separate 2027 application deadline was published on the official WVDNR pages and 2026–27 regulations checked; verify WVhunt.com and WVDNR announcements before applying.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wvdnr.gov/hunting/hunting-regulations/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 hunting and trapping regulations",
+      "title": "West Virginia Hunting and Trapping Regulations Summary, July 2026–June 2027",
+      "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Season dates index",
+      "title": "West Virginia 2026–2027 Hunting Season Dates",
+      "url": "https://wvdnr.gov/hunting-seasons/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026–27 migratory-bird regulations",
+      "title": "West Virginia Migratory Bird Hunting Regulations Summary, September 2026–January 2027",
+      "url": "https://wvdnr.gov/wp-content/uploads/2026/08/Pub_Regs_MigBird2026_DNR_WILD_Rdr_Sprds_ADA.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Electronic Game Checking",
+      "title": "How to Electronically Check Your Big Game in West Virginia",
+      "url": "https://wvdnr.gov/electronic-game-check-guide/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Licenses and hunter education",
+      "title": "West Virginia Hunting Regulations and Hunter Education Requirements",
+      "url": "https://wvdnr.gov/hunting/hunting-regulations/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Limited and lottery hunts",
+      "title": "WV Limited Permit Deer Hunts and Class N/NN Lottery Hunts",
+      "url": "https://wvdnr.gov/hunting/wv-lottery-hunts/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual National Forest, State Forest and WMA sub-schedules, check-in procedures, permit availability and property-specific bag or weapon restrictions can be more restrictive than the statewide tables; confirm the exact area before hunting.",
+    "No separate 2027 spring turkey or other limited-hunt application deadline was published in the official WVDNR pages and 2026–27 publications checked; monitor WVhunt.com and WVDNR announcements.",
+    "Electronic Game Checking is subject to any temporary WVDNR direction requiring physical inspection because of disease, biological necessity, wildlife-protection needs or an emergency."
+  ],
+  "gear": []
+}
