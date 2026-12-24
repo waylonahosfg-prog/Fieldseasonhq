@@ -11,6 +11,7 @@ const today = new Date().toISOString().slice(0, 10);
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const MISTRAL_API_KEY = process.env.MISTRAL_API_KEY || '';
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
+const NTFY_TOPIC = (process.env.NTFY_TOPIC || '').trim();
 
 function loadHashes() {
   if (!fs.existsSync(HASH_FILE)) return {};
@@ -34,9 +35,29 @@ function hashText(text) {
   return crypto.createHash('sha256').update(text).digest('hex');
 }
 
+async function sendNtfy(title, message, priority = 'default', tags = 'warning') {
+  if (!NTFY_TOPIC) return;
+  try {
+    const endpoint = NTFY_TOPIC.startsWith('http')
+      ? NTFY_TOPIC
+      : `https://ntfy.sh/${NTFY_TOPIC}`;
+    await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        Title: title,
+        Priority: priority,
+        Tags: tags
+      },
+      body: message
+    });
+  } catch (err) {
+    console.warn(`Failed to send ntfy notification: ${err.message}`);
+  }
+}
+
 async function fetchPageText(url) {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 15000);
+  const timeout = setTimeout(() => controller.abort(), 25000);
   try {
     const res = await fetch(url, {
       signal: controller.signal,
@@ -44,7 +65,7 @@ async function fetchPageText(url) {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
         'Accept': 'text/html,application/xhtml+xml,application/pdf,*/*;q=0.8',
         'Accept-Language': 'en-US,en;q=0.9',
-        'Cache-Control': 'no-cache'
+        'Upgrade-Insecure-Requests': '1'
       }
     });
     if (!res.ok) return { ok: false, status: res.status, text: '' };
@@ -138,6 +159,7 @@ async function run() {
 
   const hashes = loadHashes();
   const report = [];
+  const issues = [];
   let updatedStates = 0;
 
   for (const file of batch) {
@@ -204,10 +226,14 @@ ${changedUrls[0].snippet}`;
         updatedStates++;
         report.push(`✅ ${state.name}: page layout changed, dates unchanged — updated verifiedOn to ${today}`);
       } else {
-        report.push(`⚠️ ${state.name}: ${changedUrls.length} source(s) changed — ${llmNote}`);
+        const msg = `⚠️ ${state.name}: ${changedUrls.length} source(s) changed — ${llmNote}`;
+        report.push(msg);
+        issues.push(`${state.name}: ${changedUrls.length} changed`);
       }
     } else {
-      report.push(`⚠️ ${state.name}: could not fetch ${failedUrls.join(', ')}`);
+      const msg = `⚠️ ${state.name}: could not fetch ${failedUrls.join(', ')}`;
+      report.push(msg);
+      issues.push(`${state.name}: fetch error (${failedUrls.length} URL(s))`);
     }
 
     await new Promise((r) => setTimeout(r, 1500));
@@ -218,6 +244,24 @@ ${changedUrls[0].snippet}`;
   console.log('\n--- Verification Summary ---');
   console.log(report.join('\n'));
   console.log(`\nUpdated verifiedOn on ${updatedStates}/${batch.length} states.`);
+
+  if (issues.length > 0) {
+    await sendNtfy(
+      `Field Season HQ: ${issues.length} issue(s) (${halfArg} half)`,
+      `Run on ${today} updated ${updatedStates}/${batch.length} states.\n\nNeeds review:\n- ${issues.join('\n- ')}`,
+      'high',
+      'warning,deer'
+    );
+  }
 }
 
-run();
+run().catch(async (err) => {
+  console.error(err);
+  await sendNtfy(
+    'Field Season HQ: Verify Script Crashed',
+    `Error on ${today} (${halfArg} half): ${err.message}`,
+    'urgent',
+    'rotating_light'
+  );
+  process.exit(1);
+});
