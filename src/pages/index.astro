@@ -63,6 +63,22 @@ const featuredStates = featuredSlugs
   .map((slug) => states.find((s: any) => s.slug === slug))
   .filter(Boolean);
 
+// Keep this capped at 3 featured guides so the homepage stays clean even when you have 10+ articles.
+const featuredGuides = [
+  {
+    tag: 'Safety & Rules',
+    title: 'Blaze Orange Requirements by State (2026–27)',
+    summary: 'Square-inch minimums, camo orange rules, blaze pink states, and field-ready vest picks.',
+    href: '/guides/blaze-orange-rules-by-state/'
+  },
+  {
+    tag: 'Firearms & Gear',
+    title: 'Straight-Wall Cartridge States & Top Picks',
+    summary: 'Updated 2026–27 rules for Ohio, Michigan, Indiana, and Iowa plus the 4 calibers worth buying.',
+    href: '/guides/straight-wall-cartridge-states/'
+  }
+];
+
 const title = 'Field Season HQ | 2026–2027 Hunting Season Dates & Field Guides by State';
 const description = 'Check 2026–2027 hunting season dates, weapon rules, license requirements, hunter education rules, and draw deadlines by state, linked to state wildlife agencies.';
 const canonical = 'https://fieldseasonhq.com/';
@@ -84,7 +100,7 @@ const websiteSchema = {
         <p>Find opening days, legal weapon windows, license steps, and draw deadlines for your state, with every date linked straight to the official state wildlife agency booklet.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#states">Find Your State ({states.length})</a>
-          <a class="btn btn-secondary" href="/about/">How We Check Dates</a>
+          <a class="btn btn-secondary" href="/guides/">Read Field Guides</a>
         </div>
       </div>
       <aside class="hero-panel" aria-label="2026–27 Field Book">
@@ -204,34 +220,24 @@ const websiteSchema = {
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section section-alt" id="guides">
     <div class="container">
-      <div class="section-head">
-        <span class="section-kicker">Built for the Field</span>
-        <h2>What’s inside every state &amp; species guide</h2>
-        <p>Everything you need before packing the truck or applying for a tag, without digging through 90-page PDF booklets.</p>
+      <div class="guides-header-row">
+        <div>
+          <span class="section-kicker">Field Guides &amp; Gear</span>
+          <h2>Practical rules &amp; gear checklists</h2>
+        </div>
+        <a class="guides-all-link" href="/guides/">View all guides →</a>
       </div>
-      <div class="info-grid">
-        <div class="info-card">
-          <span class="info-card-index">Dates &amp; Weapons</span>
-          <h3>Archery, Muzzleloader &amp; Rifle Windows</h3>
-          <p>Split out by weapon type, youth seasons, and WMU/GMU zone exceptions so you know exact opening and closing days.</p>
-        </div>
-        <div class="info-card">
-          <span class="info-card-index">Official Regs</span>
-          <h3>Direct State Agency Links</h3>
-          <p>Every season row, license rule, and draw deadline links straight to the governing state wildlife agency page.</p>
-        </div>
-        <div class="info-card">
-          <span class="info-card-index">Tags &amp; Deadlines</span>
-          <h3>Licenses, Hunter Ed &amp; Draw Dates</h3>
-          <p>Clear breakdowns of resident and non-resident license steps, carcass tagging rules, and application cutoffs.</p>
-        </div>
-        <div class="info-card">
-          <span class="info-card-index">Scouting &amp; Gear</span>
-          <h3>Tactics &amp; Hunter-Tested Kit</h3>
-          <p>Species-specific scouting sign, wind and thermal setup notes, meat care, and practical gear checklists.</p>
-        </div>
+      <div class="guide-grid">
+        {featuredGuides.map((guide) => (
+          <a class="guide-card" href={guide.href}>
+            <span class="guide-tag">{guide.tag}</span>
+            <h3>{guide.title}</h3>
+            <p>{guide.summary}</p>
+            <span class="guide-cta">Read guide →</span>
+          </a>
+        ))}
       </div>
     </div>
   </section>
@@ -385,6 +391,76 @@ const websiteSchema = {
       border-radius: 10px;
       margin-top: 1rem;
     }
+    .guides-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .guides-header-row h2 {
+      margin: 0.15rem 0 0;
+    }
+    .guides-all-link {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-weight: 700;
+      color: #d9531e;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .guides-all-link:hover {
+      text-decoration: underline;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .guide-card {
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      border: 1px solid #d9d2c5;
+      border-radius: 12px;
+      padding: 1.35rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+    }
+    .guide-card:hover {
+      border-color: #d9531e;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(27, 59, 43, 0.08);
+    }
+    .guide-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1b3b2b;
+      margin-bottom: 0.45rem;
+    }
+    .guide-card h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.2rem;
+      color: #1b3b2b;
+      margin: 0 0 0.45rem;
+      line-height: 1.25;
+    }
+    .guide-card p {
+      font-size: 0.92rem;
+      color: #4a544e;
+      line-height: 1.5;
+      margin: 0 0 1rem;
+    }
+    .guide-cta {
+      margin-top: auto;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #d9531e;
+    }
     @media (max-width: 540px) {
       .state-pill-grid {
         grid-template-columns: 1fr 1fr;
@@ -417,7 +493,7 @@ const websiteSchema = {
         pills.forEach(function (pill) {
           const hay = pill.getAttribute('data-search') || '';
           const match = !q || hay.includes(q);
-          pill.hidden = !match;7
+          pill.hidden = !match;
           if (match) visibleTotal++;
         });
 
