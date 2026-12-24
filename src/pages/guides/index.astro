@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Hunting Field Guides, Rules & Gear Checklists | Field Season HQ';
+const description = 'Plainspoken hunting rules, safety requirements, cartridge breakdowns, and field-tested gear checklists linked to official 2026–2027 state regulations.';
+const canonical = 'https://fieldseasonhq.com/guides/';
+
+const guides = [
+  {
+    tag: 'Safety & Rules',
+    title: 'Blaze Orange Requirements by State (2026–27)',
+    summary: 'Square-inch minimums, camo orange rules, blaze pink states, and field-ready vest picks.',
+    href: '/guides/blaze-orange-rules-by-state/'
+  },
+  {
+    tag: 'Firearms & Gear',
+    title: 'Straight-Wall Cartridge States & Top Picks',
+    summary: 'Updated 2026–27 rules for Ohio, Michigan, Indiana, and Iowa plus the 4 calibers worth buying.',
+    href: '/guides/straight-wall-cartridge-states/'
+  }
+];
+---
+<BaseLayout title={title} description={description} canonical={canonical}>
+  <section class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li aria-current="page">Guides</li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Field Guides &amp; Gear</span>
+      <h1>Hunting Rules &amp; Field Gear Guides</h1>
+      <p class="lead">Practical, rule-backed checklists designed to help you stay legal and pack smarter for the 2026–27 season.</p>
+
+      <div class="info-grid" style="margin-top: 2rem;">
+        {guides.map((g) => (
+          <div class="info-card">
+            <span class="info-card-index">{g.tag}</span>
+            <h3><a href={g.href}>{g.title}</a></h3>
+            <p>{g.summary}</p>
+            <a class="card-link" href={g.href}>Read guide →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
