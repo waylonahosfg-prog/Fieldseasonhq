@@ -47,6 +47,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: node scripts/verify-official-dates.mjs --half=${{ steps.batch.outputs.half }}
 
       - name: Commit updated verification dates
@@ -60,3 +61,14 @@ jobs:
           else
             echo "No verification updates to commit."
           fi
+
+      - name: Notify ntfy on workflow failure
+        if: failure() && env.NTFY_TOPIC != ''
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -sS -X POST "https://ntfy.sh/${NTFY_TOPIC}" \
+            -H "Title: Field Season HQ Workflow Failed" \
+            -H "Priority: urgent" \
+            -H "Tags: rotating_light" \
+            -d "GitHub Action failed (${{ steps.batch.outputs.half }} half). Check: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
