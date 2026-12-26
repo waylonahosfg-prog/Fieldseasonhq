@@ -1,0 +1,329 @@
+{
+  "slug": "nebraska",
+  "name": "Nebraska",
+  "sortOrder": 30,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Nebraska 2026 hunting seasons span DMU deer windows, required Telecheck, spring and fall turkey, three duck zones, pheasant, grouse, dove and small game.",
+  "homepageSummary": "Nebraska’s 2026–27 calendar follows deer management units and permit-specific weapons, with mandatory Telecheck and a newly revised three-zone duck map.",
+  "intro": "Nebraska hunting is organized around the permit and the place: deer management units, season-choice permits, and weapon windows that move from archery to November firearm and December muzzleloader. Hunters must plan for mandatory Telecheck, with a check-station option for November firearm deer. The 2026–27 guides also cover antelope, unit-limited elk, fall turkey, waterfowl, pheasant, prairie grouse, dove and small game.",
+  "zoneNote": "Deer dates and legal animals depend on the issued permit and DMU; the 2026 Big Game Guide also notes a boundary change near Box Butte Reservoir. Waterfowl hunters need the revised map: the 2026–27 guide has three duck zones, not four—former Zone 4 became Zone 1 and former Zone 1 was absorbed into Zone 2. Goose units are separate from duck zones, and WMA/property rules may narrow general dates.",
+  "agency": {
+    "name": "Nebraska Game and Parks Commission",
+    "url": "https://outdoornebraska.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Whitetail and mule deer",
+      "method": "Archery",
+      "dates": "Sept. 1–Dec. 31, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide date window; the issued deer permit sets legal DMU, deer type, sex and bag limit.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Deer harvest reporting is mandatory; check requirements depend on season."
+    },
+    {
+      "species": "Whitetail and mule deer",
+      "method": "November firearm",
+      "dates": "Nov. 14–22, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Nine-day firearm window; Unit Buck or other permit terms control the DMU, legal deer and bag limit.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "November firearm deer may be checked at a station or through Telecheck."
+    },
+    {
+      "species": "Whitetail and mule deer",
+      "method": "Muzzleloader",
+      "dates": "Dec. 1–31, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Permit-specific DMU and bag limits apply; statewide archery and muzzleloader permits allow any deer except antlerless mule deer.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/big-game-guide/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Muzzleloader projectiles must load through the muzzle; the powder charge may load through the breech."
+    },
+    {
+      "species": "Deer",
+      "method": "October River antlerless firearm",
+      "dates": "Oct. 1–15, 2026",
+      "status": "2026 unit-specific window",
+      "scopeAndExceptions": "Antlerless-only and limited to the River Antlerless units and permits listed by the Commission.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Deer",
+      "method": "Late antlerless firearm",
+      "dates": "Jan. 1–15, 2027",
+      "status": "2026–27 unit-specific window",
+      "scopeAndExceptions": "Only permits that authorize late antlerless harvest and the designated DMU/area may be used.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn antelope",
+      "method": "Archery",
+      "dates": "Aug. 20–Dec. 31, 2026",
+      "status": "2026 permit/unit window",
+      "scopeAndExceptions": "The issued permit determines unit, sex and bag limit; draw, landowner and remaining-permit availability rules apply.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn antelope",
+      "method": "Muzzleloader",
+      "dates": "Sept. 19–Oct. 4, 2026",
+      "status": "2026 controlled / permit-unit window",
+      "scopeAndExceptions": "Only the antelope unit and permit printed on the license are open; permit quotas and sex limits vary.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn antelope",
+      "method": "Firearm",
+      "dates": "Oct. 10–25, 2026",
+      "status": "2026 controlled / permit-unit window",
+      "scopeAndExceptions": "The issued permit controls the unit, legal sex and bag limit; this is not an unrestricted statewide hunt.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Bull archery",
+      "dates": "Sept. 1–Oct. 31, 2026",
+      "status": "2026 controlled / draw hunt",
+      "scopeAndExceptions": "Only units and permit holders authorized for bull elk may hunt; unit boundaries and permit quota control.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Elk harvest must be reported through Telecheck."
+    },
+    {
+      "species": "Elk",
+      "method": "Bull firearm",
+      "dates": "Sept. 21–Oct. 31 and Dec. 16–31, 2026",
+      "status": "2026 controlled / draw hunt",
+      "scopeAndExceptions": "Permit- and unit-specific bull season; verify the issued permit and 2026 Big Game Guide for open units.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/big-game-guide/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "The Commission expanded the bull season to include Dec. 16–31, 2026."
+    },
+    {
+      "species": "Elk",
+      "method": "Antlerless firearm",
+      "dates": "Aug. 1–Oct. 31 and Nov. 1, 2026–Jan. 31, 2027",
+      "status": "2026–27 permit/unit windows",
+      "scopeAndExceptions": "Early and late antlerless permits are unit-specific; only the season and sex printed on the permit apply.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Fall archery / shotgun",
+      "dates": "Oct. 1–Nov. 30, 2026",
+      "status": "Fall 2026 season",
+      "scopeAndExceptions": "One fall permit per hunter; one turkey of either sex. Refuge, sanctuary and access rules still apply.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/turkey-guide/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Every turkey harvest must be reported through Telecheck."
+    },
+    {
+      "species": "Ducks and coots",
+      "method": "Waterfowl",
+      "dates": "Zone 1: Oct. 24–Dec. 6 and Dec. 19, 2026–Jan. 17, 2027; Zone 2: Oct. 3–Dec. 15, 2026 and Jan. 6–27, 2027 (High Plains); Zone 3: Oct. 24, 2026–Jan. 5, 2027 and Jan. 6–27, 2027 (High Plains)",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Three active duck zones in 2026–27. Daily duck bag is 6 under Tier I restrictions or 3 under Tier II; coot daily limit 15.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "The guide says the former Zone 4 is relabeled Zone 1 and the former Zone 1 is absorbed into Zone 2; there is no 2026–27 duck Zone 4."
+    },
+    {
+      "species": "Canada goose and other dark geese",
+      "method": "Waterfowl",
+      "dates": "North Central unit: Oct. 3, 2026–Jan. 15, 2027; Platte River and Niobrara units: Oct. 28, 2026–Feb. 9, 2027",
+      "status": "Unit-specific 2026–27 window",
+      "scopeAndExceptions": "Goose unit boundaries differ from duck zones; daily bag limit 5 and possession limit 15.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-fronted goose",
+      "method": "Waterfowl",
+      "dates": "Oct. 17–Dec. 27, 2026 and Jan. 25–Feb. 9, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily bag limit 2 and possession limit 6.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Light geese",
+      "method": "Waterfowl",
+      "dates": "Oct. 3–Dec. 30, 2026 and Jan. 25–Feb. 9, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Snow and Ross’s geese; daily bag limit 50 and no possession limit during the regular season.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Early teal",
+      "method": "Waterfowl",
+      "dates": "Sept. 5–13, 2026",
+      "status": "2026 zone-specific window",
+      "scopeAndExceptions": "Low Plains and High Plains; daily bag 6 teal in aggregate, possession 18.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "HIP and applicable waterfowl permit/stamp requirements apply."
+    },
+    {
+      "species": "Pheasant, quail and partridge",
+      "method": "Upland firearm",
+      "dates": "Oct. 31, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide general window; see the official guide for species-specific bag limits and public-area restrictions.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Prairie grouse",
+      "method": "Upland firearm",
+      "dates": "Sept. 1, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Special permit required east of U.S. 81; the official guide provides regional aggregate limits.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dove",
+      "method": "Migratory bird",
+      "dates": "Sept. 1–Oct. 30, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Mourning, white-winged and Eurasian collared-doves; daily aggregate limit 15 and HIP applies.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Small game",
+      "dates": "Aug. 1, 2026–Feb. 28, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Fox and eastern gray squirrel; daily limit 7 and possession limit 28.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Cottontail rabbit",
+      "method": "Small game",
+      "dates": "Sept. 1, 2026–Feb. 28, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 7 and possession limit 28.",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident big-game permits",
+      "fact": "Deer, antelope, elk and turkey require species-specific permits; resident and nonresident eligibility, permit types and quotas vary by species and unit.",
+      "sourceUrl": "https://outdoornebraska.gov/permits/hunting-permits/permit-stamp-requirements/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Small-game and waterfowl permits",
+      "fact": "Small game and migratory birds require a Nebraska Hunt permit as applicable; waterfowl hunters also need HIP registration and state/federal waterfowl stamps, subject to listed age and residency exceptions.",
+      "sourceUrl": "https://outdoornebraska.gov/permits/hunting-permits/permit-stamp-requirements/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Tags and mandatory Telecheck",
+      "fact": "Turkey, deer, elk and antelope harvests have mandatory checking/reporting requirements. Turkey, elk and antelope use Telecheck; deer outside the November firearm season use Telecheck, while November firearm deer may use a check station or Telecheck.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/telecheck/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "Hunters ages 12–29 must carry required firearm or bowhunter education proof for the applicable hunting method; exemptions and accompanying-adult rules are detailed by the Commission.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunter-education/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Apprentice hunter option",
+      "fact": "Ages 12–29 without required education may use the Apprentice Hunter Education Exemption Certificate, with an accompanying licensed hunter age 19 or older and other certificate restrictions.",
+      "sourceUrl": "https://outdoornebraska.gov/hunt/hunter-education/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 deer, antelope and elk draw applications",
+      "dateOrStatus": "Closed/past: June 1–12, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://outdoornebraska.gov/permits/hunting-permits/big-game-permits/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 big-game draw results and permit purchase",
+      "dateOrStatus": "Closed/past: results by June 19; successful deer/antelope purchases due by July 7 and elk by July 6, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://outdoornebraska.gov/permits/hunting-permits/big-game-permits/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 Super Tag and Combo lotteries",
+      "dateOrStatus": "Closed/past: Jan. 2–July 3, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://outdoornebraska.gov/permits/hunting-permits/lottery/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey dates and permit window",
+      "dateOrStatus": "Not yet announced in the official 2026–27 materials checked; do not infer a 2027 spring window.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://outdoornebraska.gov/guides-maps/hunting-guides/turkey-guide/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official season calendar",
+      "title": "Hunting seasons",
+      "url": "https://outdoornebraska.gov/hunt/hunting-seasons/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official big-game guide",
+      "title": "2026 Big Game Guide",
+      "url": "https://outdoornebraska.gov/guides-maps/hunting-guides/big-game-guide/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official small-game and waterfowl guide",
+      "title": "2026–27 Small Game & Waterfowl Guide",
+      "url": "https://outdoornebraska.gov/guides-maps/hunting-guides/small-game-waterfowl-guide/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Telecheck",
+      "url": "https://outdoornebraska.gov/hunt/telecheck/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Permit requirements",
+      "title": "Permit & stamp requirements",
+      "url": "https://outdoornebraska.gov/permits/hunting-permits/permit-stamp-requirements/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Hunter education",
+      "title": "Hunter education",
+      "url": "https://outdoornebraska.gov/hunt/hunter-education/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "The 2026–27 duck guide has three active zones, not the four-zone configuration mentioned in earlier general copy; hunters should use the current map.",
+    "DMU-, permit-, WMA- and property-specific restrictions can be more limited than general season windows.",
+    "The opened official materials do not announce 2027 spring turkey dates or application timing."
+  ],
+  "gear": []
+}

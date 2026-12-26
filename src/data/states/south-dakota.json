@@ -1,0 +1,299 @@
+{
+  "slug": "south-dakota",
+  "name": "South Dakota",
+  "sortOrder": 29,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-08",
+  "metaDescription": "South Dakota hunting seasons 2026: East River and West River deer, Black Hills elk, pheasant hours, waterfowl zones, licenses, draws and updates.",
+  "homepageSummary": "East River, West River and Black Hills units anchor South Dakota’s 2026–27 hunting calendar.",
+  "intro": "South Dakota’s 2026–27 calendar is organized around East River and West River firearms deer seasons, Black Hills deer and elk units, prairie and forest turkey opportunities, and sharply different waterfowl zones. The state’s signature Ring-Necked Pheasant season also has its own shooting-hour and possession rules, while limited nonresident waterfowl licenses are issued by lottery.",
+  "zoneNote": "Deer dates are license- and unit-specific: East River, West River, Black Hills and Custer State Park are separate draw structures, and the 2026 firearms windows do not overlap. Black Hills deer and elk are distinct unit hunts, while ducks divide into High Plains, Low Plains North/Middle and Low Plains South zones. Nonresident waterfowl licenses are limited and drawn; resident waterfowl licensing follows the resident rules and selected migratory-bird option. WMA, refuge, tribal and Custer State Park rules can be narrower than the statewide season table.",
+  "agency": {
+    "name": "South Dakota Game, Fish and Parks",
+    "url": "https://gfp.sd.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "November 21–December 6, 2026",
+      "status": "East River 2026–27 statewide window",
+      "scopeAndExceptions": "East River deer units; license type controls whether the tag is any deer, any buck, any whitetail or antlerless. One licensed deer is the ordinary tag limit, with additional antlerless opportunities only where the issued license allows.",
+      "additionalRule": "Only tags specifically designated antlerless are valid for the separate December 12–20 antlerless-only segment.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "November 14–29, 2026",
+      "status": "West River 2026–27 statewide window",
+      "scopeAndExceptions": "West River deer units; the license determines the authorized sex and species and generally authorizes one deer or the combination printed on the license.",
+      "additionalRule": "Unit 30A has November 7–10 and November 23–29 intervals; unit 58D has November 21–22. Antlerless-only tags are valid December 12–20.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms / Rifle",
+      "dates": "November 1–30, 2026",
+      "status": "Black Hills 2026–27 unit window",
+      "scopeAndExceptions": "Black Hills Deer unit BH1 and Custer State Park deer are separate licenses; license-specific sex and area restrictions apply. The ordinary Black Hills license authorizes one deer as printed.",
+      "additionalRule": "Custer State Park eligibility and license restrictions differ from BH1; verify the issued license and park rules before hunting.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "December 1, 2026–January 1, 2027",
+      "status": "2026–27 muzzleloader window",
+      "scopeAndExceptions": "Statewide any-buck muzzleloader license and open antlerless whitetail units listed by GFP; one license tag per issued license.",
+      "additionalRule": "Muzzleloader seasons prohibit telescopic sights; the .44-caliber minimum applies to muzzleloading rifles used for big game.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery / Firearms",
+      "dates": "Black Hills archery: Sept. 1–Dec. 31, 2026; Prairie firearms: Sept. 1–30; Black Hills firearms unit windows: Oct. 1–31; Oct. 1–31 and Dec. 1–16; Oct. 15–31 and Dec. 1–16; Oct. 15–31; Dec. 1–16; or Dec. 17–31. Custer State Park early archery: Sept. 1–30; firearms: Oct. 1–31; antlerless CU1: Oct. 15–31; CU2: Dec. 1–16.",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Residents only; Black Hills archery and firearm units, prairie firearm units, and Custer State Park licenses each have separate season dates and eligibility. The issued unit/license controls, and only one elk license may be held per person per year.",
+      "additionalRule": "Successful hunters must have the elk checked by a GFP representative within 24 hours of the kill.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/2026elk.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring 2027 methods pending",
+      "dates": "Spring 2027 dates not yet published in the official sources checked.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Spring dates, unit availability, license allocation and limits for 2027 were not published on the official GFP pages checked; verify the current season announcement before planning a hunt.",
+      "additionalRule": "Do not carry forward 2026 spring dates or license terms as 2027 rules.",
+      "sourceUrl": "https://gfp.sd.gov/turkey/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Shotgun",
+      "dates": "September 1–November 9, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide mourning dove season; federal migratory-bird daily and possession limits apply. Eurasian collared doves are open year-round without a daily or possession limit.",
+      "additionalRule": "Use approved non-toxic shot where required and follow federal migratory-bird shooting-hour rules.",
+      "sourceUrl": "https://gfp.sd.gov/mourning-dove/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Dogs",
+      "dates": "October 17, 2026–January 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide traditional pheasant season; daily limit is 3 roosters and possession limit is 15 roosters.",
+      "additionalRule": "Shooting hours are 10 a.m. Central Time to sunset statewide. Possession accrues at three roosters per day, reaching 15 after the fifth hunting day; separate youth and resident-only seasons precede the traditional season.",
+      "sourceUrl": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Sharp-Tailed Grouse and Greater Prairie-Chicken",
+      "method": "Shotgun / Dogs",
+      "dates": "September 19, 2026–January 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Prairie grouse range in open prairie units; daily limit is 3 and possession limit is 15, including ruffed grouse where the regulation combines them.",
+      "additionalRule": "Unit boundaries and any closed portions must be checked before hunting public land.",
+      "sourceUrl": "https://gfp.sd.gov/prairie-grouse/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Ducks",
+      "method": "Shotgun / Migratory-Bird Methods",
+      "dates": "High Plains: October 10, 2026–January 14, 2027; Low Plains North and Middle: September 26–December 8, 2026; Low Plains South: October 24, 2026–January 5, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Duck zones are geographic and the traditional or three-duck license option must be selected for the entire season. Traditional limits are species-specific under the current migratory-bird framework.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; federal stamp and migratory-bird certification requirements apply.",
+      "sourceUrl": "https://gfp.sd.gov/ducks/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Shotgun / Migratory-Bird Methods",
+      "dates": "Early fall: September 1–30, 2026; Goose Unit 1: October 1–December 16, 2026; Goose Unit 2: November 2, 2026–February 14, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Goose units and license validity vary by selected nonresident unit or resident license; daily and possession limits follow the official migratory-bird regulations.",
+      "additionalRule": "The early fall Canada goose segment requires a separate license available over the counter.",
+      "sourceUrl": "https://gfp.sd.gov/goose/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Light Goose",
+      "method": "Shotgun / Migratory-Bird Methods",
+      "dates": "September 26, 2026–January 8, 2027",
+      "status": "2026–27 waterfowl window",
+      "scopeAndExceptions": "Statewide season dates are subject to unit, land-access and license conditions; daily and possession limits are those in the current migratory-bird regulations.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset and nontoxic shot is required.",
+      "sourceUrl": "https://gfp.sd.gov/goose/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "White-Fronted Goose",
+      "method": "Shotgun / Migratory-Bird Methods",
+      "dates": "September 26–December 8, 2026",
+      "status": "2026–27 waterfowl window",
+      "scopeAndExceptions": "Statewide dates are subject to the selected waterfowl license and any unit or public-land restriction; federal species-specific limits apply.",
+      "additionalRule": "Nontoxic shot and one-half-hour-before-sunrise-to-sunset shooting hours apply.",
+      "sourceUrl": "https://gfp.sd.gov/goose/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Shotgun / Rimfire / Dogs",
+      "dates": "September 1, 2026–March 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 10 and possession limit 30. Landowners and their guests may hunt cottontails year-round on the landowner’s property without a limit.",
+      "additionalRule": "Public-land closures and non-toxic-shot requirements may apply; check the specific property rules.",
+      "sourceUrl": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Tree Squirrel",
+      "method": "Shotgun / Rimfire",
+      "dates": "September 1, 2026–March 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 5 and possession limit 15.",
+      "additionalRule": "South Dakota’s current handbook lists the Eastern gray, red, northern flying and Eastern fox squirrel among the state’s tree squirrels; verify property-specific restrictions.",
+      "sourceUrl": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Firearms / Archery",
+      "dates": "Fall Prairie: November 1, 2026–January 31, 2027",
+      "status": "Permit / draw hunt",
+      "scopeAndExceptions": "Fall Prairie is a draw hunt in listed units; the issued permit sets the area and license limit. In 2026, Type 31 licenses allow one any wild turkey; Type 37 licenses allow two in designated units.",
+      "additionalRule": "Fall turkey permits are unit-specific. The 2026 application lists both resident and nonresident allocations by unit.",
+      "sourceUrl": "https://gfp.sd.gov/UserDocs/docs/fallturkey-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "species": "Coyote and Prairie Dog",
+      "method": "Rifle / Shotgun / Other Legal Methods",
+      "dates": "Open under the applicable 2026–27 general hunting and furbearer rules; exact species and land restrictions must be checked in the current handbook.",
+      "status": "2026–27 general opportunity",
+      "scopeAndExceptions": "The retained portion of a resident big-game license may be used through January 31, 2027 for coyotes, prairie dogs and listed small predators; landowner and public-land rules still apply.",
+      "additionalRule": "No big-game bait station may be established during the prohibited dates in the big-game regulations.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/2026biggameregs.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license",
+      "fact": "Residents need the applicable South Dakota hunting license and species license; GFP publishes resident license types and fees through its licensing system and license pages.",
+      "sourceUrl": "https://gfp.sd.gov/hunt-fish-license/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Nonresident hunting and waterfowl licensing",
+      "fact": "Nonresident waterfowl licenses are limited and issued by lottery; a nonresident waterfowl license, migratory-bird certification and Federal Waterfowl Stamp for hunters 16 and older are required as applicable.",
+      "sourceUrl": "https://gfp.sd.gov/nonresident-waterfowl/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Big-game license, tag and transport",
+      "fact": "The big-game license is an all-in-one license and tag. The tag must be signed, dated and securely attached when the animal is brought to a road, camp, residence or vehicle; turkey transport has additional beard, leg and foot rules.",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/2026biggameregs.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Hunter education cutoff",
+      "fact": "HuntSAFE certification is required for persons ages 12 through 15. If a hunter’s 12th birthday falls September 1–December 31, the hunter may obtain a license and hunt beginning September 1 of that year; anyone younger than 16 completing online training must attend an in-person Field Day.",
+      "sourceUrl": "https://gfp.sd.gov/hunter-education/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Apprentice, mentored and youth options",
+      "fact": "GFP offers mentored, youth and apprentice hunting opportunities for eligible residents and nonresidents, with species-specific permits and supervision requirements; verify the current hunt application before applying.",
+      "sourceUrl": "https://gfp.sd.gov/youth-mentored/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "topic": "Migratory-bird licensing",
+      "fact": "Waterfowl hunters must select the applicable traditional or three-duck option for the season; hunters 16 and older need the Federal Waterfowl Stamp, and all applicable migratory-bird certification and non-toxic-shot rules apply.",
+      "sourceUrl": "https://gfp.sd.gov/waterfowl/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "Combined East River, West River and Black Hills/Custer State Park deer first draw",
+      "dateOrStatus": "Application closed June 23, 2026 at 8 a.m. CDT; results available July 2, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gfp.sd.gov/view-applications/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 resident elk first draw",
+      "dateOrStatus": "Application closed May 19, 2026 at 8 a.m. CDT; results available May 27, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/2026elk.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 nonresident waterfowl lottery",
+      "dateOrStatus": "First draw closed June 8, 2026 at 8 a.m. CDT; second draw closed July 14, 2026 at 8 a.m. CDT. Leftovers were scheduled first-come from August 3, 2026 through February 15, 2027 at 8 a.m. CST, subject to remaining inventory.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "applicationOrDeadline": "2026 Fall Prairie turkey lottery",
+      "dateOrStatus": "First draw closed September 2, 2026 at 8 a.m. CDT; second draw closed September 22; third draw closed October 13. Leftovers opened October 15, 2026. Spring 2027 dates and application deadlines were not yet published.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gfp.sd.gov/UserDocs/docs/fallturkey-app.pdf",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 big-game regulations",
+      "title": "2026 Big Game Regulations",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026biggameregs.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official deer applications",
+      "title": "2026 Combined Deer Application Information",
+      "url": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official waterfowl rules",
+      "title": "South Dakota Waterfowl Hunting",
+      "url": "https://gfp.sd.gov/waterfowl/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official 2026 small-game regulations",
+      "title": "2026 South Dakota Hunting and Trapping Handbook",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official license applications",
+      "title": "Application Information",
+      "url": "https://gfp.sd.gov/view-applications/",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "Official hunter education",
+      "title": "Hunter Education | HuntSAFE",
+      "url": "https://gfp.sd.gov/hunter-education/",
+      "verifiedOn": "2026-12-08"
+    }
+  ],
+  "unverifiedItems": [
+    "GFP has not published the 2027 spring turkey season dates and application deadlines in the official sources checked; verify the 2027 turkey applications before applying.",
+    "Individual WMAs, refuges, Custer State Park, tribal lands and access permits can impose narrower dates, methods, closures or check-in rules than the statewide summaries.",
+    "Waterfowl unit, land-access, resident/nonresident license inventory and lottery status are dynamic; confirm the issued license and current GFP notice before hunting."
+  ],
+  "gear": []
+}

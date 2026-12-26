@@ -1,0 +1,332 @@
+{
+  "slug": "north-dakota",
+  "name": "North Dakota",
+  "sortOrder": 31,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "North Dakota 2026–27 seasons cover Deer Gun Units 1–4F, lottery tags, resident-first waterfowl, pheasant, grouse, turkey and small game hunting.",
+  "homepageSummary": "North Dakota’s 2026 calendar pairs unit-limited deer licenses and resident-only big-game draws with a resident-first waterfowl opening and major upland seasons.",
+  "intro": "Plan North Dakota around the license, not just the calendar. The 2026 deer gun license is tied to a deer type and unit across Units 1 through 4F; hunters in 4B and 4C have an additional first-days boundary rule. Pronghorn, elk and moose are controlled opportunities, and residents get the first nine days of regular waterfowl. Nonresident waterfowl hunters select limited seven-day periods, while pheasant, sharp-tailed grouse and partridge dates structure the upland season.",
+  "zoneNote": "Deer Gun licenses identify the unit and deer type, and the special 4B/4C rule requires white-tailed deer hunters to stay within the assigned unit through Nov. 8. Residents may hunt waterfowl Sept. 26–Oct. 4 before nonresidents may start Oct. 5; nonresident licenses also select two zones for two seven-day periods. Pheasant begins Oct. 10, with a first-week WMA/PLOTS restriction for nonresidents.",
+  "agency": {
+    "name": "North Dakota Game and Fish Department",
+    "url": "https://gf.nd.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-tailed and mule deer",
+      "method": "Bow",
+      "dates": "Sept. 4, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "License identifies deer type; nonresident bow hunters have land and first-days restrictions. One deer per license.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Deer",
+      "method": "Gun",
+      "dates": "Nov. 6–22, 2026",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Unit and deer type on the license control eligibility and bag limit; authorized units include 1 through 4F and additional numbered subunits.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Orange clothing is required for gun hunters and companions of youth/apprentice hunters."
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Gun, Units 4B and 4C",
+      "dates": "Nov. 6–8, then Nov. 9–22, 2026",
+      "status": "Unit-specific 2026 window",
+      "scopeAndExceptions": "White-tailed license holders must remain in the assigned unit for the first 2½ days; after that they may hunt either or both 4B and 4C.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Muzzleloader",
+      "dates": "Nov. 27–Dec. 13, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide season; license limits the hunter to the deer type printed on it. One deer per license.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Deer",
+      "method": "Youth gun",
+      "dates": "Sept. 18–27, 2026",
+      "status": "2026 youth window",
+      "scopeAndExceptions": "Ages 11–13 may take antlerless deer; ages 14–15 may take any deer, subject to license and unit conditions.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Bow",
+      "dates": "Sept. 4–27, 2026",
+      "status": "Controlled / resident draw hunt",
+      "scopeAndExceptions": "Residents only; open units and pronghorn type are restricted to the issued lottery license. One animal per license.",
+      "sourceUrl": "https://gf.nd.gov/regulations/pronghorn",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Gun or bow",
+      "dates": "Oct. 2–18, 2026",
+      "status": "Controlled / resident draw hunt",
+      "scopeAndExceptions": "Resident-only lottery; license holder remains in assigned unit and type. Orange clothing is required.",
+      "sourceUrl": "https://gf.nd.gov/regulations/pronghorn",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Bow",
+      "dates": "Sept. 4–27, 2026",
+      "status": "Controlled / resident draw hunt",
+      "scopeAndExceptions": "Resident-only and unit/type specific; eligible units differ by elk license. Separate antlerless segments apply in certain units.",
+      "sourceUrl": "https://gf.nd.gov/regulations/moose-elk-sheep",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Moose",
+      "method": "Bow",
+      "dates": "Sept. 4–27, 2026",
+      "status": "Controlled / resident draw hunt",
+      "scopeAndExceptions": "Residents only; open units M5, M6, M8, M9, M10 and M11, subject to assigned unit and license type.",
+      "sourceUrl": "https://gf.nd.gov/regulations/moose-elk-sheep",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Moose",
+      "method": "Regular firearm or archery",
+      "dates": "Oct. 9–Nov. 1, 2026",
+      "status": "Controlled / resident draw hunt",
+      "scopeAndExceptions": "Resident-only in listed moose units; license holder is restricted to assigned unit and type.",
+      "sourceUrl": "https://gf.nd.gov/regulations/moose-elk-sheep",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Spring shotgun or archery",
+      "dates": "Apr. 11–May 17, 2026",
+      "status": "Spring 2026 season",
+      "scopeAndExceptions": "Residents only; lottery licenses are unit-specific and one bearded turkey may be taken per license.",
+      "sourceUrl": "https://gf.nd.gov/regulations/spring-turkey",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Fall firearm or archery",
+      "dates": "Oct. 10, 2026–Jan. 3, 2027",
+      "status": "Fall 2026–27 unit-specific window",
+      "scopeAndExceptions": "One turkey of any sex or age per license; initially resident-only lottery. Nonresidents may apply only if licenses remain.",
+      "sourceUrl": "https://gf.nd.gov/regulations/fall-turkey",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Nonresidents are barred from Game and Fish WMAs and PLOTS Oct. 10–16, except PLOTS land they own."
+    },
+    {
+      "species": "Canada goose",
+      "method": "Early season",
+      "dates": "Aug. 15–Sept. 7, 15 or 22, 2026, depending on zone",
+      "status": "Zone-specific 2026 window",
+      "scopeAndExceptions": "Missouri River, Western and Eastern Canada Goose Zones have separate closing dates; daily limit 15 and possession limit 45, not aggregated across zones.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and coots",
+      "method": "Waterfowl",
+      "dates": "Low Plains: Sept. 26–Dec. 6, 2026; High Plains: Sept. 26–Dec. 6, 2026 and Dec. 12, 2026–Jan. 3, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Residents may hunt from Sept. 26; nonresidents may begin Oct. 5 and must select two zones for two seven-day periods. Duck daily limit 6 with species sublimits; coot daily limit 15.",
+      "sourceUrl": "https://gf.nd.gov/gnf/regulations/docs/combination/proc-combination-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-fronted goose",
+      "method": "Waterfowl",
+      "dates": "Sept. 26–Dec. 6, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 3 and possession limit is three times the daily limit.",
+      "sourceUrl": "https://gf.nd.gov/gnf/regulations/docs/combination/proc-combination-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Light geese",
+      "method": "Waterfowl",
+      "dates": "Sept. 26, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Snow, blue and Ross’s geese; daily limit 50 and no possession limit.",
+      "sourceUrl": "https://gf.nd.gov/gnf/regulations/docs/combination/proc-combination-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Upland firearm",
+      "dates": "Oct. 10, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Male pheasants statewide; daily bag 3 and possession limit 12. Nonresidents may not hunt Game and Fish WMAs or Conservation PLOTS Oct. 10–16 except owned enrolled land.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Youth hunt",
+      "dates": "Oct. 3–4, 2026",
+      "status": "2026 youth window",
+      "scopeAndExceptions": "For legally licensed residents and nonresidents age 15 or younger; an accompanying adult may not carry a firearm or hunt.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Sharp-tailed grouse",
+      "method": "Upland firearm or archery",
+      "dates": "Sept. 12, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit 3 and possession 12; a designated area bounded by ND Highway 32, the Sheyenne River, ND Highway 11 and the Red/Bois de Sioux Rivers is closed.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ruffed grouse",
+      "method": "Upland firearm or archery",
+      "dates": "Sept. 12, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 3 and possession 12.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Hungarian partridge",
+      "method": "Upland firearm or archery",
+      "dates": "Sept. 12, 2026–Jan. 3, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Statewide; daily limit 3 and possession 12.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dove",
+      "method": "Migratory bird",
+      "dates": "Sept. 1–Nov. 29, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Daily limit 15 and possession 45; annual HIP registration is required.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Tree squirrel",
+      "method": "Small game",
+      "dates": "Sept. 12, 2026–Feb. 28, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limit 4 and possession 12; legal firearm, air gun and archery methods are specified by the proclamation.",
+      "sourceUrl": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident licenses",
+      "fact": "North Dakota issues different resident and nonresident license types; nonresident waterfowl licenses are limited to selected zones and several controlled species are resident-only.",
+      "sourceUrl": "https://gf.nd.gov/buy-apply",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game lottery permits",
+      "fact": "Deer gun, pronghorn, elk, moose and turkey licenses are controlled by species, unit, type or lottery as stated in the annual proclamations.",
+      "sourceUrl": "https://gf.nd.gov/buy-apply",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Waterfowl and migratory endorsements",
+      "fact": "Waterfowl hunters need state waterfowl licensing/stamps and annual HIP certification; hunters age 16 and older generally need a federal duck stamp.",
+      "sourceUrl": "https://gf.nd.gov/gnf/regulations/docs/combination/Combo-Hunting-Trapping-Guide26.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Tagging and harvest rules",
+      "fact": "Deer, pronghorn and turkey licenses include tags that must be immediately marked and attached after harvest, with species-specific transport rules.",
+      "sourceUrl": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education and apprentice option",
+      "fact": "People born after Dec. 31, 1961 generally need hunter education; eligible hunters without it may use an apprentice validation for a limited license year and hunting scope.",
+      "sourceUrl": "https://gf.nd.gov/regulations/hunting-general",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 deer lottery application",
+      "dateOrStatus": "Closed/past; the annual schedule gives an approximate early-June deadline.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gf.nd.gov/licensing/lotteries/approximate-schedule",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 pronghorn and tundra swan lottery applications",
+      "dateOrStatus": "Closed/past; approximate early-August deadline.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gf.nd.gov/licensing/lotteries/approximate-schedule",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 fall turkey lottery application",
+      "dateOrStatus": "Closed/past; approximate early-September deadline.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://gf.nd.gov/licensing/lotteries/approximate-schedule",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey and elk/moose lotteries",
+      "dateOrStatus": "Exact 2027 dates not yet posted; the annual schedule lists approximate late-January/early-February turkey and early/late-March elk/moose periods.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://gf.nd.gov/licensing/lotteries/approximate-schedule",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Deer proclamation",
+      "title": "2026 Deer Proclamation and Hunting Regulations",
+      "url": "https://gf.nd.gov/regulations/deer",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Small-game regulations",
+      "title": "2026–27 Small Game, Waterfowl and Furbearer Proclamation",
+      "url": "https://gf.nd.gov/regulations/small-game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Combined season proclamation",
+      "title": "2026 Combination Hunting and Trapping Proclamation",
+      "url": "https://gf.nd.gov/gnf/regulations/docs/combination/proc-combination-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Pronghorn regulations",
+      "title": "2026 Pronghorn Proclamation",
+      "url": "https://gf.nd.gov/regulations/pronghorn",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Elk and moose regulations",
+      "title": "2026 Bighorn Sheep, Elk and Moose Proclamation",
+      "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Turkey regulations",
+      "title": "2026 Spring Turkey Proclamation",
+      "url": "https://gf.nd.gov/regulations/spring-turkey",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "The department’s lottery calendar gives approximate annual timing; exact 2027 application dates had not been posted on the verified page.",
+    "Unit, refuge, PLOTS and WMA rules can add restrictions beyond general dates; check the current proclamation and property posting.",
+    "No 2027 spring waterfowl dates were included because the verified 2026–27 source did not announce them."
+  ],
+  "gear": []
+}

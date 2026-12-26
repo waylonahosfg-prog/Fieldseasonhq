@@ -1,0 +1,328 @@
+{
+  "slug": "oregon",
+  "name": "Oregon",
+  "sortOrder": 32,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Oregon 2026–27 seasons split deer by species and controlled hunt, elk by region, turkey and game birds, with tag reporting and area-specific rules.",
+  "homepageSummary": "Oregon’s 2026–27 calendar depends on the hunt area: western deer general seasons differ from controlled eastern mule-deer draws, while elk, turkey and birds carry distinct zone dates.",
+  "intro": "Plan Oregon by map before calendar. Western black-tailed deer has a general any-legal-weapon season, while eastern mule deer is entirely controlled and organized by Deer Hunt Area rather than a single WMU-wide date. Elk seasons split West Cascade, Coast and Rocky Mountain structures. The 2026–27 game-bird guide adds migratory zones, WMU-level turkey rules, controlled sage-grouse permits and upland limits. ODFW requires reporting for tagged big game and turkey, including unused tags.",
+  "zoneNote": "Oregon uses WMUs for many hunting rules, but eastern Oregon mule-deer hunts shifted to Deer Hunt Areas in 2026 and are all controlled. Cascade, Coast and Rocky Mountain elk have separate windows, with some east-side archery units controlled only. Waterfowl, dove and turkey each add zone/WMU boundaries, while ODFW wildlife areas may impose access permits and property-specific restrictions.",
+  "agency": {
+    "name": "Oregon Department of Fish and Wildlife",
+    "url": "https://myodfw.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Black bear",
+      "method": "General season",
+      "dates": "Aug. 1–Dec. 31, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "General fall tag required; additional general-season fall tags are available subject to ODFW rules.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Cougar",
+      "method": "General season",
+      "dates": "Jan. 1–Dec. 31, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "General season tag required; mandatory reporting and any current quota/closure conditions apply.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black-tailed deer",
+      "method": "Any legal weapon, western Oregon",
+      "dates": "Oct. 3–Nov. 6, 2026",
+      "status": "2026 western Oregon general-season window",
+      "scopeAndExceptions": "General Western Oregon any-legal-weapon tag; this is not a statewide deer season.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule deer",
+      "method": "Controlled hunt, eastern Oregon",
+      "dates": "2026 dates vary by Deer Hunt Area and drawn hunt number",
+      "status": "Controlled / draw hunt",
+      "scopeAndExceptions": "Eastern Oregon deer is entirely controlled; dates and legal deer are set by the specific hunt area/number, not a WMU-wide general season.",
+      "sourceUrl": "https://myodfw.com/articles/controlled-hunt-navigation",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Any legal weapon, West Cascade",
+      "dates": "Nov. 7–13, 2026",
+      "status": "2026 West Cascade general-season window",
+      "scopeAndExceptions": "West Cascade tag required; this is separate from Coast and Rocky Mountain elk seasons.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Any legal weapon, Rocky Mountain second season",
+      "dates": "Nov. 7–15, 2026",
+      "status": "2026 Rocky Mountain general-season window",
+      "scopeAndExceptions": "Eastern Oregon Rocky Mountain second-season tag required; unit/area restrictions remain.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Any legal weapon, Coast bull",
+      "dates": "Nov. 14–17 and Nov. 21–27, 2026",
+      "status": "2026 western Oregon Coast bull split seasons",
+      "scopeAndExceptions": "Separate first- and second-season tags apply; do not treat these as a statewide elk window.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery",
+      "dates": "Aug. 29–Sept. 27, 2026",
+      "status": "2026 zone/unit-specific window",
+      "scopeAndExceptions": "General western/eastern archery season; some eastern units are controlled-only and require the hunt-specific rules.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Antlerless damage tag",
+      "dates": "Aug. 1, 2026–Mar. 31, 2027",
+      "status": "2026–27 damage-tag window",
+      "scopeAndExceptions": "Some eastern unit portions have a shorter Aug. 1–Nov. 30 season; see the unit table.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Spring",
+      "dates": "Apr. 15–May 31, 2027",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Statewide; one male or bearded turkey daily and season limit. Youth season Apr. 10–11, then Apr. 15–May 31; no more than three 2027 tags.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Fall",
+      "dates": "Sept. 1, 2026–Jan. 31, 2027, with WMU-specific start dates",
+      "status": "2026–27 WMU-specific window",
+      "scopeAndExceptions": "Limits and eastern private-land restrictions vary by WMU; check the table and wildlife-area rules.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and mergansers",
+      "method": "Waterfowl",
+      "dates": "Zone 1: Oct. 17–Nov. 1 and Nov. 5, 2026–Jan. 31, 2027; Zone 2: Oct. 10–Nov. 29 and Dec. 3, 2026–Jan. 24, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily duck bag 7 with species sublimits; possession is triple the daily limit. Zone and federal stamp/HIP requirements apply.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada goose",
+      "method": "Regular waterfowl, Northwest Permit Zone",
+      "dates": "Oct. 24–Nov. 1, Nov. 21, 2026–Jan. 8, 2027 and Jan. 30–Feb. 14, 2027",
+      "status": "2026–27 permit-zone window",
+      "scopeAndExceptions": "Northwest Goose Permit required during regular season; daily bag 2 and possession 6. Dusky Canada goose is closed.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada goose",
+      "method": "September season",
+      "dates": "Northwest Permit Zone: Sept. 12–20, 2026; Southwest, High Desert/Blue Mountains and Mid-Columbia: Sept. 12–16, 2026",
+      "status": "2026 zone-specific window",
+      "scopeAndExceptions": "South Coast is closed during this September segment; daily bag 5 and possession 15.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-fronted and white geese",
+      "method": "Waterfowl",
+      "dates": "Dates vary by zone; Northwest Permit Zone Oct. 24–Nov. 1 and Nov. 11, 2026–Feb. 14, 2027",
+      "status": "2026–27 zone-specific window",
+      "scopeAndExceptions": "Zone-specific bag limits differ; in the Northwest Permit Zone the daily limit is 6 white-fronted and 20 white geese.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning dove",
+      "method": "Migratory bird",
+      "dates": "Zone 1: Sept. 1–30 and Nov. 15–Dec. 14, 2026; Zone 2: Sept. 1–Oct. 30, 2026",
+      "status": "2026 zone-specific window",
+      "scopeAndExceptions": "Daily limit 15 and possession 45; HIP validation applies.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rooster pheasant",
+      "method": "Upland bird",
+      "dates": "Oct. 10–Dec. 31, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide daily bag 2 and possession 8; western Oregon fee pheasant hunts have separate dates and permit limits.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ruffed and blue grouse",
+      "method": "Upland bird",
+      "dates": "Sept. 1, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily bag 3 of each species and possession 9 of each; spruce grouse are protected and closed.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar and Hungarian gray partridge",
+      "method": "Upland bird",
+      "dates": "Oct. 10, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Combined daily bag 8 and possession 24; Lower Klamath Hills Regulated Hunt Area has lower chukar limits.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California and mountain quail",
+      "method": "Upland bird",
+      "dates": "California quail: western Sept. 1, 2026–Jan. 31, 2027 and eastern Oct. 10, 2026–Jan. 31, 2027; mountain quail: Sept. 1, 2026–Jan. 31, 2027",
+      "status": "2026–27 regional window",
+      "scopeAndExceptions": "Daily bag 10 combined; eastern Oregon limits include sublimits for mountain quail.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Greater sage-grouse",
+      "method": "Controlled permit hunt",
+      "dates": "Sept. 12–20, 2026",
+      "status": "2026 controlled / draw hunt",
+      "scopeAndExceptions": "Open only in listed controlled hunt areas; daily and season bag limits are set in the guide.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Western gray squirrel",
+      "method": "Small game",
+      "dates": "North-central units 34, 35, 39, 41 and 42: Sept. 15–Oct. 31, 2026; listed remaining units: Sept. 1–Nov. 15, 2026",
+      "status": "2026 WMU-specific window",
+      "scopeAndExceptions": "Bag limits differ by region; the guide lists a Rogue Unit exception with no bag limit or closed season in a described area.",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident licenses",
+      "fact": "An annual hunting license is required before applying for controlled hunts; the official 2026–27 Game Bird guide lists resident, nonresident and short-term bird licenses with limits on their use.",
+      "sourceUrl": "https://www.eregulations.com/oregon/hunting/game-bird/pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game tags and controlled hunts",
+      "fact": "Deer, elk, bear, pronghorn and other species require the applicable tag; much deer and elk, all pronghorn, spring bear and several other hunts are controlled and require advance application.",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Migratory and upland bird validations",
+      "fact": "HIP, upland game bird, waterfowl and species-specific validations/permits may be required; waterfowl hunters age 16+ generally need a federal duck stamp.",
+      "sourceUrl": "https://www.eregulations.com/oregon/hunting/game-bird/pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Mandatory harvest reporting",
+      "fact": "Anyone who purchased a deer, elk, cougar, bear, pronghorn or turkey tag must report even if the tag was unused; late deer/elk reports incur a $25 penalty.",
+      "sourceUrl": "https://myodfw.com/articles/report-your-hunt",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education and mentored youth",
+      "fact": "Hunters under 18 generally need hunter-safety education. Youth ages 9–15 may participate in the Mentored Youth Hunter Program while supervised one-on-one by a licensed adult age 21 or older.",
+      "sourceUrl": "https://myodfw.com/articles/hunting-opportunities-youth",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 spring bear controlled hunt applications",
+      "dateOrStatus": "Closed/past: Feb. 10, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 deer, elk, pronghorn and other big-game controlled hunts",
+      "dateOrStatus": "Closed/past: May 15, 2026 at 11:59 p.m. PT; results announced by June 12.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://myodfw.com/articles/controlled-hunt-navigation",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 controlled sage-grouse permit",
+      "dateOrStatus": "Closed/past: July 1–Aug. 14, 2026; results Aug. 25.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 fall turkey and beardless turkey tag reporting",
+      "dateOrStatus": "Fixed upcoming deadline: Apr. 15, 2027.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey tag reporting",
+      "dateOrStatus": "Fixed deadline: Jan. 31, 2028.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "ODFW big-game season calendar",
+      "title": "2026 Big Game Hunting Seasons",
+      "url": "https://myodfw.com/big-game-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "ODFW game-bird season page",
+      "title": "Game Bird Hunting Seasons",
+      "url": "https://myodfw.com/game-bird-hunting/seasons",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official adopted game-bird regulation booklet",
+      "title": "2026–27 Oregon Game Bird Hunting Regulations",
+      "url": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official rule adoption",
+      "title": "Oregon Administrative Rules incorporating the 2026–27 game-bird guide",
+      "url": "https://myodfw.com/sites/default/files/2026-04/Exhibit%20B%20Attachment%204%20Draft%20Oregon%20Administrative%20Rules.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Report your hunt",
+      "url": "https://myodfw.com/articles/report-your-hunt",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Controlled-hunt geography",
+      "title": "Controlled hunt navigation",
+      "url": "https://myodfw.com/articles/controlled-hunt-navigation",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "Eastern Oregon mule-deer dates are hunt-number and Deer Hunt Area specific; use the current 2026 Big Game Regulations and selected tag rather than a statewide date.",
+    "Unit-specific bear, elk and wildlife-area rules may narrow the general windows.",
+    "The next fall 2027 elk dates belong to the following season and are not included in this 2026–27 record."
+  ],
+  "gear": []
+}
