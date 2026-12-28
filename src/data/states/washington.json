@@ -1,0 +1,322 @@
+{
+  "slug": "washington",
+  "name": "Washington",
+  "sortOrder": 33,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Washington 2026–27 seasons split GMU deer by species and weapon, with elk, bear, spring turkey, waterfowl, upland birds and mandatory hunter reports.",
+  "homepageSummary": "Washington’s hunting calendar is driven by GMUs, three deer species, weapon-specific tags, separate bird zones and required electronic harvest reporting.",
+  "intro": "Use Washington’s GMU maps and 2026 regulations before choosing a deer or elk hunt. Black-tailed, Mule and White-tailed deer have separate unit lists, legal-antler rules and date segments; the transport tag determines whether you hunt by Modern Firearm, Archery or Muzzleloader. WDFW also separates western/eastern bird seasons and Goose Management Areas. Big-game and turkey activity reports are mandatory, including a no-harvest report, with the standard deadline Jan. 31, 2027.",
+  "zoneNote": "Washington does not have one statewide deer window: check the GMU, species, weapon transport tag, legal-antler rule and any firearm restriction. WDFW defines Black-tailed deer west of the Cascades/Yakama boundary and Mule deer east of it, with White-tailed deer listed separately by GMU. Waterfowl dates split by western/eastern zones and Goose Management Areas; local property closures and special-permit hunts can narrow the calendar further.",
+  "agency": {
+    "name": "Washington Department of Fish and Wildlife",
+    "url": "https://wdfw.wa.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Black-tailed deer",
+      "method": "Modern Firearm",
+      "dates": "Oct. 17–Nov. 1, 2026",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "General season in listed west-side GMUs; legal animal varies by GMU and firearm restriction areas apply.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Modern Firearm",
+      "dates": "Oct. 17–30 or Oct. 17–27, 2026, depending on GMU",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "GMUs 101, 105, 108, 111, 113, 117d, 121 and 124 have the longer segment; other listed GMUs close Oct. 27; legal animal varies.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule deer",
+      "method": "Modern Firearm",
+      "dates": "Oct. 17–27, 2026",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "Only listed GMUs; most rows require a 3-point minimum and all listed area restrictions apply.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black-tailed deer",
+      "method": "Archery",
+      "dates": "Sept. 1–25, 2026",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "Early archery general rows cover selected GMUs; legal animal may be any deer, any buck or 3-point minimum by unit.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black-tailed deer",
+      "method": "Modern Firearm, late general",
+      "dates": "Nov. 19–22, 2026",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "Late general season is open only in listed west-side GMUs and has specific legal-deer rules.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Muzzleloader, early",
+      "dates": "Oct. 3–9, 2026",
+      "status": "GMU/Elk Area-specific 2026 window",
+      "scopeAndExceptions": "Early eastern and western rows have separate GMU/Elk Area lists; legal elk may be any bull, any elk, spike, 3-point minimum or antlerless by row.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Muzzleloader, late eastern",
+      "dates": "Oct. 31–Nov. 15, 2026",
+      "status": "GMU-specific 2026 window",
+      "scopeAndExceptions": "Open only in listed eastern GMUs and special rows; legal elk is any elk subject to the exact entry.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Muzzleloader, late western",
+      "dates": "Nov. 25–Dec. 15, 2026",
+      "status": "GMU/Elk Area-specific 2026 window",
+      "scopeAndExceptions": "Only listed western GMUs and Elk Areas; some rows require a 3-point minimum or allow antlerless elk.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Spring",
+      "dates": "Apr. 15–May 31, 2026",
+      "status": "Spring 2026 statewide window",
+      "scopeAndExceptions": "Male turkeys and bearded turkeys only; combined spring/youth season limit 3 statewide with county and region sublimits.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02683/wdfw02683.pdf",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Youth-only statewide season is Apr. 1–7; mandatory report applies even with no harvest."
+    },
+    {
+      "species": "Black bear",
+      "method": "Fall general",
+      "dates": "Aug. 1–Nov. 15, 2026 in BBMUs 1–4 and 6–13; Aug. 15–Nov. 15, 2026 in BBMUs 5 and 14",
+      "status": "BBMU-specific 2026 season",
+      "scopeAndExceptions": "Bag limit 2 in BBMUs 1–4 and 6–13; 1 in BBMUs 5 and 14. GMUs 157, 410–417, 419–424, 490, 522 and 655 are closed; GMU 485 requires a special deer or elk permit. Bear-identification test is required in listed units; dogs and bait are prohibited.",
+      "sourceUrl": "https://www.eregulations.com/washington/hunting/black-bear",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and coots",
+      "method": "Waterfowl",
+      "dates": "Ducks: Oct. 17–25 and Oct. 28, 2026–Jan. 31, 2027, except scaup closed Oct. 17–Nov. 6; coot follows the listed duck framework",
+      "status": "2026–27 statewide/zone rules",
+      "scopeAndExceptions": "Daily duck bag 7 with species sublimits; coot daily bag 25. Special youth and veteran dates are separate.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada goose",
+      "method": "September and regular waterfowl",
+      "dates": "Sept. 5–13, 2026 in GMAs 1–3; Sept. 5–6 in GMAs 4–5; regular dates vary by Goose Management Area through Mar. 21, 2027",
+      "status": "GMA-specific 2026–27 window",
+      "scopeAndExceptions": "Daily bag and legal goose species differ by GMA; some southwest hunters need goose identification testing and some dates are survey-dependent.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Brant",
+      "method": "Migratory waterfowl",
+      "dates": "Clallam/Whatcom: Jan. 23, 27 and 30, 2027; Pacific County: Jan. 16–31 and Feb. 6, 2027",
+      "status": "County-specific 2026–27 window",
+      "scopeAndExceptions": "Skagit County dates are determined by survey results; permit and area rules apply.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning dove",
+      "method": "Migratory bird",
+      "dates": "Sept. 1–Oct. 30, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide; daily and possession limits follow the migratory-bird table and HIP/reporting requirements apply.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Band-tailed pigeon",
+      "method": "Migratory bird",
+      "dates": "Sept. 15–23, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide; permit and migratory-bird authorization requirements apply.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Forest grouse",
+      "method": "Upland bird",
+      "dates": "Sept. 15, 2026–Jan. 15, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily bag 4, with species sublimits; possession limit 12 with corresponding sublimits. Sage and sharp-tailed grouse are closed statewide.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Upland bird",
+      "dates": "Western regular: Sept. 19–Nov. 30, 2026; Eastern regular: Oct. 17, 2026–Jan. 18, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Youth and senior/disability segments precede general seasons; western hunting hours are 8 a.m.–4 p.m. and bag limits differ by row.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California quail and northern bobwhite",
+      "method": "Upland bird",
+      "dates": "Western: Sept. 19–Nov. 30, 2026; Eastern: Oct. 3, 2026–Jan. 18, 2027, with youth dates Sept. 12–13 in the east",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Daily bag 10 mixed bag; possession limits vary by area and hunter class.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mountain quail",
+      "method": "Upland bird",
+      "dates": "Sept. 19–Nov. 30, 2026",
+      "status": "Western Washington 2026 window",
+      "scopeAndExceptions": "Western Washington only; Eastern Washington is closed. Daily bag 2 either sex and possession limit 4.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Gray partridge",
+      "method": "Upland bird",
+      "dates": "Eastern Washington: Oct. 3, 2026–Jan. 18, 2027; youth Sept. 12–13, 2026",
+      "status": "2026–27 eastern window",
+      "scopeAndExceptions": "Daily bag 6 either sex; possession limit 12 for youth and 18 general.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar",
+      "method": "Upland bird",
+      "dates": "Eastern Washington: Oct. 3, 2026–Jan. 31, 2027; youth Sept. 12–13, 2026",
+      "status": "2026–27 eastern window",
+      "scopeAndExceptions": "Daily bag 6 either sex; possession limit 12 for youth and 18 general.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Crow",
+      "method": "Small game",
+      "dates": "Sept. 1–Dec. 31, 2026",
+      "status": "2026 statewide window",
+      "scopeAndExceptions": "Statewide; no daily or possession limit in the official table.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "All hunters need a valid hunting license and applicable tags, permits and stamps; WDFW offers resident and nonresident license types and reduced youth fees.",
+      "sourceUrl": "https://wdfw.wa.gov/licenses/hunting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game license and weapon tags",
+      "fact": "Deer and elk require a big-game license with the species option and an appropriate transport tag; the tag must match the Modern Firearm, Archery or Muzzleloader method.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Migratory and upland bird requirements",
+      "fact": "The game-bird pamphlet lists small-game license, migratory authorization, HIP, waterfowl and western Washington pheasant requirements, plus any federal stamp.",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Mandatory electronic reporting",
+      "fact": "Big-game and turkey reports are mandatory even when the hunter did not hunt; submit online through WILD/MyWDFW or by phone. Migratory Bird Harvest Cards are the mail exception.",
+      "sourceUrl": "https://wdfw.wa.gov/hunting/requirements/harvest-reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education cutoff and deferral",
+      "fact": "People born after Jan. 1, 1972 generally need hunter education before a first Washington license; WDFW offers a one-time education deferral under its stated conditions.",
+      "sourceUrl": "https://wdfw.wa.gov/hunting/requirements/education",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 special-permit applications",
+      "dateOrStatus": "Closed/past: April 20 through midnight May 20, 2026 for deer, elk and other listed big-game/turkey permits.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 big-game and turkey hunter reports",
+      "dateOrStatus": "Fixed upcoming deadline: Jan. 31, 2027; late special hunts are due within 10 days after close.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wdfw.wa.gov/hunting/requirements/harvest-reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 Harlequin duck permit",
+      "dateOrStatus": "Closed/past: July 1–Aug. 14, 2026; drawing in August.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey schedule",
+      "dateOrStatus": "No separate 2027 spring pamphlet or season dates were published in the verified 2026 material.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wdfw.wa.gov/hunting/regulations",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Big-game regulations",
+      "title": "2026 Big Game Hunting Seasons and Rules",
+      "url": "https://wdfw.wa.gov/sites/default/files/publications/02706/wdfw02706.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Game bird/small-game regulations",
+      "title": "2026–27 Game Bird and Small Game Hunting Regulations",
+      "url": "https://wdfw.wa.gov/sites/default/files/publications/02729/wdfw02729.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Spring turkey regulations",
+      "title": "2026 Spring Season Wild Turkey Hunting Regulations",
+      "url": "https://wdfw.wa.gov/sites/default/files/publications/02683/wdfw02683.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Regulations hub",
+      "title": "Hunting seasons and regulations",
+      "url": "https://wdfw.wa.gov/hunting/regulations",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Reporting your harvest",
+      "url": "https://wdfw.wa.gov/hunting/requirements/harvest-reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Licenses and education",
+      "title": "Hunting licenses; Hunter education",
+      "url": "https://wdfw.wa.gov/licenses/hunting",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "GMU-, Deer Area-, Elk Area-, WMA-, refuge- and property-specific closures can further narrow general windows; consult the exact regulation table and local access notice.",
+    "The 2026 spring-turkey pamphlet is effective through March 31, 2027 but describes the spring 2026 hunt; no spring 2027 schedule was published in the verified sources.",
+    "Some Goose Management Area dates are survey-dependent, and special-permit turkey hunts have hunt-specific dates."
+  ],
+  "gear": []
+}

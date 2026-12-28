@@ -1,0 +1,347 @@
+{
+  "slug": "arizona",
+  "name": "Arizona",
+  "sortOrder": 35,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Arizona hunting seasons 2026–27: GMU deer draws, OTC archery, elk, javelina, turkey, bear, lion, dove, quail, waterfowl and limits by each unit.",
+  "homepageSummary": "Arizona’s GMU-based draw hunts share the calendar with OTC archery deer and javelina, migratory birds and desert upland game.",
+  "intro": "Arizona’s 2026–27 hunting calendar is organized around Game Management Units (GMUs), hunt numbers and method-specific permits. Most rifle and muzzleloader big-game opportunities are draw-only, while non-permit archery deer and selected javelina opportunities are bought OTC. The main fall draw deadline was June 2, 2026, and the spring 2027 draw deadline was Oct. 6, 2026; future point-only dates follow the applicable draw calendar. Read the Commission Order, verify the unit before traveling and report black bear and mountain lion harvests as required.",
+  "zoneNote": "Arizona uses GMUs rather than broad deer zones; the official map and regional pages list units from 1 through 46B, including lettered and special units such as 12A East/West, 25M, 38M and 46B. Draw-only rifle, general and muzzleloader hunts are issued by hunt number and open-area table, so a species-wide date is not a substitute for the exact permit. OTC non-permit archery deer is first-come and unit/species harvest-limit controlled; a unit can close after its limit is reported. Always check unit closures, tribal/private-land access, military restrictions, refuge closures and the current hunt table before hunting. The 2026 main draw and point-only application deadline was June 2; the 2027 spring draw deadline was Oct. 6. Both have passed, and future bonus-point-only dates must be checked against the next official AZGFD calendar.",
+  "agency": {
+    "name": "Arizona Game and Fish Department",
+    "url": "https://www.azgfd.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Rifle / General Draw",
+      "dates": "Published 2026 permit hunts run from Oct. 23–Nov. 1, Oct. 30–Nov. 8, Nov. 6–15, Nov. 13–22, Nov. 20–29, or Dec. 11–31, 2026, depending on hunt number and GMU.",
+      "status": "2026 draw-only season",
+      "scopeAndExceptions": "GMUs and legal wildlife vary by hunt number across Units 1–46B; generally one antlered deer per permit/tag. Evergreen: no; dates and open areas are Commission Order 2 tables, not a statewide window.",
+      "additionalRule": "A hunt permit-tag from the draw is required for rifle/general hunts; follow the exact hunt number, weapon and legal-animal description.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Muzzleloader / Draw",
+      "dates": "Published 2026 muzzleloader permit hunts include Oct. 23–Nov. 1, Nov. 6–15, Nov. 13–22, Nov. 20–29, and Dec. 11–31, 2026, depending on hunt number and GMU.",
+      "status": "2026 draw-only season",
+      "scopeAndExceptions": "GMU, legal wildlife and dates are hunt-number specific; one deer per permit/tag unless a listed population-management exception applies. Evergreen: no.",
+      "additionalRule": "A muzzleloader permit-tag is required; legal muzzleloader, bow or crossbow methods follow the Commission Order and statewide method rules.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Deer",
+      "method": "Archery / OTC Non-Permit Tag",
+      "dates": "Calendar-year 2026 OTC archery deer dates vary by unit and species; the current first-come schedule and live unit status control each open period.",
+      "status": "2026 OTC opportunity",
+      "scopeAndExceptions": "Open GMUs and harvest limits are unit/species specific; one deer per calendar year, and taking one OTC archery deer bars another deer harvest that calendar year. Evergreen: no; units close after limits are reached.",
+      "additionalRule": "Buy a valid Arizona hunting license and archery deer non-permit-tag; report online within 48 hours and check the live closure status before hunting.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/tags/non-permit-tags/over-the-counter-archery-deer-hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Rifle / General Draw",
+      "dates": "Published 2026 permit hunts include Sep. 11–17 through Dec. 4–13, 2026, with dates varying by hunt number, legal animal and open area.",
+      "status": "2026 draw-only season",
+      "scopeAndExceptions": "GMU/open-area tables in the 2026 elk booklet control; generally one elk per permit/tag, with bull, antlerless, youth and limited-opportunity hunt distinctions. Evergreen: no.",
+      "additionalRule": "Elk applications use the separate 2026 elk/pronghorn draw booklet and a valid hunting or combination license; follow the exact permit hunt.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/12/20163130/2026-Pronghorn-and-Elk-Regulations_251223.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery / Draw",
+      "dates": "Published 2026 archery elk permit dates vary by hunt number and GMU within the 2026 elk draw tables; no single statewide archery window is published.",
+      "status": "2026 draw-only season",
+      "scopeAndExceptions": "Open areas, legal animal and dates are hunt-number specific; generally one elk per permit/tag. Evergreen: no.",
+      "additionalRule": "Do not substitute an OTC date for a draw permit; verify the exact archery hunt number and open area.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/12/20163130/2026-Pronghorn-and-Elk-Regulations_251223.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn",
+      "method": "Rifle / General Draw",
+      "dates": "Sep. 4–13 or Oct. 2–11, 2026, depending on hunt number and GMU.",
+      "status": "2026 draw-only season",
+      "scopeAndExceptions": "Units include 1, 2A, 2C, 3A, 3C, 4A/4B, 5A/5B, 6A/6B, 7, 8, 9 and other listed areas; one pronghorn per calendar year. Evergreen: no.",
+      "additionalRule": "A pronghorn hunt permit-tag obtained through the draw is required; legal wildlife is buck pronghorn for the listed general hunts.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/12/20163130/2026-Pronghorn-and-Elk-Regulations_251223.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Javelina",
+      "method": "General / Draw",
+      "dates": "Fall 2026 permit hunts run Oct. 2–11, Oct. 9–18, Oct. 9–15, Nov. 20–29, or Nov. 20–26, depending on hunt number and GMU.",
+      "status": "2026 fall draw season",
+      "scopeAndExceptions": "Units 10, 16A, 17B, 18B, 20B, 28–37B and other listed areas; one javelina per permit/tag unless a population-management permit says otherwise. Evergreen: no.",
+      "additionalRule": "Follow the exact general hunt number, open area and restrictions; draw hunts are not interchangeable with OTC opportunities.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Javelina",
+      "method": "Archery / OTC Non-Permit Tag",
+      "dates": "Calendar-year 2026 OTC archery javelina dates include Jan. 1–Dec. 31 in Unit 11M, with separate partial-year periods in Units 25M, 26M and 38M.",
+      "status": "2026 OTC opportunity",
+      "scopeAndExceptions": "Only the listed non-permit units and dates are open; one javelina per tag unless a listed population-management exception applies. Evergreen: no.",
+      "additionalRule": "A non-permit tag and license are required; special restrictions and exclusions in the Commission Order apply.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Javelina",
+      "method": "General / Draw",
+      "dates": "Spring 2027 permit hunts: Feb. 19–25, 2027; Fort Huachuca in Unit 35A runs Feb. 19–28, 2027.",
+      "status": "2027 spring draw season",
+      "scopeAndExceptions": "Units 6A–37B plus 42 and 44A as listed by hunt number; one javelina per permit/tag. Evergreen: no.",
+      "additionalRule": "Spring draw permit-tag applications had a verified Oct. 6, 2026 deadline; consult the exact hunt number and special-area note.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/09/08084903/2027-Spring-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Bighorn Sheep",
+      "method": "Any Legal Weapon / Draw Permit",
+      "dates": "2026 desert-bighorn examples: Hunt 6001 in Units 9–10 Oct. 1–Dec. 31; 6003 in Unit 12B East Nov. 20–Dec. 10; 6004 there Dec. 11–31; 6020 in Unit 28 south of U.S. 70 Nov. 13–Dec. 3; 6021 there Dec. 4–31.",
+      "status": "2026 draw-only permit season",
+      "scopeAndExceptions": "A hunt permit-tag is required through the draw; one desert bighorn and one Rocky Mountain bighorn may be taken per lifetime. Hunt number and open-area table control the unit and dates.",
+      "additionalRule": "The hunter or designee must check out within three days after season close and present the intact horns and skull for inspection and sealing.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery / Crossbow / Draw",
+      "dates": "Fall 2026 turkey permit dates vary by hunt number and GMU in Commission Order 3; spring 2027 turkey dates are hunt-number specific in the spring booklet.",
+      "status": "2026 fall and 2027 spring published draw schedules",
+      "scopeAndExceptions": "Draw-only rifle is not a turkey method; turkey legal methods are shotgun, archery and crossbow as prescribed. Bag limit is the legal animal/permit limit shown for the hunt. Evergreen: no.",
+      "additionalRule": "Use the fall or spring turkey hunt table, not a generalized statewide date; complete the applicable hunter questionnaire after the hunt.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/09/08084903/2027-Spring-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Rifle / Archery / Muzzleloader / OTC or Draw",
+      "dates": "Fall 2026 bear seasons are Commission Order 9 hunt-specific; spring 2027 bear dates and units are in the spring booklet and are not a single statewide window.",
+      "status": "2026 fall and 2027 spring published schedules",
+      "scopeAndExceptions": "Unit, sex, harvest-limit and method restrictions vary by Commission Order; one bear per permit/tag or applicable non-permit opportunity. Evergreen: no; live harvest tracking can close a unit.",
+      "additionalRule": "Report online within 48 hours and complete mandatory physical check-in within 10 days with unfrozen skull, hide and proof of sex visible.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/harvest-reporting-tracking/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mountain Lion",
+      "method": "Rifle / Archery / Muzzleloader / Dogs",
+      "dates": "2026–27 mountain lion seasons are Commission Order 10 unit/zone and harvest-limit controlled; the live tracking page governs current closure status.",
+      "status": "2026–27 published, dynamic closure season",
+      "scopeAndExceptions": "Management zones and annual female harvest limits apply; one mountain lion per lawful tag/season limit. Evergreen: no; unit or zone closes when a limit is reached.",
+      "additionalRule": "Report online within 48 hours and complete mandatory physical check-in within 10 days with unfrozen skull, hide and proof of sex visible.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/harvest-reporting-tracking/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Sept. 1–15, 2026, and Nov. 20, 2026–Jan. 3, 2027.",
+      "status": "2026–27 statewide migratory-bird season",
+      "scopeAndExceptions": "Statewide open areas subject to refuge, municipal and Commission Order closures; mourning and white-winged dove aggregate daily limit 15 and possession limit 45. Evergreen: no.",
+      "additionalRule": "Hunters age 18 and older need an Arizona hunting license and Arizona migratory bird stamp; federal migratory-bird rules apply.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145348/2026-27-Dove-and-Pigeon-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Band-Tailed Pigeon",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Sept. 25–Oct. 8, 2026.",
+      "status": "2026 statewide migratory-bird season",
+      "scopeAndExceptions": "Statewide open areas subject to Commission Order closures; daily limit 2 and possession limit 6. Evergreen: no.",
+      "additionalRule": "Report bands at the federal band-reporting portal and follow Arizona migratory-bird licensing requirements.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145348/2026-27-Dove-and-Pigeon-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Quail",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Gambel’s, scaled and California quail: Oct. 16, 2026–Feb. 7, 2027. Montezuma (Mearns’) quail: Dec. 4, 2026–Feb. 7, 2027.",
+      "status": "2026–27 upland-bird season",
+      "scopeAndExceptions": "Statewide open areas subject to Commission Order closures; aggregate daily limit 15, including no more than 8 Mearns’ after its season opens; possession limit 45 with species sublimits. Evergreen: no.",
+      "additionalRule": "Check the separate Mearns’ opening date and all public-land restrictions before hunting.",
+      "sourceUrl": "https://www.azgfd.com/2026/09/18/2026-2027-small-game-forecast/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Sept. 1, 2026–Feb. 7, 2027.",
+      "status": "2026–27 upland-bird season",
+      "scopeAndExceptions": "Statewide open areas subject to Commission Order closures; daily limit 5 and possession limit 15, with no more than 5 taken in one day. Evergreen: no.",
+      "additionalRule": "Confirm access and local closures, especially on the Arizona Strip and other rugged public-land areas.",
+      "sourceUrl": "https://www.azgfd.com/2026/09/18/2026-2027-small-game-forecast/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Tree Squirrel",
+      "method": "Rifle / Shotgun / Archery",
+      "dates": "General statewide season: Oct. 2, 2026–Jan. 31, 2027; Unit 31 tassel-eared squirrel: Jul. 1, 2026–Jun. 30, 2027; Unit 33: Sept. 1, 2026–May 31, 2027; archery-only periods begin Aug. 21, 2026 in listed units.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily limit 5 and possession limit 15; statewide general excludes National Wildlife Refuges and Unit 11M, while lettered-unit exceptions and method seasons apply. Evergreen: no.",
+      "additionalRule": "Mount Graham red squirrel is excluded; use the exact unit and method table.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Rifle / Shotgun / Archery",
+      "dates": "General open areas: Jul. 1, 2026–Jun. 30, 2027. Cibola and Imperial NWRs: Sept. 1, 2026–Feb. 7, 2027; Kofa NWR: Oct. 16, 2026–Feb. 7, 2027; Leslie Canyon NWR: Aug. 21, 2026–Feb. 25, 2027; Havasu NWR: Sept. 1, 2026–Mar. 15, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily limit 5 and possession limit 15, with no more than 5 taken in one day. General open areas exclude listed refuges and Units 11M, 25M, 26M, 38M and portions of 20B/42; refuge dates and method rules vary. Evergreen: no.",
+      "additionalRule": "Rifled firearms are prohibited in Bill Williams River and San Bernardino NWRs; use the exact Commission Order 12 method and refuge table.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks, Geese and Coots",
+      "method": "Shotgun / Archery / Crossbow / Falconry",
+      "dates": "General waterfowl: Oct. 23, 2026–Jan. 31, 2027. Scaup: Nov. 7, 2026–Jan. 31, 2027.",
+      "status": "2026–27 statewide waterfowl season",
+      "scopeAndExceptions": "Open areas statewide subject to closures; ducks daily limit 7 with species caps, coots/gallinules 25, white geese 20 and dark geese 5. Possession limits are 3× daily limits as detailed in the booklet. Evergreen: no.",
+      "additionalRule": "Hunters 18+ need an Arizona Migratory Bird Stamp and hunters 16+ need a Federal Migratory Bird Hunting Stamp; shooting hours are one-half hour before sunrise to sunset.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145347/2026-27-Waterfowl-and-Snipe-Regulations_web.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Common Snipe",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Oct. 23, 2026–Jan. 31, 2027.",
+      "status": "2026–27 published migratory-bird season",
+      "scopeAndExceptions": "Open areas statewide subject to listed municipal, military, refuge and other closures; daily limit 8 and possession limit 24 after opening day, with no more than 8 taken in one day. Falconry limit is 3 daily and 9 possession. Evergreen: no.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset; hunters 18 and older need the Arizona Migratory Bird Stamp/HIP privilege.",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145347/2026-27-Waterfowl-and-Snipe-Regulations_web.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident base hunting license",
+      "fact": "A resident general hunting license is $37; residents age 10 and older need a valid license to hunt. Big-game animals also require a valid tag, and migratory birds require the applicable stamp.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/hunting-licenses/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Nonresident base license and tags",
+      "fact": "A nonresident combo hunt-and-fish license is $160 and valid 365 days; nonresidents may buy OTC archery-only deer tags or eligible leftover javelina permits without expending bonus points.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/non-resident-hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Tags and habitat or migratory stamps",
+      "fact": "A valid tag is required for big game, while hunters 18 and older need an Arizona Migratory Bird Stamp; waterfowl hunters age 16 and older also need a Federal Migratory Bird Hunting Stamp.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/hunting-licenses/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Mandatory tagging and harvest reporting",
+      "fact": "OTC archery deer, black bear and mountain lion harvests must be reported online within 48 hours. Bear and lion also require physical check-in within 10 days with unfrozen skull, hide and proof of sex visible.",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/harvest-reporting-tracking/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education age cutoff",
+      "fact": "Youth ages 10–14 hunting big game must have a valid Hunter Education certificate and license; anyone 14 or older does not need hunter education to hunt big game in Arizona. Youth may enter the draw before certification but must finish before hunting.",
+      "sourceUrl": "https://www.azgfd.com/education/hunter-education-2/hunter-education-classes/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Apprentice and mentored hunting",
+      "fact": "AZGFD supports mentored hunt camps through its Outdoor Skills Network; youth can hunt under the published youth rules, and hunters should confirm the current camp or mentored-event requirements before participating.",
+      "sourceUrl": "https://www.azgfd.com/education/hunter-education-2/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 fall deer, turkey, javelina and other main draw applications",
+      "dateOrStatus": "Tuesday, June 2, 2026 at 11:59 p.m. Arizona time; passed as of verification.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey, javelina, bison and raptor-capture draw",
+      "dateOrStatus": "Tuesday, Oct. 6, 2026 at 11:59 p.m. Arizona time; passed as of verification. First-come applications began Nov. 2, 2026, with office permits available Nov. 9 if permits remained.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/09/08084903/2027-Spring-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 pronghorn and elk draw",
+      "dateOrStatus": "The official regulations index says the permit application deadline is in February; the exact 2026 date was not retained in the verified materials, so treat the 2026 application window as passed and do not reuse it for 2027.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.azgfd.com/hunting/regulations/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Mandatory bear, mountain lion and OTC archery deer reports",
+      "dateOrStatus": "Report online within 48 hours of harvest; bear and mountain lion physical inspection is required within 10 days. These are ongoing obligations, not an annual application deadline.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/harvest-reporting-tracking/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Hunter harvest questionnaires",
+      "dateOrStatus": "Complete the applicable questionnaire after the hunt; species-specific timing and links are provided through AZGFD’s harvest-reporting hub and the tag. Confirm the current prompt for the hunt.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/harvest-reporting-tracking/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 regulations guide",
+      "title": "2026–2027 Arizona Hunting Regulations",
+      "url": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20151617/2026-27-Arizona-Hunting-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official elk and pronghorn booklet",
+      "title": "2026 Pronghorn and Elk Hunt Draw Information",
+      "url": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/12/20163130/2026-Pronghorn-and-Elk-Regulations_251223.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official spring booklet",
+      "title": "2027 Spring Turkey, Javelina, Bison, Bear and Raptor Capture Hunt Draw Information",
+      "url": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/09/08084903/2027-Spring-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official migratory-bird regulations",
+      "title": "2026–27 Arizona Dove and Band-tailed Pigeon Regulations",
+      "url": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145348/2026-27-Dove-and-Pigeon-Regulations.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official migratory-bird regulations",
+      "title": "2026–27 Arizona Waterfowl and Snipe Regulations",
+      "url": "https://azgfd-live-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/20145347/2026-27-Waterfowl-and-Snipe-Regulations_web.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official agency license and reporting guidance",
+      "title": "AZGFD Hunting Licenses and Harvest Reporting",
+      "url": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/hunting-licenses/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "Hunt-specific schedules, exact legal wildlife, unit restrictions, permit quantities, live harvest-limit closures and public-land or refuge sub-rules must be confirmed in the applicable Commission Order and current AZGFD status tools before hunting.",
+    "The 2027 fall deer, elk, pronghorn, turkey, javelina, bear and mountain lion schedules and any 2027–28 draw deadlines were not published in the official materials checked; do not infer them from 2026 dates.",
+    "Spring 2027 draw dates are published, but leftover inventory, first-come availability and local unit or property restrictions are dynamic and require local AZGFD confirmation.",
+    "The official pages checked do not identify a separate statewide Arizona apprentice-license product; mentored opportunities and youth rules should be confirmed with AZGFD before participation."
+  ],
+  "gear": []
+}

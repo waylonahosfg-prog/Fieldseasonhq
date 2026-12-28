@@ -1,0 +1,339 @@
+{
+  "slug": "new-mexico",
+  "name": "New Mexico",
+  "sortOrder": 36,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "New Mexico 2026–27 hunting seasons: GMU deer, elk, turkey, dove, waterfowl, upland birds and small game, licenses, draws and reporting today.",
+  "homepageSummary": "New Mexico’s GMUs 1–59, draw system and mandatory reporting shape deer, elk, turkey, migratory-bird and upland-game planning.",
+  "intro": "New Mexico’s 2026–27 hunting calendar is organized around 59 game management units, species-specific draw hunt codes and a mix of public- and private-land opportunities. Deer and elk draw applicants need the Game-Hunting License prerequisite and required validations; unlike preference-point states, New Mexico does not use preference or bonus points. Coues and mule deer hunt codes can carry different unit, weapon and bag rules, and mandatory harvest reporting remains part of eligibility for future draws.",
+  "zoneNote": "GMUs 1–59 are the controlling geography for most big-game hunt codes, but a single unit can contain separate public-land, private-land, WMA, youth, mobility-impaired, military, ranch-only or special-area hunts. Deer tables distinguish hunt codes and authorization by unit rather than offering one statewide deer date; Coues deer and mule deer may be identified differently in hunt descriptions, so confirm the exact species, unit and hunt code before applying. Migratory birds use North/South Zone boundaries, while WMAs and refuges can impose narrower hours, access and nontoxic-shot rules. CWD controls apply in GMUs 19, 28, 29 and 34, including carcass-movement restrictions and testing instructions.",
+  "agency": {
+    "name": "New Mexico Department of Game and Fish",
+    "url": "https://wildlife.dgf.nm.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Mule Deer and Coues Deer",
+      "method": "Archery",
+      "dates": "Sept. 1–24, 2026; Jan. 1–15, 2027 or Jan. 16–31, 2027 where the unit hunt code lists the later bow segment.",
+      "status": "2026–27 unit-specific draw seasons",
+      "scopeAndExceptions": "GMUs 1–59, with unit and hunt-area exceptions; the 2026 deer tables list one-deer hunt codes and species/sex codes such as FAMD, FAWTD, FAD and ESWTD. Daily and season limits are the bag limit printed in the applicable hunt code, commonly one deer; do not treat the statewide summary as a substitute for the drawn license.",
+      "additionalRule": "Coues versus mule deer eligibility and the legal animal are controlled by the exact unit/hunt-code description; verify the code before applying and carry the required tag or E-Tag.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/25-deer/?wpdmdl=52856&refresh=6b10ae4b316f81796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer and Coues Deer",
+      "method": "Muzzleloader",
+      "dates": "Sept. 27–Oct. 3, 2026; Oct. 24–28, 2026; Oct. 31–Nov. 4, 2026; or Nov. 7–11, 2026, depending on GMU and hunt code.",
+      "status": "2026–27 unit-specific draw seasons",
+      "scopeAndExceptions": "GMU-specific draw hunts in Units 1–59; the official tables assign the exact unit, hunt area, weapon and bag code. Typical deer hunt codes authorize one deer, but the printed authorization controls sex, species and limit.",
+      "additionalRule": "Restricted muzzleloader hunts allow only the sights and equipment authorized by the booklet; open-sight/peep-sight rules apply to muzzleloader hunts.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/25-deer/?wpdmdl=52856&refresh=6b10ae4b316f817796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer and Coues Deer",
+      "method": "Any Legal Sporting Arm",
+      "dates": "Oct. 24–28, Oct. 31–Nov. 4, Nov. 7–11, Nov. 14–18, Nov. 21–25 or Dec. 5–13, 2026, with unit-specific combinations.",
+      "status": "2026–27 unit-specific draw seasons",
+      "scopeAndExceptions": "GMUs 1–59; exact dates, public/private/WMA scope and bag/sex code vary by hunt code. The deer tables include youth-only, mobility-impaired, WMA-only, ranch and special-area exceptions, and some late youth/ESWTD segments in December.",
+      "additionalRule": "A drawn license is valid only for its printed unit/hunt area and dates; private-land access requires landowner permission.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/25-deer/?wpdmdl=52856&refresh=6b10ae4b316f817796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Archery / Muzzleloader / Any Legal Sporting Arm",
+      "dates": "Archery Sept. 1–24, 2026; primary muzzleloader or any-legal hunts generally Oct. 10–14, Oct. 17–21, Oct. 24–28, Oct. 31–Nov. 4, Nov. 7–11, Nov. 14–18, Nov. 21–25, Nov. 28–Dec. 2, Dec. 5–9, Dec. 12–16 or Dec. 19–23, 2026, by unit and hunt code.",
+      "status": "2026–27 unit-specific draw seasons",
+      "scopeAndExceptions": "GMUs 1–59 and special/secondary management zones; bag codes include ES (either sex), MB (mature bull), A (antlerless) and APRE/6. Antlerless draw hunts are New Mexico resident-only; nonresidents may apply for ES/MB and certain concurrent public/private hunts. The bag limit is the code printed on the authorization, generally one elk.",
+      "additionalRule": "Ranch-only special and secondary-zone hunts use bow-only Sept. 1–24 or any five consecutive days Oct. 1–Dec. 31, with Unit 34 and Unit 36 antlerless extensions listed in the booklet.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/26-elk/?wpdmdl=52857&refresh=6b10ae4b32b0a1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Premium Statewide Any Legal Sporting Arm",
+      "dates": "Sept. 1, 2026–Jan. 31, 2027.",
+      "status": "2026–27 premium statewide draw hunt",
+      "scopeAndExceptions": "Statewide premium hunt; one mature bull (MB) season limit. Authorization still controls legal area and access conditions, and closed federal, military, state-park, refuge and WMA areas remain exceptions.",
+      "additionalRule": "This is a premium draw authorization, not an OTC statewide elk license.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/26-elk/?wpdmdl=52857&refresh=6b10ae4b32b0a1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Bow / Any Legal Sporting Arm",
+      "dates": "Public draw examples: bow Aug. 15–23, 2026; any legal sporting arm Aug. 29–31, Sept. 26–28, or Oct. 3–5, 2026, depending on GMU and hunt code.",
+      "status": "2026 unit-specific draw and private-land windows",
+      "scopeAndExceptions": "GMUs 1–59; hunt code controls unit, legal animal, method, dates and bag limit (one pronghorn per authorization). Private-land-only license sales are limited in GMUs 41, 42, 47, 56, 57, 58 and 59; written landowner permission is required.",
+      "additionalRule": "The public-land pronghorn draw deadline was March 18, 2026; private-land tags are not valid on public land.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/27-pronghorn/?wpdmdl=52859&refresh=6b19e3bd622671796858813",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Bow / Crossbow / Shotgun",
+      "dates": "Spring OTC: April 15–May 15, 2026 statewide in open units; youth-only spring OTC: April 10–12, 2026. Fall OTC: Sept. 1–30, 2026 bow only and Nov. 1–30, 2026 shotgun, bow or crossbow.",
+      "status": "2026 spring and fall seasons",
+      "scopeAndExceptions": "Spring OTC bag limit is two bearded turkeys, except permitted areas; fall limit is one turkey. Numerous units and WMAs are closed, and Sandia Ranger District in GMU 14 and Sugarite Canyon are bow/crossbow only. All turkey harvests must be tagged.",
+      "additionalRule": "Draw-permit turkey areas have their own dates and limits; the 2026 draw deadline was Feb. 11 before 5 p.m. MT.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/32-turkey/?wpdmdl=52865&refresh=6b10ae4b39b2017962555307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Turkey Draw Permit",
+      "dates": "April 15–May 15, 2026 in Units 2B/2C, 2A, 8, 9 and 55A; April 15–30 in Unit 6B; May 1–30 in Units 26/27 Gould’s hunt.",
+      "status": "2026 spring draw-permit seasons",
+      "scopeAndExceptions": "One bearded turkey in most listed permit areas; Unit 8 allows two, while Units 26/27 Gould’s is once-in-a-lifetime with one. Youth-only, resident-only, WMA and orientation rules apply as printed on the permit.",
+      "additionalRule": "A successful applicant must purchase the OTC Turkey License to validate the permit; the beard and surrounding feather patch must remain attached until final storage or consumption.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/32-turkey/?wpdmdl=52865&refresh=6b10ae4b39b2017962555307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Quail",
+      "method": "Shotgun / Bow",
+      "dates": "Nov. 15, 2026–Feb. 15, 2027.",
+      "status": "2026–27 statewide OTC season",
+      "scopeAndExceptions": "Statewide for scaled, Gambel’s, bobwhite and Montezuma quail; 15 per day singly or in aggregate, with no more than five Montezuma quail; possession 30, with no more than 10 Montezuma quail. WMAs may limit days and hours.",
+      "additionalRule": "Use only open WMA dates and follow nontoxic-shot rules on Bernardo, La Joya and Huey WMAs.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/39-upland-game/?wpdmdl=52873&refresh=6b10ae4b434ac1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dusky Grouse",
+      "method": "Shotgun / Bow",
+      "dates": "Sept. 1–Dec. 31, 2026.",
+      "status": "2026 statewide zoned OTC season",
+      "scopeAndExceptions": "North Zone north of I-40: three per day, six possession. South Zone south of I-40: one per day, two possession. WMA open days can be narrower than the statewide season.",
+      "additionalRule": "Confirm the WMA calendar and shooting hours before hunting public lands.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/39-upland-game/?wpdmdl=52873&refresh=6b10ae4b434ac1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Shotgun / Rimfire / Bow",
+      "dates": "Sept. 1–Dec. 31, 2026.",
+      "status": "2026 statewide OTC season",
+      "scopeAndExceptions": "Abert’s, red, gray and fox squirrel statewide; eight per day singly or in aggregate and 16 possession. State Wildlife Commission WMAs list open days during the tree-squirrel season.",
+      "additionalRule": "WMA access, open days and shooting hours may be more restrictive than the statewide table.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/39-upland-game/?wpdmdl=52873&refresh=6b10ae4b434ac1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Shotgun",
+      "dates": "Dec. 10–13, 2026 statewide OTC; separate draw-permit WMA hunts include Oct. 17 and Dec. 5 or Dec. 12 dates.",
+      "status": "2026 statewide and permit hunts",
+      "scopeAndExceptions": "Statewide OTC limit is three males per day and six possession. W.S. Huey, Bernardo and Jackson Lake WMA special hunts require the applicable draw permit; each listed permit hunt has three-male daily limit.",
+      "additionalRule": "Pheasant and Sandhill Crane draw applications were due Aug. 12, 2026 before 5 p.m. MDT.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/39-upland-game/?wpdmdl=52873&refresh=6b10ae4b434ac1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning and White-winged Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Regular North Zone Sept. 1–14, 2026; South Zone Sept. 1–Nov. 29, 2026 and Dec. 1, 2026–Jan. 1, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "North/South zone boundaries are defined by I-40 and U.S. 54 at Tucumcari. Bag is 15 singly or aggregate, possession 45. Statewide HIP number and migratory-bird license requirements apply; local WMAs may restrict days/hours.",
+      "additionalRule": "Shooting hours are one-half hour before sunrise to sunset unless the supplement states otherwise.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Band-tailed Pigeon",
+      "method": "Migratory-Bird Methods",
+      "dates": "Southwest Season Oct. 1–14, 2026; Regular Season Sept. 1–14, 2026.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Southwest Season is south of U.S. 60 and west of I-25; Regular Season is the remainder outside that boundary. Bag and possession are two per day and six possession. A free Band-tailed Pigeon Permit is required.",
+      "additionalRule": "Verify the hunt-area boundary and WMA open days before hunting.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and American Coot",
+      "method": "Migratory-Bird Methods",
+      "dates": "North Zone ducks/coot Oct. 10, 2026–Jan. 13, 2027; South Zone ducks/coot Oct. 28, 2026–Jan. 31, 2027. September teal Sept. 12–20, 2026.",
+      "status": "2026–27 Central Flyway seasons",
+      "scopeAndExceptions": "North Zone duck daily limit six in aggregate, coot 15 daily; South Zone duck daily limit seven in aggregate and coot/gallinule 25 singly or aggregate. September teal limit is six daily, 18 possession. Species caps and possession limits apply.",
+      "additionalRule": "Waterfowl hunters age 16 or older need a Federal Duck Stamp; all migratory-bird hunters need HIP, and WMA hours may be 1 p.m. closures.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Geese",
+      "method": "Migratory-Bird Methods",
+      "dates": "Dark goose North Zone Oct. 17, 2026–Jan. 31, 2027; South Zone Oct. 17, 2026–Jan. 31, 2027. Light goose Oct. 17, 2026–Jan. 31, 2027; Light Goose Conservation Order Feb. 1–Mar. 10, 2027.",
+      "status": "2026–27 Central Flyway seasons",
+      "scopeAndExceptions": "Regular dark-goose limit is five daily and 15 possession, subject to Canada/white-fronted species limits; regular light goose limit is 50 daily with no possession limit. Conservation Order has no bag or possession limit and requires a free permit.",
+      "additionalRule": "Conservation Order allows approved electronic calls and unplugged shotguns; MRGV dark-goose rules differ and include a two-bird daily/two-season limit in the listed area.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Snipe, Sora and Virginia Rail",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sora/rail Sept. 12–Nov. 20, 2026; snipe North Zone Oct. 10, 2026–Jan. 24, 2027; South Zone Oct. 17, 2026–Jan. 31, 2027.",
+      "status": "2026–27 migratory-bird seasons",
+      "scopeAndExceptions": "North Zone snipe limit eight daily and 24 possession; South Zone snipe eight daily and 24 possession; sora/rail limit is 10 singly or aggregate North and 25 singly or aggregate South, with possession three times daily unless otherwise noted.",
+      "additionalRule": "HIP and migratory-bird license requirements apply; check WMA hours and nontoxic-shot areas.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Rocky Mountain Bighorn Sheep",
+      "method": "Any Legal Sporting Arm / Bow by Hunt Code",
+      "dates": "2026 ram examples: GMUs 6A/6C Aug. 10–24 or Sept. 1–15; GMU 45 Aug. 7–16 or Aug. 21–30; GMU 58 Aug. 15, 2026–Jan. 15, 2027. Desert-ram examples include GMUs 13/17 Dec. 1–15 or Dec. 16–31.",
+      "status": "2026–27 unit-specific draw season",
+      "scopeAndExceptions": "Draw-only; the hunt code specifies unit, dates and sporting arm. A hunter may hold one Rocky Mountain ram and one desert ram license in a lifetime; each hunt authorization allows the animal/class printed on it.",
+      "additionalRule": "A harvested ram must be sealed by NMDOW within 10 days of harvest or before leaving New Mexico, whichever occurs first.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/28-bighorn-sheep/?wpdmdl=52861&refresh=6b19e3bd6353e1796858813"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Javelina",
+      "method": "Bow / Any Legal Sporting Arm / Draw or OTC",
+      "dates": "Draw hunts: bow in Units 19 and 23–27 Jan. 1–31, 2027; any legal sporting arm statewide except GMU 28 Feb. 1–Mar. 31, 2027. OTC hunts outside GMUs 19 and 23–28 use bow Jan. 1–31 and any legal sporting arm Feb. 1–Mar. 31, 2027.",
+      "status": "Winter 2027 unit-specific season",
+      "scopeAndExceptions": "Draw or OTC license/tag rules vary by unit and hunt code; bag authorization is either sex. GMUs 19 and 23–28 are excluded from the statewide OTC dates, with separate draw hunts and WMA rules.",
+      "additionalRule": "Javelina harvests must be tagged; the 2027–28 draw deadline is March 17, 2027 before 5 p.m. MDT.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/33-javelina/?wpdmdl=52866&refresh=6b19e3bd694d71796858813"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Black Bear",
+      "method": "Bow / Any Legal Sporting Arm / Draw or OTC",
+      "dates": "2026 OTC examples: Zone 1 Units 4–7, 51 and 52 Sept. 1–Nov. 15; Zone 3 Units 49, 50 and 53 Aug. 16–Nov. 15; Zone 4 Units 45, 46 and 48 Aug. 16–Nov. 30; Zone 10 Sept. 1–Dec. 15. A Unit 55A Valle Vidal draw hunt ran Apr. 15–May 20, 2026.",
+      "status": "2026 bear-zone and permit windows",
+      "scopeAndExceptions": "One bear per hunter. Each Bear Management Zone has total and female harvest thresholds and may close early; unit, method and draw-permit restrictions differ by zone. Bow-only Sept. 1–24 applies in listed zones.",
+      "additionalRule": "Attach the carcass tag immediately and present the skull and hide for pelt tagging within five days; no cub under one year or female accompanied by cubs may be taken.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/34-bear/?wpdmdl=52867&refresh=6b19e3bd6ab501796858813"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow / Draw Permit",
+      "dates": "Spring 2027 OTC season: April 15–May 15 in open units statewide; youth-only OTC hunt April 9–11. Draw-permit areas use the separate dates printed for each hunt code.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Spring OTC bag limit is two bearded turkeys; draw-permit areas generally allow one, with the specified Unit 8 exception. Closed units and WMAs are listed in the 2027–28 booklet.",
+      "additionalRule": "Turkey draw-permit applications are due Feb. 10, 2027 before 5 p.m. Mountain Time; an OTC Spring Turkey License validates a successful draw permit.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416&refresh=6b19e3bd327611796858813"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident base license",
+      "fact": "All hunters must possess the valid license for the species and hunt type. Big-game, upland-game, migratory-bird and turkey hunters need a Game-Hunting License or Game-Hunting & Fishing License; all big-game and turkey draw applicants must first purchase the annual Game-Hunting license and HMAV when age 18 or older.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/03-license-requirements-2/?wpdmdl=52833&refresh=6b10ae4b1411717962555307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Habitat stamp and HMAV",
+      "fact": "A Habitat Stamp is required for hunting on U.S. Forest Service and BLM lands, subject to listed exceptions. A Habitat Management and Access Validation is required for hunters, trappers and anglers 18 and older on public and/or private lands, with statutory exceptions.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/03-license-requirements-2/?wpdmdl=52833&refresh=6b10ae4b1411717962555307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game and turkey tags or E-Tag",
+      "fact": "Big-game and turkey hunters need a carcass tag for each species unless they choose the NM E-Tag option. E-Tag hunters must use the annual app, show the license on a smartphone, immediately tag the animal and still file the mandatory harvest report.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/03-license-requirements-2/?wpdmdl=52833&refresh=6b10ae4b1411717962555307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Mandatory harvest reporting",
+      "fact": "License holders for deer, elk, pronghorn, turkey, Barbary sheep, javelina, oryx, ibex and trapper licenses must report whether or not they hunted or harvested. Missing a deadline rejects all special-hunt draw applications; late reports require the stated late fee.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/hunting/harvest-reporting-information/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education age cutoff",
+      "fact": "Hunters 17 and younger must have a New Mexico or other-state Hunter Education number or a New Mexico Mentor-Youth number before purchasing a Game-Hunting License. Other-state certificates are not valid for hunters younger than 9; all ages need certified hunter education on WSMR and Fort Bliss, where mentor-youth hunters are ineligible.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/08-hunter-education-2/?wpdmdl=52839&refresh=6b10ae4b1a1621796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Apprentice or mentored option",
+      "fact": "The Mentored-Youth Hunting Program supplies a mentor-youth number for youth who have not completed hunter education; it is valid for deer, pronghorn, turkey, javelina and small-game hunting. Youth under 18 must carry the certification or mentor number while hunting, and mentor-youth eligibility does not extend to WSMR or Fort Bliss.",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/08-hunter-education-2/?wpdmdl=52839&refresh=6b10ae4b1a1621796255307",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "verifiedOn": "2026-12-09",
+      "applicationOrDeadline": "2026–27 main big-game draw and 2027–28 application calendar",
+      "dateOrStatus": "The 2026 draw closed Mar. 18, 2026. The next draw for Barbary sheep, bighorn sheep, deer, elk, ibex, javelina, pronghorn, oryx and listed private-land deer is due Mar. 17, 2027 before 5 p.m. MDT.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "applicationOrDeadline": "2027 spring bear and turkey draw permits",
+      "dateOrStatus": "Applications are due Feb. 10, 2027 before 5 p.m. Mountain Time; the 2026 permit deadline (Feb. 11) has passed.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416&refresh=6b19e3bd327611796858813"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "applicationOrDeadline": "Mandatory 2026–27 harvest report for draw eligibility",
+      "dateOrStatus": "Deer, elk, pronghorn and turkey license holders must report by Feb. 15, 2027, whether or not they hunted or harvested. Late reports are accepted through Mar. 17 with an $8 fee; failure to report disqualifies all 2027–28 draw applications.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416&refresh=6b19e3bd327611796858813"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "applicationOrDeadline": "2026 pheasant and sandhill crane draw permits",
+      "dateOrStatus": "Applications were due Aug. 12, 2026 before 5 p.m. MDT; the 2026 window is closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 hunting rules and publication index",
+      "title": "2026–2027 New Mexico Hunting Rules and Information",
+      "url": "https://wildlife.dgf.nm.gov/home/publications/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2027–28 hunting rules",
+      "title": "2027–2028 New Mexico Hunting Rules and Information",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416&refresh=6b19e3bd327611796858813",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2026–27 migratory-bird supplement",
+      "title": "2026–2027 New Mexico Migratory Game Bird Hunting Rules and Info",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779&refresh=6b10ae4b5278d1796255307",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Draw applications",
+      "title": "Big-Game and Draw Hunts",
+      "url": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Licenses and permits",
+      "title": "Licenses & Permits for Hunting in New Mexico",
+      "url": "https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Mandatory harvest reporting",
+      "title": "Harvest Report Information",
+      "url": "https://wildlife.dgf.nm.gov/hunting/harvest-reporting-information/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "The agency now posts a 2027–28 hunting booklet; this 2026–27 dataset uses it only for the upcoming spring 2027 turkey schedule and reporting/application dates. Unit-specific spring draw permits still require checking the issued hunt code.",
+    "Big-game dates, methods, legal animals and bag limits are hunt-code specific. Confirm the actual unit, public/private-land eligibility, access permission and permit terms before applying or hunting.",
+    "CWD control-area boundaries, testing stations, bear-zone closures, wildfire/access closures and WMA hours can change; confirm current NMDOW notices immediately before hunting."
+  ],
+  "gear": []
+}

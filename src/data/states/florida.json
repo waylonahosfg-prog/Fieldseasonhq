@@ -1,0 +1,293 @@
+{
+  "slug": "florida",
+  "name": "Florida",
+  "sortOrder": 34,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Florida 2026–27 hunting dates follow DMUs A1–D2, rut-timed deer zones, WMA quotas, alligator permits, turkey, waterfowl, dove and small game.",
+  "homepageSummary": "Florida’s 2026–27 calendar follows staggered deer dates across Zones A–D and DMUs A1–D2, with WMA quotas, a limited-entry alligator hunt and regional turkey rules.",
+  "intro": "Florida planning starts with rut-timed deer dates across Zones A–D: DMUs A1–A3, B1, C1–C6 and D1–D2 have different antlerless windows and permit rules. Layer that private-land calendar with WMA brochures and quota permits, the August–November statewide alligator permit hunt, and spring turkey dates north or south of State Road 70. FWC identifies Osceola turkeys in or south of the recognized peninsula county boundary and Eastern turkeys elsewhere; its bird table also sets waterfowl, dove, quail and small-game seasons.",
+  "zoneNote": "Use the DMU map before choosing a deer date: A1–A3, B1, C1–C6 and D1–D2 are not interchangeable, and antlerless opportunities can be narrower than antlered dates. Fall turkey follows deer-zone timing, while spring turkey is split north/south of State Road 70. WMA seasons, bag limits, access and quota hunts can differ from the statewide resident table, so check each 2026–27 brochure and permit status.",
+  "agency": {
+    "name": "Florida Fish and Wildlife Conservation Commission",
+    "url": "https://myfwc.com/"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-tailed deer",
+      "method": "Archery",
+      "dates": "Zone A: Aug. 1–30, 2026; Zone B: Oct. 17–Nov. 15, 2026; Zone C: Sept. 19–Oct. 18, 2026; Zone D: Oct. 24–Nov. 25, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Zones map to DMUs A1–A3, B1, C1–C6 and D1–D2; daily limit 2, possession 4 and annual limit 5 with antlerless exceptions.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Crossbow",
+      "dates": "Zone A: Aug. 1–Sept. 4; Zone B: Oct. 17–Nov. 20; Zone C: Sept. 19–Oct. 23; Zone D: Oct. 24–Nov. 25 and Nov. 30–Dec. 4, 2026",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Crossbow permit required unless exempt; DMU antler rules and WMA schedules can differ.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Muzzleloading gun",
+      "dates": "Zone A: Sept. 5–18; Zone B: Nov. 21–Dec. 4; Zone C: Oct. 24–Nov. 6; Zone D: Dec. 5–11, 2026 and Feb. 22–28, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Muzzleloading permit required unless exempt; DMU antler rules and WMA schedules can differ.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "General gun",
+      "dates": "Zone A: Sept. 19–Oct. 18 and Nov. 21, 2026–Jan. 3, 2027; Zone B: Dec. 5, 2026–Feb. 21, 2027; Zone C: Nov. 7, 2026–Jan. 24, 2027; Zone D: Nov. 26–29 and Dec. 12, 2026–Feb. 21, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Antlered deer seasons; DMU legal-antler rules apply. Daily limit 2, possession 4 and annual limit 5.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Antlerless, general gun",
+      "dates": "DMU A2: Nov. 21–22; A3: Nov. 21–24; C1–C4/C6: Nov. 21–29; C5: Nov. 7–Dec. 6; Zone B: Dec. 26, 2026–Jan. 3, 2027",
+      "status": "DMU-specific 2026–27 window",
+      "scopeAndExceptions": "No statewide antlerless general-gun dates are listed for DMU A1 or D1–D2; D2 permits 3 of the annual 5 deer to be antlerless.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-tailed deer",
+      "method": "Youth weekend",
+      "dates": "Zone A Sept. 12–13; Zone B Nov. 28–29; Zone C Oct. 31–Nov. 1; Zone D Dec. 5–6, 2026",
+      "status": "Zone-specific 2026 youth windows",
+      "scopeAndExceptions": "For youth 15 and younger accompanied by an adult 18 or older; one deer for the weekend counts toward annual bag. This does not apply on WMAs.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Fall archery/crossbow/muzzleloader/firearm",
+      "dates": "Zone A: Oct. 5–18 and Nov. 21, 2026–Jan. 3, 2027; Zone B: Dec. 5, 2026–Jan. 31, 2027; Zone C: Nov. 7, 2026–Jan. 3, 2027; Zone D: Nov. 26–29 and Dec. 12, 2026–Jan. 17, 2027",
+      "status": "Zone-specific 2026–27 window",
+      "scopeAndExceptions": "Gobblers and bearded turkeys only; daily limit 2 and combined fall season/possession limit 2. WMA dates and limits may differ.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild turkey",
+      "method": "Spring",
+      "dates": "South of State Road 70: Mar. 6–Apr. 11, 2027; north of State Road 70: Mar. 20–Apr. 25, 2027",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "Gobblers and bearded turkeys only; daily and season/possession limit 2. FWC recognizes Osceola turkeys within or south of the listed Dixie–Duval county boundary; Eastern turkeys occur elsewhere.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "These dates are from FWC’s 2026–27 table; its separate 2026 spring guide describes the prior-year 2026 season."
+    },
+    {
+      "species": "Quail",
+      "method": "Small game",
+      "dates": "Nov. 14, 2026–Mar. 7, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily bag 12 and possession 24; legal methods and WMA rules are listed separately.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dove",
+      "method": "Migratory bird",
+      "dates": "Sept. 26–Oct. 18, Nov. 14–Dec. 6 and Dec. 19, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Mourning and white-winged dove; daily bag 15, possession 45. Migratory bird permit required subject to age exemptions.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks",
+      "method": "Waterfowl",
+      "dates": "Early teal/wood duck: Sept. 19–23, 2026; regular: Nov. 21–29 and Dec. 12, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily aggregate bag 6; early segment allows no more than 2 wood ducks, with species sublimits in the regular table. State waterfowl permit, migratory permit and federal stamp apply as required.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada goose",
+      "method": "Waterfowl",
+      "dates": "Sept. 5–27, Nov. 21–29 and Dec. 1, 2026–Jan. 30, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily bag 5 and possession 15; waterfowl endorsements and special local-day rules apply.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Light geese",
+      "method": "Waterfowl",
+      "dates": "Nov. 21–29 and Dec. 12, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Snow, blue and Ross’ geese; daily bag 15 and no possession limit.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rails, common gallinule and coot",
+      "method": "Migratory bird",
+      "dates": "Rails/gallinule: Sept. 1–Nov. 9, 2026; coot: Nov. 21–29 and Dec. 12, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily limits differ by species: king/clapper rail 15, sora/Virginia rail 25, gallinule 15 and coot 15; possession limits are listed in the official table.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Snipe and woodcock",
+      "method": "Migratory bird",
+      "dates": "Snipe: Nov. 1, 2026–Feb. 15, 2027; woodcock: Dec. 18, 2026–Jan. 31, 2027",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "Daily bag 8 snipe and 3 woodcock; migratory permit required subject to age exemptions.",
+      "sourceUrl": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Gray squirrel and rabbit",
+      "method": "Small game",
+      "dates": "Year-round under the 2026–27 resident game and furbearer table",
+      "status": "2026–27 statewide rule",
+      "scopeAndExceptions": "Daily limit 12 each and possession limit 24 each; WMA dates, methods and quota restrictions may be narrower.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Bobcat and otter",
+      "method": "Furbearer",
+      "dates": "Dec. 1, 2026–Mar. 31, 2027 (bobcat); Dec. 1, 2026–Mar. 1, 2027 (otter)",
+      "status": "2026–27 statewide window",
+      "scopeAndExceptions": "No bag limit in the resident season table; WMA rules and separate trapping-license requirements apply when trapping.",
+      "sourceUrl": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Alligator",
+      "method": "Statewide limited-entry harvest",
+      "dates": "Aug. 15–Nov. 1, 2026",
+      "status": "Controlled / permit hunt",
+      "scopeAndExceptions": "Permit assigns an area and quota week; first four weeks are separate quota periods. Each successful permit authorizes two alligators and two CITES tags.",
+      "sourceUrl": "https://myfwc.com/license/limited-entry/statewide-alligator-hunt/",
+      "verifiedOn": "2026-12-09",
+      "additionalRule": "Applicants must be 18 by Aug. 15; harvest must be reported within 24 hours."
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "Annual resident and nonresident hunting licenses are available; exemptions and age-based requirements are listed by FWC.",
+      "sourceUrl": "https://myfwc.com/license/recreational/hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Deer, turkey and WMA permits",
+      "fact": "Deer and turkey permits are required in addition to a hunting license; management-area, archery, crossbow and muzzleloading permits apply as required.",
+      "sourceUrl": "https://myfwc.com/license/recreational/hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Migratory and waterfowl endorsements",
+      "fact": "A no-cost migratory bird permit is required for listed migratory species; waterfowl hunters also need the Florida Waterfowl permit and federal duck stamp unless exempt.",
+      "sourceUrl": "https://myfwc.com/license/recreational/hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Tags and harvest reporting",
+      "fact": "Deer and wild turkey must be logged before moving and reported within 24 hours or before processing/transfer; alligator harvests also require a prompt online report.",
+      "sourceUrl": "https://myfwc.com/hunting/deer/harvest-report/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education and mentored option",
+      "fact": "People born on or after June 1, 1975 generally need hunter-safety certification for hunting licenses; eligible hunters age 16+ may use the deferral while supervised by a qualified adult age 21 or older.",
+      "sourceUrl": "https://myfwc.com/license/recreational/hunter-safety-requirement/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 Statewide Alligator Harvest Permit phases I–III",
+      "dateOrStatus": "Closed/past: Phase I May 8–18; Phase II May 22–June 1; Phase III June 5–15, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://myfwc.com/license/limited-entry/apply/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026 Statewide Alligator Harvest Permit Phase IV",
+      "dateOrStatus": "Opened June 18, 2026; leftovers available until filled or the final hunt date.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://myfwc.com/license/limited-entry/apply/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2026–27 standard WMA quota hunts",
+      "dateOrStatus": "Closed/past: Phase I May 15–June 15; Phase II June 26–July 6; Phase III leftovers from July 9, 2026 until filled/final hunt date.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://myfwc.com/license/limited-entry/apply/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring turkey quota permits",
+      "dateOrStatus": "Phase I Nov. 1–30, 2026; Phase II Dec. 4–14; Phase III leftovers from Dec. 17 until filled/final hunt date.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://myfwc.com/license/limited-entry/apply/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "WMA season and quota verification",
+      "dateOrStatus": "No single statewide deadline; check the area-specific 2026–27 brochure and current permit status before hunting.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://myfwc.com/hunting/wma-brochures/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "State game and furbearer calendar",
+      "title": "2026–2027 Resident Game and Furbearer Season Dates and Bag Limits",
+      "url": "https://myfwc.com/hunting/season-dates/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Migratory-bird rules",
+      "title": "2026–2027 Migratory Bird Hunting Season Dates and Bag Limits",
+      "url": "https://myfwc.com/hunting/regulations/birds/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Deer zone and DMU map",
+      "title": "Hunting Zone Maps and Boundaries",
+      "url": "https://myfwc.com/hunting/season-dates/zone-map/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Alligator permit program",
+      "title": "Statewide Alligator Hunt Permit",
+      "url": "https://myfwc.com/license/limited-entry/statewide-alligator-hunt/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Limited-entry application schedule",
+      "title": "Limited Entry Hunt Application Periods and Deadlines",
+      "url": "https://myfwc.com/license/limited-entry/apply/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Licensing and hunter education",
+      "title": "Recreational Hunting Licenses & Permits; Hunter Safety Requirement",
+      "url": "https://myfwc.com/license/recreational/hunting/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "WMA-specific deer, turkey, dove, quail and waterfowl dates, limits, check stations and quota requirements can differ from statewide tables; consult the current area brochure.",
+    "The dedicated 2026 Spring Turkey Hunt Guide describes the prior-year 2026 season; the 2026–27 season-date table is used for the 2027 spring window."
+  ],
+  "gear": []
+}
