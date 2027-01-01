@@ -1,0 +1,320 @@
+{
+  "slug": "maryland",
+  "name": "Maryland",
+  "sortOrder": 40,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Maryland 2026 hunting seasons: Region A/B deer, separate sika limits, Sunday county exceptions, turkey, bear, small game and Chesapeake waterfowl zones.",
+  "homepageSummary": "Maryland’s Region A/B deer rules meet distinct sika limits, county Sunday exceptions and Chesapeake Bay waterfowl zones.",
+  "intro": "Maryland’s 2026–27 calendar separates deer into Region A (Western) and Region B (Central/Eastern Shore), with white-tailed and sika deer managed under distinct rules and stamps. Sunday deer hunting is a county-and-land exception rather than a statewide assumption. Waterfowl hunters also need to identify the Eastern or Western duck zone, the Canada goose hunt zone and the Chesapeake Bay sea-duck area before choosing a date.",
+  "zoneNote": "Deer Management Region A is the western region; Region B covers the central and Eastern Shore portions of Maryland, and the annual guide controls the exact boundary and county tables. Sunday deer hunting is open only on listed dates, lands and counties in the official Sunday calendar, with some counties limited to private or designated public lands and special shooting hours. Waterfowl uses separate Eastern and Western duck zones, Atlantic Population and resident Canada goose zones, and a Chesapeake Bay sea-duck zone whose offshore boundaries and 800-yard shore rule are distinct from ordinary duck hunting.",
+  "agency": {
+    "name": "Maryland Department of Natural Resources",
+    "url": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/home.aspx"
+  },
+  "seasonFacts": [
+    {
+      "species": "White-Tailed Deer",
+      "method": "Archery",
+      "dates": "Archery opens Sept. 11, 2026 and runs intermittently through Jan. 31, 2027; the supplemental Jan. 8–10, 2027 archery period is Region A only.",
+      "status": "Region A/B 2026–27 statewide window",
+      "scopeAndExceptions": "Region A is Western Maryland and Region B is Central Maryland and the Eastern Shore. The statewide antlered white-tailed deer limit is two; Region A also has a two-antlered-deer cap across all weapons. Archery antlerless limits are up to two in Region A and 15 in Region B, with an unlimited limit in the Urban/Suburban Deer Management Zone. County, land type and Sunday calendar entries can narrow where a date is open.",
+      "additionalRule": "An Archery Stamp is required with the hunting license; crossbows are included in the archery-stamp requirement.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Muzzleloader",
+      "dates": "Oct. 22–24, 2026; Dec. 19, 2026–Jan. 2, 2027.",
+      "status": "Region A/B 2026–27 muzzleloader window",
+      "scopeAndExceptions": "The dates apply by deer management region and county rules in the annual guide. Region A and Region B have separate deer management provisions and bag tables; the white-tailed deer limit is not interchangeable with the sika deer limit.",
+      "additionalRule": "A Muzzleloader Stamp is required, including for archery hunters using a vertical bow or crossbow during muzzleloader season.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "White-Tailed Deer",
+      "method": "Firearms",
+      "dates": "Nov. 28–Dec. 12, 2026; additional firearms dates Jan. 8–10, 2027 in Region B.",
+      "status": "Region A/B 2026–27 firearms window",
+      "scopeAndExceptions": "The calendar separates Region A antlered and antlerless entries from Region B entries. County, public-land and Sunday restrictions can narrow the dates. Use the guide’s white-tailed deer table for the exact regional antlered/antlerless bag limit.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Sika Deer",
+      "method": "Archery / Muzzleloader / Firearms",
+      "dates": "Archery opens Sept. 11, 2026 and runs intermittently through Jan. 31, 2027; muzzleloader Oct. 22–24 and Dec. 19, 2026–Jan. 2, 2027; firearms Nov. 28–Dec. 12, 2026 and Jan. 8–10, 2027 in Region B only.",
+      "status": "Central/Eastern Shore 2026–27 window",
+      "scopeAndExceptions": "Sika deer are managed separately from white-tailed deer and occur in the counties specified by the annual guide. The 2026 DNR archery-season notice sets a sika bag limit of three, with no more than one antlered; that limit is independent of white-tailed deer. Confirm the method-specific limit and tag rules for other sika seasons in the current guide.",
+      "additionalRule": "A Sika Deer Stamp is required; the license page lists a separate stamp and states that a bonus antlered deer stamp cannot be used for sika deer.",
+      "sourceUrl": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Permit Hunt",
+      "dates": "Oct. 26–31, 2026.",
+      "status": "Permit / quota hunt",
+      "scopeAndExceptions": "The calendar lists the black bear season as a short permit hunt; eligibility, hunt area, permit allocation and harvest limit are controlled by the Maryland DNR bear hunt rules and permit materials.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Fall Hunt",
+      "dates": "Oct. 31–Nov. 8, 2026.",
+      "status": "2026 fall turkey season",
+      "scopeAndExceptions": "The season is shown in the statewide calendar, but turkey management area, county, public-land and daily/season bag provisions remain subject to the annual turkey rules.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Winter Hunt",
+      "dates": "Jan. 21–23, 2027.",
+      "status": "Winter 2027 turkey season",
+      "scopeAndExceptions": "The official 2026–27 calendar lists this winter window; county, land-type, permit and bag-limit details must be checked in the annual Maryland guide before hunting.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Spring Hunt",
+      "dates": "April 19–May 24, 2027; junior hunt days April 17–18, 2027.",
+      "status": "Spring 2027 season",
+      "scopeAndExceptions": "The spring dates are published in the 2026–27 calendar. Junior days and the regular spring season have separate eligibility and bag provisions; confirm the 2027 guide or turkey page for any county, permit or emergency changes.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Migratory-Bird Methods",
+      "dates": "Early resident: Eastern Hunt Zone Sept. 1–8, 2026 and Western Hunt Zone Sept. 1–25, 2026; Atlantic Population Nov. 24–27, 2026 and Dec. 15, 2026–Jan. 30, 2027; late resident Nov. 21–27, 2026 and Dec. 15, 2026–Mar. 10, 2027.",
+      "status": "Zone-specific 2026–27 waterfowl window",
+      "scopeAndExceptions": "The Eastern and Western early-resident zones, Atlantic Population zone and late-resident Southern/Western zones have different county and route boundaries. Do not substitute one goose zone’s dates or bag limit for another; use the official guide tables.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and Mergansers",
+      "method": "Migratory-Bird Methods",
+      "dates": "Eastern Duck Zone: Oct. 10–17 and Nov. 14–27, 2026, then Dec. 15, 2026–Jan. 30, 2027. Western Duck Zone: Oct. 3–17 and Nov. 21–27, 2026, then Dec. 15, 2026–Jan. 30, 2027.",
+      "status": "Eastern/Western zone 2026–27 window",
+      "scopeAndExceptions": "The Eastern zone includes the listed central and Eastern Shore counties plus defined portions east of the I-83/I-695/I-95/I-495 boundary; the Western zone is the remainder. Species caps and daily limits are in the annual migratory-bird guide.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Sea Ducks",
+      "method": "Boat / Floating Blind",
+      "dates": "During the regular 2026–27 duck season; the calendar’s Eastern and Western duck-zone dates apply.",
+      "status": "Chesapeake Bay special-zone window",
+      "scopeAndExceptions": "The Special Sea Duck Zone covers described open waters of Chesapeake Bay and named portions of Middle, Potomac, Chester, Eastern, Choptank, Little Choptank and coastal sounds/ocean waters. Hunters must remain at least 800 yards from shore, 500 yards from a road/bridge/causeway and 250 yards from another waterfowl hunter; nonresidents must be accompanied by a Maryland resident.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/seaducks.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Canada Goose",
+      "method": "Migratory-Bird Methods",
+      "dates": "Late resident season: Nov. 21–27, 2026 and Dec. 15, 2026–Mar. 10, 2027.",
+      "status": "Late resident 2026–27 window",
+      "scopeAndExceptions": "The late resident season is split between a Southern Maryland zone and a Western Maryland zone, with county and route boundaries listed in the official calendar. Bag limits and possession limits are zone/species-specific.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/waterfowl.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 1–Oct. 17, Oct. 24–Nov. 27, and Dec. 19, 2026–Jan. 9, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "The calendar lists three dove segments. The Maryland Migratory Game Bird Stamp and HIP permit requirement applies to migratory game bird hunting; consult the guide for daily and possession limits.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "American Woodcock",
+      "method": "Migratory-Bird Methods",
+      "dates": "Oct. 24–Nov. 27, 2026 and Jan. 11–27, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "The two woodcock segments are statewide calendar entries unless the annual guide identifies a more restrictive public-land or county rule. Migratory-bird licensing and the applicable daily limit apply.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Common Snipe",
+      "method": "Migratory-Bird Methods",
+      "dates": "Sept. 26, 2026–Jan. 28, 2027.",
+      "status": "2026–27 migratory-bird window",
+      "scopeAndExceptions": "The calendar gives a continuous common snipe season; consult the annual guide for the current daily and possession limit and any site restrictions.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ruffed Grouse",
+      "method": "Small-Game Methods",
+      "dates": "Oct. 3–Dec. 31, 2026.",
+      "status": "2026 small-game window",
+      "scopeAndExceptions": "The calendar lists ruffed grouse separately from quail and pheasant. The annual small-game rules control the daily limit, shooting hours and any public-land restriction.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Squirrel",
+      "method": "Small-Game Methods",
+      "dates": "Sept. 5, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "The season is shown as a statewide calendar entry subject to the annual small-game bag limit, shooting hours and public-land rules.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Small-Game Methods",
+      "dates": "Nov. 7, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "The rabbit season is listed in the official calendar; confirm the annual guide’s daily limit and any county, public-land or Sunday restrictions before hunting.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Quail",
+      "method": "Small-Game Methods",
+      "dates": "Nov. 7, 2026–Jan. 15, 2027 in the open calendar areas; western counties and eastern DNR lands are listed closed.",
+      "status": "Area-specific 2026–27 small-game window",
+      "scopeAndExceptions": "The calendar expressly distinguishes the open quail areas from western counties and eastern DNR lands with a closed season. Confirm the location and the annual guide’s daily limit before hunting.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pheasant",
+      "method": "Small-Game Methods",
+      "dates": "Nov. 7, 2026–Feb. 28, 2027.",
+      "status": "2026–27 statewide small-game window",
+      "scopeAndExceptions": "The general pheasant season is listed in the calendar; stocked-release sites, public-land access and the annual daily limit may add restrictions. The DNR’s stocked pheasant lottery hunt is a separate program.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident hunting license",
+      "fact": "The regular resident hunting license is listed at $35 for ages 16–64, $15 for juniors under 16 and $5 for seniors 65 and older. A license runs from issue through the next July 31, and additional stamps are required for specified deer, sika, migratory-bird and bear privileges.",
+      "sourceUrl": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Nonresident hunting license",
+      "fact": "The regular nonresident hunting license is listed at $160 for ages 16–64, $80 for juniors and $65 for seniors. A nonresident 3-Day Waterfowl and Small Game License is available for waterfowl and small game, but not deer, bear or turkey.",
+      "sourceUrl": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Archery, muzzleloader and sika stamps",
+      "fact": "Maryland requires an Archery Stamp for deer archery season, a Muzzleloader Stamp for deer muzzleloader season, and a Sika Deer Stamp for sika deer. A Bonus Antlered Deer Stamp is separate and cannot be used to take sika deer.",
+      "sourceUrl": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Migratory-bird stamps and HIP",
+      "fact": "All persons hunting migratory game birds, including doves, rails, snipe, waterfowl and woodcock, need the Maryland Migratory Game Bird Stamp and HIP permit. Waterfowl hunters also need the Federal Migratory Bird Hunting and Conservation Stamp, except hunters under 16 as provided by the agency rules.",
+      "sourceUrl": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education and apprentice option",
+      "fact": "First-time hunters must present a Certificate of Competency in Firearms and Hunting Safety unless an official exemption applies. First-time adults and junior hunters may use an Apprentice Hunting License after a short online safety course; the apprentice must hunt under direct supervision of a Maryland resident age 18 or older with a valid non-apprentice license.",
+      "sourceUrl": "https://dnr.maryland.gov/nrp/pages/hunter_education.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Deer and turkey tagging and check-in",
+      "fact": "Hunters must use Maryland’s Big Game Harvest Record and field-tag/check-in process for deer and turkey. The DNR directs hunters to the deer and turkey check-in system and provides the MD Outdoors route for licenses, tags and harvest reporting.",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/home.aspx",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "SERC Managed Deer Hunt lottery",
+      "dateOrStatus": "2026 application deadline Oct. 2; lottery drawing Oct. 9; hunt dates Nov. 28, Dec. 12, Dec. 19, 2026, and Jan. 9 and Jan. 23, 2027.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/publiclands/wmasouthern.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Stocked pheasant hunt lottery",
+      "dateOrStatus": "Applications accepted July 1–Oct. 2, 2026; winners listed by Oct. 23, 2026; stocked hunts Nov. 21–22, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/mentored-hunt-program.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "First Shot Mentored Hunt application",
+      "dateOrStatus": "2026 application deadline Sept. 9; event dates Oct. 30–31, 2026. The page states applications are closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/mentored-hunt-program.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Wye Island R3 early muzzleloader hunt",
+      "dateOrStatus": "2026 application deadline Oct. 4; three-day hunt Oct. 22–24, 2026. The page states applications are closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/mentored-hunt-program.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Wye Island R3 youth hunt",
+      "dateOrStatus": "2026 application deadline Oct. 15; youth hunt Nov. 14, 2026. The page states applications are closed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/mentored-hunt-program.aspx",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026–27 seasons calendar",
+      "title": "Maryland Hunting Seasons Calendar for 2026–2027",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Hunting-Seasons-Calendar.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2026–27 deer-season notice",
+      "title": "Maryland’s 2026-27 Archery Deer Hunting Season Opens September 11",
+      "url": "https://news.maryland.gov/dnr/2026/09/01/marylands-2026-27-archery-deer-hunting-season-opens-september-11/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "License requirements",
+      "title": "Maryland Hunting Licenses, Stamps and Permits",
+      "url": "https://dnr.maryland.gov/pages/service_hunting_license.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Waterfowl regulations",
+      "title": "Maryland Waterfowl Hunting",
+      "url": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/waterfowl.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Sea-duck zone",
+      "title": "Sea Duck Zone Description",
+      "url": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/seaducks.aspx",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Sunday deer hunting",
+      "title": "Sunday Deer Hunting 2026–2027",
+      "url": "https://dnr.maryland.gov/huntersguide/documents/sundaydeerhuntingcalendar.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "The official sources checked provide the statewide antlered white-tailed deer limit and archery sika limit, but not every method-specific or species bag table; confirm current white-tailed and sika rules, turkey, bear, waterfowl and small-game limits in the annual guide before hunting.",
+    "County-level Sunday deer openings, designated public-land lists and special shooting hours are date- and location-specific; verify the Sunday calendar and property rules for the exact hunt site.",
+    "Spring 2027 turkey applications, any managed-hunt lotteries not listed on the opened DNR pages, and dynamic quota or permit availability should be confirmed with Maryland DNR when announced.",
+    "Waterfowl zone boundaries, sea-duck offshore lines and Canada goose subzone rules are detailed in agency maps and tables; confirm the current map and guide before launch."
+  ],
+  "gear": []
+}

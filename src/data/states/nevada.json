@@ -1,0 +1,353 @@
+{
+  "slug": "nevada",
+  "name": "Nevada",
+  "sortOrder": 38,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Nevada hunting seasons 2026–27: draw-only big game in Units 011–291, weapon windows, turkey, waterfowl, dove, upland birds and small game dates.",
+  "homepageSummary": "Nevada’s 011–291 hunt units pair draw-only big-game tags with weapon-specific windows and broad upland and waterfowl seasons.",
+  "intro": "Nevada’s 2026–27 calendar is built around Hunt Units 011–291 and a limited-entry big-game tag system. There is no general over-the-counter big-game season: main tags are issued through the draw, with any second-draw or remaining-tag releases separately announced and inventory-limited. Hunters select weapon-specific archery, muzzleloader or any-legal-weapon windows, while turkey, waterfowl, dove, upland birds and small game follow separate statewide, county or waterfowl-zone rules. Squared bonus points improve draw odds but never guarantee a tag, and tag recipients owe a post-season questionnaire even if they did not hunt.",
+  "zoneNote": "Big-game dates are assigned by hunt unit and hunt number, not by a single statewide opening day; the official tables cover Units 011–291 and can split early, late, mid, county or property-specific hunts. Waterfowl uses Northeast, Northwest and South zones, with a separate Virgin Rivers/Moapa Valley schedule. Upland seasons are generally statewide except for listed unit, county, refuge, WMA or nonresident restrictions. Check the exact tag, unit boundary, quota, access permission and any current NDOW closure before traveling.",
+  "agency": {
+    "name": "Nevada Department of Wildlife",
+    "url": "https://www.ndow.org/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Mule Deer",
+      "method": "Any Legal Weapon",
+      "dates": "Oct. 5–Nov. 5, 2026 in Units 011–014, 022, 031–035, 041–046, 051, 065 and other listed groups; many units split early/late windows, while Units 015, 021 and 081 have later dates.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Antlered mule deer; one animal per tag. Unit-specific dates include Oct. 5–20 and Oct. 21–Nov. 5 in many unit groups, Dec. 11–Jan. 1 in Units 015 and 081, and other listed unit schedules. Big-game hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "A tag is required and is awarded through Nevada’s draw/remaining-tag systems; Unit 203 has special firearm restrictions under NAC 503.170.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Muzzleloader",
+      "dates": "Sept. 10–Oct. 4, 2026 in most listed units; Nov. 21–Dec. 10 in Unit 081; Nov. 10–Nov. 30 in Units 181–184; Dec. 1–15 in Units 201, 204, 202 and 205–208; other unit-specific exceptions apply.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Antlered mule deer; one animal per tag. Dates vary by unit group across Units 011–291, including Sept. 10–Sept. 30 in Units 101–109 and Sept. 10–Oct. 10 in Units 211–213. Big-game hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "Only the muzzleloader hunt method and equipment allowed by current Nevada regulations may be used; the tag remains unit and hunt specific.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Archery",
+      "dates": "The 2026–27 archery dates are unit-specific in the official table, including Aug. 10–Sept. 9 for many listed junior/archery combinations and separate regular archery windows by unit; consult the exact hunt number before hunting.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Antlered mule deer archery hunts are limited to the unit groups and dates printed in CR 25-07; one animal per tag and standard big-game shooting hours apply.",
+      "additionalRule": "Do not substitute an archery window for a muzzleloader or any-legal-weapon tag; weapon choice must match the drawn hunt.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Archery",
+      "dates": "Aug. 1–14, 2026 in Units 011–015, 031, 041–046, 051, 115, 131, 145, 163–164 and 221–223/241; Aug. 1–21 in many other listed unit groups.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Horns longer than ears; one animal per tag. Archery unit groups include 011–291 listings, with different Aug. 1–14 or Aug. 1–21 windows and county-specific Unit 144 notes.",
+      "additionalRule": "A 2026 amendment created early Aug. 15–26 and late Aug. 27–Sept. 7 any-legal-weapon hunts in Units 141, 143 and 151–156; do not confuse those with archery dates.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Muzzleloader",
+      "dates": "Aug. 15–21, 2026 in listed western and northern unit groups; Sept. 25–Oct. 4 in many other unit groups, including 021–022, 032–035, 061–114, 141–184, 203, 205–213 and 251.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Horns longer than ears; one animal per tag. Unit group and resident/nonresident hunt numbers control eligibility and dates.",
+      "additionalRule": "The amended table adds the Sept. 25–Oct. 4 muzzleloader window for Units 141, 143 and 151–156; verify the hunt number on the tag.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR25-07-Amendment-2-Season-Table-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Pronghorn Antelope",
+      "method": "Any Legal Weapon",
+      "dates": "Aug. 22–Sept. 7, 2026 in most horns-longer-than-ears unit groups; Units 202 and 204 are Oct. 15–30; amended Units 141, 143 and 151–156 split Aug. 15–26 and Aug. 27–Sept. 7.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Horns longer than ears; one animal per tag. Horns-shorter-than-ears hunts in listed units run Sept. 8–24, 2026, including junior hunt groups.",
+      "additionalRule": "Unit 144 contains separate Eureka and White Pine County portions in the table; read the applicable county footnote before hunting.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR25-07-Amendment-2-Season-Table-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Any Legal Weapon",
+      "dates": "Antlered elk 2026–27 dates include Sept. 17–30 in Unit 051, Oct. 5–21 and Oct. 22–Nov. 5 in Units 061/071, Oct. 22–Nov. 5 or Nov. 6–20 in many listed groups, and Nov. 21–Dec. 4 late windows in several units.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Antlered elk; one animal per tag. Units 011–291 are divided into early/late, county and special hunt groups; the official table also lists nonresident-specific hunt numbers.",
+      "additionalRule": "Elk depredation hunts have separate eligibility rules; Unit 251’s 2026–27 depredation hunt is listed as closed in the amended table.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Elk",
+      "method": "Any Legal Weapon",
+      "dates": "Spike elk windows include Sept. 17–Oct. 4 in Units 061–074, Sept. 21–Oct. 4 in listed 078/105–109 groups, Sept. 25–Oct. 4 in several 104/108/111–115/221–231 groups, and Dec. 5–Jan. 1 late windows in several units.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Spike elk; one animal per tag. Unit-specific early and late periods apply, with separate antlerless and nonresident hunt categories.",
+      "additionalRule": "Do not use spike-elk dates for antlered or antlerless elk tags; the draw hunt number determines the legal category.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Nelson (Desert) Bighorn Sheep",
+      "method": "Any Legal Weapon",
+      "dates": "Sept. 15, 2026–Jan. 1, 2027 in Units 131, 132 and 164; Unit 173 North is Sept. 1, 2026–Jan. 1, 2027 in the amended table; the nonresident Unit 213 hunt is closed.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Any ram; one animal per tag. Unit 173 North has a precise wilderness and road boundary, and management-ram hunts are separate once-in-a-lifetime categories.",
+      "additionalRule": "The amended regulation marks the nonresident Unit 213 hunt closed for 2026–27; verify quota and tag status before travel.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR25-07-Amendment-2-Season-Table-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California Bighorn Sheep",
+      "method": "Any Legal Weapon",
+      "dates": "Sept. 1–Nov. 10, 2026 in Units 011 and 013; Sept. 1–Oct. 31 in Unit 014 and Unit 068, with Unit 068 early Aug. 20–Sept. 30 and late Oct. 1–Nov. 10 hunts.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Any ram or separate management-ram categories; one animal per tag. The amended table provides resident and nonresident hunt distinctions and unit-specific periods.",
+      "additionalRule": "Management-ram categories are separate once-in-a-lifetime hunts and do not award bonus points to unsuccessful applicants under the cited rule.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR25-07-Amendment-2-Season-Table-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rocky Mountain Bighorn Sheep",
+      "method": "Any Legal Weapon",
+      "dates": "Sept. 1–Nov. 30, 2026 in Unit 091, with an interstate hunt involving Utah’s Box Elder/Pilot Mountain unit.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Any ram; one animal per tag. The interstate hunt permits Nevada hunters to hunt the listed Nevada and Utah areas, but Utah regulations govern while hunting in Utah.",
+      "additionalRule": "Confirm the interstate hunt boundary and carry the correct tag before crossing the state line.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mountain Goat",
+      "method": "Any Legal Weapon",
+      "dates": "2026–27 mountain goat dates are hunt-unit and tag specific in the official big-game season table; no single statewide window is published for every hunt.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Any goat; one animal per tag. Hunt number, unit group and quota control the legal dates and eligibility.",
+      "additionalRule": "Do not infer a date from another big-game species; check the exact drawn mountain-goat hunt in the current table.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Moose",
+      "method": "Any Legal Weapon",
+      "dates": "Sept. 1–Nov. 30, 2026 in Units 061, 062, 064, 066–068, 071–077, 081 and 101–103.",
+      "status": "2026–27 draw tag season",
+      "scopeAndExceptions": "Antlered moose; one animal per tag. Big-game shooting hours are one-half hour before sunrise to one-half hour after sunset.",
+      "additionalRule": "Within five days after harvest, the skull and any antlers must be personally presented to an NDOW representative for inspection.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery",
+      "dates": "Spring 2027 limited-entry hunts generally run from the last Saturday in March through the first Sunday in May; Unit 203 has Mar. 27–Apr. 4, Apr. 10–18 and Apr. 24–May 2, 2027 hunt periods. Unit 051 is last Saturday in March–first Sunday in May.",
+      "status": "2027 spring draw season",
+      "scopeAndExceptions": "Bearded turkey; one by tag only. Unit 203, 091, 101, 102/065, 103/108, 151/152, 154, 223/231, 241/242, 202/204, Pershing and 115 have separate quotas and periods; private-land permission may be necessary.",
+      "additionalRule": "The spring draw deadline is Jan. 25, 2027; a separate bonus-point-only deadline is Feb. 1, 2027. Hunting is prohibited in Great Basin National Park lands.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery",
+      "dates": "Fall 2026 limited-entry hunts: Nov. 1–30, 2026 in Pershing and Lincoln Counties; Unit 051 private-land fall hunt is Nov. 1–30, 2026.",
+      "status": "2026 fall draw season",
+      "scopeAndExceptions": "Either-sex turkey; one by tag only. The listed limited-entry hunts have resident and nonresident quotas; Unit 051 requires the applicable Paradise Valley landowner application process.",
+      "additionalRule": "The fall turkey application deadline was Aug. 10, 2026, with results due by Aug. 21, 2026.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning Dove",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Sept. 1–Oct. 30, 2026, statewide.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Mourning and white-winged dove singly or in aggregate; daily bag limit 15 and possession limit 45. Shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "The season is statewide, but WMA and special-area rules can add access or reservation requirements.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/03/CR-26-10-2026-2027-Migratory-Game-Bird-Season-and-Bag-NBWC-Approved-March-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and Mergansers",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Northeast Zone: Sept. 26–Dec. 1 and Dec. 12, 2026–Jan. 18, 2027; Northwest Zone: Oct. 17, 2026–Jan. 3, 2027 and Jan. 6–31, 2027; South Zone: Oct. 17–25 and Oct. 28, 2026–Jan. 31, 2027; Virgin Rivers: Oct. 31, 2026–Jan. 31, 2027.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "General duck daily/possession limit 7/21, including pintail 3/9, hen mallard or Mexican duck 2/6, redhead 2/6 and canvasback 2/6. Shooting hours are one-half hour before sunrise to sunset.",
+      "additionalRule": "Zone boundaries are county-based; Moapa Valley has a separate South Zone schedule in the regulation.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/03/CR-26-10-2026-2027-Migratory-Game-Bird-Season-and-Bag-NBWC-Approved-March-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Geese",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Canada/cackling geese and brant follow the Northeast, Northwest, South and Virgin Rivers waterfowl-zone windows from Sept. 26, Oct. 17 or Oct. 31, 2026 through Jan. 18, Jan. 31 or the applicable split end date; snow and Ross’ geese add zone-specific Feb. 22–Mar. 7, 2027 light-goose dates.",
+      "status": "2026–27 migratory-bird season",
+      "scopeAndExceptions": "Canada/cackling geese and brant daily/possession 5/15; white-fronted geese 6/18; snow and Ross’ geese 20/60. Ruby Valley is closed for snow and Ross’ geese, and listed WMAs are closed during the February light-goose segment.",
+      "additionalRule": "The February 22–March 7, 2027 light-goose segment removes the three-shell and recorded/amplified-call restrictions stated in the regulation.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/03/CR-26-10-2026-2027-Migratory-Game-Bird-Season-and-Bag-NBWC-Approved-March-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Sage-Grouse",
+      "method": "Shotgun",
+      "dates": "Sept. 19–27, 2026 in listed Units 051, 061, 062, 064, 071–076, 101–102, 154–155 and portions of 161–173; Sept. 19–20, 2026 in the separate listed unit groups.",
+      "status": "2026 upland-game season",
+      "scopeAndExceptions": "Daily bag limit 2 and possession limit 4. Closed to nonresidents. Units and county portions are enumerated in CR 26-13; shooting hours are sunrise to sunset.",
+      "additionalRule": "The Sheldon National Wildlife Refuge special hunt is a separate reservation hunt in Unit 033, Sept. 26–27, 2026, with 40 reservations.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar Partridge",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Oct. 17, 2026–Feb. 7, 2027, statewide except NAC 504.340 closures.",
+      "status": "2026–27 upland-game season",
+      "scopeAndExceptions": "Daily bag limit 6 and possession limit 18, singly or in aggregate with Hungarian partridge; shooting hours are sunrise to sunset.",
+      "additionalRule": "A youth-only chukar and Hungarian partridge season runs Sept. 26–Oct. 4, 2026, with a daily limit 6 and possession limit 18 for hunters 17 or younger accompanied by an adult at least 18.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California Quail",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Oct. 17, 2026–Feb. 7, 2027, statewide except NAC 504.340 closures.",
+      "status": "2026–27 upland-game season",
+      "scopeAndExceptions": "Daily bag limit 10 and possession limit 30; limit applies singly. Shooting hours are sunrise to sunset.",
+      "additionalRule": "The youth-only California quail season is Sept. 26–Oct. 4, 2026, with daily limit 10 and possession limit 30 for hunters 17 or younger accompanied by an adult at least 18.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Gambel’s Quail",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Oct. 17, 2026–Feb. 7, 2027, statewide except NAC 504.340 closures.",
+      "status": "2026–27 upland-game season",
+      "scopeAndExceptions": "Daily bag limit 5 and possession limit 15; limit applies singly. Shooting hours are sunrise to sunset.",
+      "additionalRule": "The youth-only Gambel’s quail season is Sept. 26–Oct. 4, 2026, with daily limit 5 and possession limit 15 for hunters 17 or younger accompanied by an adult at least 18.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rabbit",
+      "method": "Shotgun / Archery",
+      "dates": "White-tailed jackrabbits and cottontails: Nov. 1, 2026–the last day in February 2027, statewide except NAC 504.340 closures.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Daily bag limit 5 and possession limit 15, singly or in aggregate; pygmy rabbit season is closed. Shooting hours are sunrise to sunset.",
+      "additionalRule": "A youth rabbit season runs Sept. 26–Oct. 4, 2026, with daily limit 5 and possession limit 15 for hunters 17 or younger accompanied by an adult at least 18.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident base hunting licenses",
+      "fact": "NDOW lists a resident annual adult hunting license at $38, resident annual adult combination license at $75, resident youth combination license at $15, nonresident annual adult combination license at $155, and nonresident 1-day combination permit at $23. A hunting or combination license is required at age 12 or older for game birds and mammals.",
+      "sourceUrl": "https://www.ndow.org/apply-buy/apply-buy-hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game tags and draw system",
+      "fact": "Big-game hunting requires a tag in addition to a hunting license. Nevada distributes big-game tags through the computerized draw, second draw, first-come/first-served, eligible landowner, auction and raffle pathways described by NDOW. Bonus points are squared into additional draw entries, but do not guarantee a tag.",
+      "sourceUrl": "https://www.ndow.org/apply-buy/apply-buy-hunting/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Harvest tagging and mandatory questionnaire",
+      "fact": "A tag recipient must complete the online harvest questionnaire whether or not they hunted or harvested. Big-game questionnaires are due by 5 p.m. Pacific on Jan. 31 after the season, or Feb. 28 when the hunt ends on or after Jan. 31; spring wild turkey questionnaires are due May 31.",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education age and birth-date cutoff",
+      "fact": "Anyone born after Jan. 1, 1960 must provide proof of hunter education to purchase a Nevada hunting license; NDOW accepts qualifying cards or certificates from any U.S. state or Canadian province and prior licenses showing the hunter-education mark.",
+      "sourceUrl": "https://www.ndow.org/get-outside/hunter-education/",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Apprentice and mentored option",
+      "fact": "NDOW lists an annual apprentice hunting license for residents and nonresidents age 12 and older at $15, available at NDOW offices. Youths 14 and older with a valid license and parental permission may hunt unaccompanied with a rifle or shotgun subject to firearm restrictions.",
+      "sourceUrl": "https://www.ndow.org/apply-buy/apply-buy-hunting/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 big-game main draw",
+      "dateOrStatus": "Deadline was 11 p.m. Pacific on May 13, 2026; the 2026 main-draw result date was on or before May 29, 2026. Both dates have passed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring wild turkey draw",
+      "dateOrStatus": "Applications are due before 11 p.m. Pacific on Jan. 25, 2027; bonus-point-only applications are due before 11 p.m. Pacific on Feb. 1, 2027. Initial results are due on or before Feb. 12, 2027.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Big-game harvest questionnaire",
+      "dateOrStatus": "Tag recipients must submit the questionnaire by 5 p.m. Pacific on Jan. 31 following the hunt, or Feb. 28 for hunts ending on or after Jan. 31; submission is required even without hunting or harvest.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Spring wild turkey harvest questionnaire",
+      "dateOrStatus": "Spring wild turkey tag recipients must submit the questionnaire by 5 p.m. Pacific on May 31 following the spring hunt.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official big-game seasons regulation",
+      "title": "CR 25-07: 2025–2026 and 2026–2027 Big Game Hunting Seasons",
+      "url": "https://www.ndow.org/wp-content/uploads/2025/07/CR25-07-2025-2026-and-2026-2027-Big-Game-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official big-game amendment",
+      "title": "CR 25-07 Amendment #2: 2025–2026 and 2026–2027 Big Game Hunting Seasons",
+      "url": "https://www.ndow.org/wp-content/uploads/2026/01/CR25-07-Amendment-2-Season-Table-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official application and reporting deadlines",
+      "title": "CR 26-01: 2026 Application Deadlines, Draw Result Dates and 2027 Spring Turkey Dates",
+      "url": "https://www.ndow.org/wp-content/uploads/2026/01/CR-26-01-2026-2027-Application-Deadlines-Draw-Result-Dates-NBWC-Approved-January-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official migratory bird regulation",
+      "title": "CR 26-10: 2026–2027 Migratory Game Bird Seasons and Bag Limits",
+      "url": "https://www.ndow.org/wp-content/uploads/2026/03/CR-26-10-2026-2027-Migratory-Game-Bird-Season-and-Bag-NBWC-Approved-March-2026.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official upland and small-game regulation",
+      "title": "CR 26-13: 2026–2027 and 2027–2028 Upland Game, Rabbit and Wild Turkey Seasons",
+      "url": "https://www.ndow.org/wp-content/uploads/2026/07/CR26-13-Upland-Furbearer-Seasons.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official licenses and application guide",
+      "title": "NDOW Apply & Buy Hunting",
+      "url": "https://www.ndow.org/apply-buy/apply-buy-hunting/",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "Individual 2026–27 big-game hunt schedules, quotas, access boundaries and WMA or private-property restrictions must be confirmed against the exact drawn hunt and current NDOW notices; this file summarizes official tables rather than every hunt number.",
+    "Spring 2027 turkey hunt-period assignments are published for listed units, but local access, landowner permission, quota availability and any later NDOW announcement require confirmation before travel.",
+    "Dynamic remaining-tag inventory, draw outcomes, quota closures, waterfowl reservation availability and emergency changes are not fixed by this season summary and should be checked with NDOW or the licensing system."
+  ],
+  "gear": []
+}

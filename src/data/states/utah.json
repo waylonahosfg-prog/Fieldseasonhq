@@ -1,0 +1,337 @@
+{
+  "slug": "utah",
+  "name": "Utah",
+  "sortOrder": 37,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "Utah hunting seasons 2026–27: deer and elk units, Dedicated Hunter, turkey, waterfowl, upland birds, dove, small game, draw dates and permit rules.",
+  "homepageSummary": "Utah’s general-season and limited-entry units shape deer and elk permits, while Dedicated Hunter adds a service-based deer path.",
+  "intro": "Utah’s 2026–27 hunting calendar separates general-season deer and elk permits from limited-entry and once-in-a-lifetime draws. The state also layers in the Dedicated Hunter program, species permits, waterfowl zones and unit-specific hunt tables. Apply on time, match the permit to the exact unit and weapon, and complete required post-season reporting even when you did not harvest.",
+  "zoneNote": "Utah’s general-season buck deer and bull elk permits are tied to named units, while limited-entry and premium limited-entry hunts use separate draw-only unit tables and stricter permit terms. The Dedicated Hunter Program is a three-year, service-based general-season deer program that can provide all three general deer seasons while requiring conservation work. Waterfowl uses Northern and Southern duck zones plus separate goose areas; upland, turkey, antlerless and once-in-a-lifetime hunts can have their own boundaries and permit conditions. Use the Utah Hunt Planner and the hunt number on the permit, not just a unit name, before traveling. Big-game and antlerless permit holders must file a harvest survey within 30 days of the permit season end, or by Feb. 15 for hunts ending Jan. 16 or later.",
+  "agency": {
+    "name": "Utah Division of Wildlife Resources",
+    "url": "https://wildlife.utah.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Buck Deer",
+      "method": "Archery",
+      "dates": "General-season units: Aug. 15–Sept. 11, 2026; extended archery areas: Sept. 12–Oct. 15 or Sept. 12–Nov. 30, 2026, depending on area.",
+      "status": "2026 general-season and extended-archery permit season",
+      "scopeAndExceptions": "One buck deer in the unit and season printed on the permit. The extended areas and closing dates differ by named area; the permit must authorize the hunt and the annual archery ethics course is required for extended archery.",
+      "additionalRule": "Limited-entry archery permit holders who do not harvest may use eligible extended archery areas, but must report within 30 days of the limited-entry permit season end.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Buck Deer",
+      "method": "Muzzleloader",
+      "dates": "General-season and restricted muzzleloader: Sept. 23–Oct. 1, 2026.",
+      "status": "2026 general-season muzzleloader permit season",
+      "scopeAndExceptions": "One buck deer in the unit listed on the permit; restricted muzzleloader hunts apply only in the specified restricted-weapon units and equipment must meet the guidebook definition.",
+      "additionalRule": "A harvest survey is mandatory for every drawn buck deer permit, even when no deer is harvested.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Buck Deer",
+      "method": "Any Legal Weapon",
+      "dates": "Early general-season rifle units: Oct. 7–11, 2026; regular general-season rifle: Oct. 17–25, 2026; restricted rifle units: Oct. 17–25, 2026.",
+      "status": "2026 general-season and limited-entry unit schedule",
+      "scopeAndExceptions": "One buck deer in the unit and hunt printed on the permit. Early rifle dates apply only to the listed early units; limited-entry, premium limited-entry, HAMSS and multiseason permits have separate hunt tables and dates.",
+      "additionalRule": "The exact hunt number and unit boundary control; a general-season permit does not authorize a limited-entry unit.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Bull Elk",
+      "method": "Archery",
+      "dates": "Any-bull units: Aug. 15–Sept. 16, 2026; spike units: Aug. 15–Sept. 4, 2026; extended archery dates vary by named area, including Aug. 15–Dec. 15 or Jan. 31, 2027.",
+      "status": "2026 general-season and extended-archery permit season",
+      "scopeAndExceptions": "One bull elk under the class and unit authorized by the permit. Spike units and any-bull units are different; extended archery areas and closing dates are area-specific.",
+      "additionalRule": "An extended archery ethics course is required, and a general-season archery permit holder must report after the extended season closes if using that extension.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Bull Elk",
+      "method": "Any Legal Weapon",
+      "dates": "Any-bull early rifle: Oct. 3–9, 2026; any-bull late rifle: Oct. 10–16, 2026; spike-unit rifle: Oct. 3–15, 2026.",
+      "status": "2026 general-season rifle permit season",
+      "scopeAndExceptions": "One bull elk in the authorized unit and class. Any-bull and spike-unit permits are not interchangeable; youth and limited-entry hunt schedules are separate.",
+      "additionalRule": "The general-season bull elk harvest survey is mandatory even if the permit holder did not hunt or harvest.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Bull Elk",
+      "method": "Muzzleloader",
+      "dates": "Any-bull and spike-unit muzzleloader: Oct. 28–Nov. 5, 2026.",
+      "status": "2026 general-season muzzleloader permit season",
+      "scopeAndExceptions": "One bull elk in the unit and antler class printed on the permit; the permit and unit table determine whether any-bull or spike rules apply.",
+      "additionalRule": "Do not assume a muzzleloader permit is valid in an extended archery area or a different elk unit.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Buck Pronghorn",
+      "method": "Archery / Any Legal Weapon",
+      "dates": "Statewide sportsman-permit example: archery Aug. 15–31, 2026; any legal weapon Sept. 1–Nov. 15, 2026. Regular limited-entry hunt dates are hunt-number and unit specific.",
+      "status": "2026 permit-only pronghorn season",
+      "scopeAndExceptions": "One buck pronghorn under the valid permit; open units, weapon and dates on the permit control. The sportsman dates are not a statewide regular-season authorization.",
+      "additionalRule": "Pronghorn is a limited-entry species in the big-game application structure; verify the drawn hunt and Hunt Planner boundary.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Once-in-a-Lifetime Big Game",
+      "method": "Any Legal Weapon by Permit",
+      "dates": "Statewide sportsman-permit examples: bull moose and bison Aug. 1 or Sept. 1–Nov. 15, 2026 depending on species; bighorn sheep and mountain goat Sept. 1–Dec. 31, 2026. Regular hunt dates are permit and unit specific.",
+      "status": "2026 once-in-a-lifetime and sportsman permits",
+      "scopeAndExceptions": "Species, unit, weapon, sex/class and one-animal limit are controlled by the drawn or issued permit. The listed sportsman dates are examples and open-unit restrictions apply.",
+      "additionalRule": "Once-in-a-lifetime applicants can draw no more than one such species permit per year under the application rules.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Archery / Any Legal Weapon by Permit",
+      "dates": "Fall management harvest: Oct. 1, 2026–Feb. 28, 2027; spring limited-entry: Apr. 10–29, 2027; spring general season: May 3–31, 2027; youth spring hunt: Apr. 30–May 2, 2027.",
+      "status": "2026 fall and 2027 spring turkey seasons",
+      "scopeAndExceptions": "Fall permits cover selected areas in four regions and allow up to three permits per hunter, including no more than one either-sex permit. Spring limited-entry is unit-specific; spring general is statewide and allows one bearded turkey on the permit.",
+      "additionalRule": "Spring general-season permits are available beginning March 11, 2027 at 8 a.m.; limited-entry hunters must use the unit on the permit.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Archery",
+      "dates": "Nov. 7–Dec. 6, 2026.",
+      "status": "2026 upland-game season",
+      "scopeAndExceptions": "Statewide season subject to the guidebook’s area, WMA and youth-hunt provisions; daily and possession limits are species and sex specific in the upland table.",
+      "additionalRule": "Confirm public-land or WMA restrictions and any sponsored youth or beginner hunt conditions before hunting.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California and Gambel’s Quail",
+      "method": "Shotgun / Archery",
+      "dates": "Nov. 7–Dec. 31, 2026.",
+      "status": "2026 upland-game season",
+      "scopeAndExceptions": "Statewide season under the upland-game table; daily and possession limits apply in aggregate as specified by the current guidebook and may be narrower on WMAs.",
+      "additionalRule": "Use the official boundary and property rules before hunting public land.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar and Gray Partridge",
+      "method": "Shotgun / Archery",
+      "dates": "Sept. 26, 2026–Feb. 15, 2027.",
+      "status": "2026–27 upland-game season",
+      "scopeAndExceptions": "Statewide season; daily and possession limits are shared or species-specific as stated in the upland-game table, with additional WMA restrictions possible.",
+      "additionalRule": "Carry the license and follow any closed-area or access restrictions for the property being hunted.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dusky and Ruffed Grouse",
+      "method": "Shotgun / Archery",
+      "dates": "Sept. 1–Dec. 31, 2026.",
+      "status": "2026 upland-game season",
+      "scopeAndExceptions": "Statewide season with the daily and possession limits in the upland-game table; species identification and local closures remain the hunter’s responsibility.",
+      "additionalRule": "A Utah hunting or combination license is required; the guidebook does not require HIP for this upland species.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Cottontail Rabbit",
+      "method": "Shotgun / Rimfire / Archery",
+      "dates": "Sept. 1, 2026–Feb. 28, 2027.",
+      "status": "2026–27 small-game season",
+      "scopeAndExceptions": "Statewide season and the daily and possession limits in the small-game table apply; closed areas and property-specific restrictions can be more restrictive.",
+      "additionalRule": "Jackrabbit is a separate year-round season; identify the species before harvest or transport.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning Dove and White-Winged Dove",
+      "method": "Shotgun / Falconry",
+      "dates": "Sept. 1–Oct. 30, 2026.",
+      "status": "2026 migratory-bird season",
+      "scopeAndExceptions": "Daily and possession limits follow the migratory-game-bird table; HIP registration is required for all ages, and public land or WMA rules may add restrictions.",
+      "additionalRule": "A federal duck stamp is not a general dove requirement, but HIP registration is required before hunting migratory birds.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks, Mergansers and Coots",
+      "method": "Shotgun / Nontoxic Shot",
+      "dates": "Northern Zone: Oct. 3, 2026–Jan. 16, 2027; Southern Zone: Oct. 10, 2026–Jan. 23, 2027. Scaup have separate closing dates of Dec. 27, 2026 (north) and Jan. 23, 2027 (south).",
+      "status": "2026–27 two-zone waterfowl season",
+      "scopeAndExceptions": "Duck and merganser daily limit is 7 with species caps; possession is three times daily. Coot daily limit is 25 and possession is 75. Zone boundaries are county-based and defined in the guidebook.",
+      "additionalRule": "All ages need HIP registration; hunters 16 and older need a federal duck stamp, and WMA or refuge rules may be narrower.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Dark and White-Fronted Geese",
+      "method": "Shotgun / Nontoxic Shot",
+      "dates": "Dark goose dates vary by goose area: Eastern Box Elder Oct. 3, 2026–Jan. 16, 2027; Northern Oct. 3–10 and Oct. 26, 2026–Jan. 31, 2027; Southern Oct. 10, 2026–Jan. 23, 2027; Wasatch Front Oct. 3–10 and Nov. 10, 2026–Feb. 15, 2027.",
+      "status": "2026–27 goose-area season",
+      "scopeAndExceptions": "Dark geese daily limit is 5 and possession 15; white-fronted geese daily limit is 6 and possession 18. Area boundaries and youth dates differ by goose area.",
+      "additionalRule": "HIP, a federal duck stamp for hunters 16 and older, nontoxic shot and area-specific WMA closures apply.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Light Geese",
+      "method": "Shotgun / Nontoxic Shot",
+      "dates": "Eastern Box Elder, Northern and Wasatch Front areas: Oct. 15–Dec. 22, 2026 and Feb. 1–Mar. 10, 2027; Southern area: Oct. 26–Dec. 15, 2026 and Jan. 15–Mar. 10, 2027.",
+      "status": "2026–27 light-goose season",
+      "scopeAndExceptions": "Snow, blue and Ross’s geese; daily limit is 20 and possession limit 60. Listed refuges and WMAs close to light-goose hunting at area-specific times, and Millard County is closed Feb. 15–28, 2027.",
+      "additionalRule": "Verify the goose area and closure list before each hunt; HIP and federal duck-stamp requirements apply as specified.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Tundra Swan",
+      "method": "Shotgun / Nontoxic Shot by Permit",
+      "dates": "Oct. 3–Dec. 13, 2026.",
+      "status": "2026 permit-only migratory-bird season",
+      "scopeAndExceptions": "Permit, HIP and federal duck stamp are required; the permit boundary and one-bird limit/check-in rules in the guidebook control. A swan must be checked in within 72 hours if harvested.",
+      "additionalRule": "The annual swan orientation course is required before applying for a permit or preference point.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Black Bear",
+      "method": "Permit-Authorized Harvest / Pursuit",
+      "dates": "2026 harvest-objective examples: Beaver Sept. 1–Oct. 25; Book Cliffs, Bitter Creek/South Aug. 15–Oct. 1; Boulder/Kaiparowits July 6–31 and Sept. 1–Oct. 25; Chalk Creek/East Canyon/Morgan-South Rich Mar. 28–May 25, Aug. 1–31 and Nov. 2–8. Pursuit windows on non-restricted units: spring Mar. 28–May 25, summer July 6–31, fall Nov. 2–8; restricted units have early/late summer dates July 6–16 and July 18–31.",
+      "status": "2026 unit-specific harvest and pursuit windows",
+      "scopeAndExceptions": "Only one permit to harvest a black bear may be held per hunter in 2026. Limited-entry/multiseason permits authorize one bear in the specified area and season; a harvest-objective permit authorizes one bear on an open harvest-objective unit until the season ends or its objective is met. Dates and methods are unit- and permit-specific. A pursuit permit does not authorize harvest.",
+      "additionalRule": "Check the DWR harvest-objective closure status before hunting; unit closures take effect after the daily update. The 2026 bear draw application deadline was Feb. 24 at 11 p.m. MST; results were available by Mar. 5 and remaining permits went on sale Mar. 10.",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident base hunting license",
+      "fact": "Every Utah hunter needs a valid hunting or combination license. The 2026 fee page lists a resident one-year basic hunting license at $40 for ages 18–64 and a nonresident one-year basic hunting license at $144 for age 18 and older; licenses are generally valid 365 days.",
+      "sourceUrl": "https://wildlife.utah.gov/fees",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Species permits and federal waterfowl stamp",
+      "fact": "Many big-game, turkey and selected upland or migratory hunts require a separate permit in addition to the base license. Migratory-bird hunters of all ages need HIP registration, and waterfowl hunters age 16 and older need a federal duck stamp.",
+      "sourceUrl": "https://wildlife.utah.gov/waterfowl",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Tagging and mandatory harvest reporting",
+      "fact": "Big-game and antlerless permit holders must complete a harvest report even if they did not hunt or harvest. Reports are due within 30 days of the permit season end, or by Feb. 15 for hunts ending Jan. 16 or later; physical tagging and species-specific check-in rules also apply.",
+      "sourceUrl": "https://wildlife.utah.gov/harvest",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education age and birth-date cutoff",
+      "fact": "A basic Utah-approved hunter education course is required before obtaining a Utah hunting license if the applicant was born after Dec. 31, 1965. Utah recognizes approved out-of-state certifications through its transfer process.",
+      "sourceUrl": "https://wildlife.utah.gov/huntereducation",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Trial Hunting Program and mentored option",
+      "fact": "Utah’s Trial Hunting Program lets a person apply at age 11 and hunt at age 12 or older for up to three years before hunter education, while accompanied and directly supervised by a licensed hunter age 21 or older. Trial hunters can obtain general-season deer and elk and listed turkey, bear and bird permits, but not limited-entry, once-in-a-lifetime, Dedicated Hunter or sportsman drawing permits.",
+      "sourceUrl": "https://wildlife.utah.gov/trialhunting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Dedicated Hunter program",
+      "fact": "The Dedicated Hunter Program is a three-year, service-based general-season deer program. Participants complete a conservation ethics course, perform at least 32 approved volunteer hours during the three-year period, and may harvest a deer in two of the three years while using the program permit across general archery, muzzleloader and rifle seasons.",
+      "sourceUrl": "https://wildlife.utah.gov/dedicatedhunters",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 big-game drawing, bonus and preference points",
+      "dateOrStatus": "The main 2026 big-game application period was March 19–April 23, 2026. A second opportunity to apply for eligible big-game bonus or preference points was June 9–23, 2026; both windows have passed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Dedicated Hunter application and results",
+      "dateOrStatus": "Dedicated Hunter applications were accepted March 19–April 23, 2026, with results available by May 31, 2026. The 2026 dates have passed; future dates require the next official application guidebook.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Big-game and antlerless harvest report",
+      "dateOrStatus": "Submit within 30 days after the hunting season printed on the permit. For hunts ending Jan. 16 or later, the report is due Feb. 15, whether or not an animal was harvested; late reporting can cause next-season ineligibility or a fee.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wildlife.utah.gov/harvest",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "2027 spring general-season turkey permit",
+      "dateOrStatus": "Spring general-season turkey permits become available March 11, 2027 at 8 a.m. The spring general season runs May 3–31, 2027; limited-entry and CWMU hunt-specific schedules must be checked in the permit and Hunt Planner.",
+      "relevantYear": "2027",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "applicationOrDeadline": "2026 black bear limited-entry and pursuit permit draw",
+      "dateOrStatus": "Applications and bonus-point requests were due Feb. 24, 2026 at 11 p.m. MST; results were available by Mar. 5 and any remaining permits went on sale Mar. 10. The 2026 dates have passed.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 big-game field regulations",
+      "title": "Utah Big Game Field Regulations Guidebook — 2026",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2026 big-game application guidebook",
+      "title": "Utah Big Game Application Guidebook — 2026",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2026–27 game-bird regulations",
+      "title": "Utah Waterfowl, Upland Game and Turkey Guidebook — 2026–27",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official hunter education and trial hunting",
+      "title": "Utah DWR Hunter Education Overview",
+      "url": "https://wildlife.utah.gov/huntereducation",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official harvest reporting",
+      "title": "Report Your Game Harvest — Utah DWR",
+      "url": "https://wildlife.utah.gov/harvest",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official black bear regulations",
+      "title": "Utah Black Bear, Cougar and Furbearer Guidebook — 2026",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "Exact limited-entry, CWMU, antlerless, once-in-a-lifetime, black bear, cougar, bison, youth and other hunt-specific schedules remain permit-, unit-, weapon- and boundary-specific; confirm the hunt number and current Utah Hunt Planner listing before hunting.",
+    "The official sources checked publish 2027 spring turkey dates and the March 11 general-season permit release, but any later spring 2027 corrections, special hunts, permit inventory or local closures require confirmation with DWR.",
+    "Waterfowl management area, national wildlife refuge, private-land, access and emergency closure rules can be more restrictive than the statewide or zone summaries above; confirm local conditions before each hunt.",
+    "Future 2027 bonus/preference-point, Dedicated Hunter and sportsman application dates were not published in the 2026–27 materials checked and are pending the next official DWR calendar or guidebook."
+  ],
+  "gear": []
+}

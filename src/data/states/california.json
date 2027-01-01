@@ -1,0 +1,377 @@
+{
+  "slug": "california",
+  "name": "California",
+  "sortOrder": 39,
+  "year": "2026–27",
+  "verifiedOn": "2026-12-09",
+  "metaDescription": "California 2026–27 hunting seasons: deer zones A–X, bear, turkey, dove, upland birds, waterfowl splits, small game, licenses and reporting now.",
+  "homepageSummary": "California’s 2026–27 calendar combines deer zone dates, split waterfowl and upland-bird seasons, and strict tag reporting.",
+  "intro": "California hunting is a map-and-tag exercise. Deer seasons run through A, B, C, D and X zones with separate additional hunts, while waterfowl and upland birds use their own zone splits and species tables. CDFW also requires nonlead ammunition for taking any wildlife with a firearm statewide and requires hunters to complete the applicable tag or harvest report even when a tagged hunt produces no harvest.",
+  "zoneNote": "Deer tags are tied to A, B, C, D or X hunt zones, and the 2026 approved tables include archery and general windows plus separately listed additional hunts. Waterfowl dates differ among the Northeastern, Southern San Joaquin Valley, Southern California, Colorado River and Balance of State zones, with special management areas layered over those dates. Quail also has Q1–Q3 boundaries, and band-tailed pigeon has North and South zones. Confirm the exact hunt, unit, wildlife area and current booklet revision before traveling.",
+  "agency": {
+    "name": "California Department of Fish and Wildlife",
+    "url": "https://wildlife.ca.gov/"
+  },
+  "seasonFacts": [
+    {
+      "species": "Black-Tailed Deer",
+      "method": "Archery / General",
+      "dates": "A Zone: archery July 11–August 2, 2026; general August 8–September 20, 2026.",
+      "status": "2026 approved A-Zone season",
+      "scopeAndExceptions": "A-Zone South and North units; quota shown by unit in the approved table. Deer tag and zone validity rules apply; daily and season limits are set by the applicable deer regulation and tag.",
+      "additionalRule": "Use the approved zone table and current deer regulations for legal deer, tag validity and method restrictions; statewide nonlead ammunition applies to firearm take.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168214&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black-Tailed Deer",
+      "method": "Archery / General",
+      "dates": "B Zones: B-1, B-2, B-3 and B-5 archery August 15–September 6 and general September 19–October 25, 2026; B-4 archery July 25–August 16 and general August 22–September 27; B-6 archery August 15–September 6 and general September 19–October 18.",
+      "status": "2026 approved B-Zone seasons",
+      "scopeAndExceptions": "B-zone tags are valid during the archery or general season in any B zone; the approved table lists 35,000 tags for each B zone. Deer tag limits and legal deer rules apply.",
+      "additionalRule": "B-zone tag validity is group-wide, but the selected zone’s dates still control the hunt; use nonlead ammunition for firearm take.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168214&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "General / Archery hunt-specific",
+      "dates": "C Zones: general September 19–October 18 (C-1), September 19–October 25 (C-2 and C-3), and September 19–October 4, 2026 (C-4); C-zone archery is listed through separate A-1 hunt rules.",
+      "status": "2026 approved C-Zone seasons",
+      "scopeAndExceptions": "C-zone tags are valid during the general season in any C zone; the approved table lists 8,150 tags per C zone. Archery dates are hunt-specific rather than a single C-zone date.",
+      "additionalRule": "Check the A-1 archery hunt entry and the current deer regulations before using archery equipment in C zones; nonlead ammunition is mandatory for firearms.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168214&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Archery / General",
+      "dates": "D Zones: D-3–D-5 archery August 15–September 6 and general September 26–November 1, 2026; D-6, D-7, D-8, D-9 and D-10 general seasons run September 19–November 1, September 19–November 1, September 26–October 25, September 26–October 25 and September 26–October 25, respectively, with archery August 15–September 6.",
+      "status": "2026 approved D-Zone seasons",
+      "scopeAndExceptions": "D3-5 tags are valid in D-3, D-4 or D-5; D-6 through D-10 have separate quotas and zone dates. The table’s tag quotas and hunt-specific legal deer rules apply.",
+      "additionalRule": "D-11 through D-19 have later, separate dates; do not substitute a D-zone date for another zone. Firearms require nonlead ammunition statewide.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168214&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "General / Archery hunt-specific",
+      "dates": "X Zones: general dates range from September 19–October 12 through October 17–November 8, 2026, by X-1 through X-12 zone; each zone’s approved table entry controls, with archery handled by the listed A-series hunt.",
+      "status": "2026 approved X-Zone seasons",
+      "scopeAndExceptions": "X-1, X-2, X-3a, X-3b, X-4, X-5a, X-5b, X-6a, X-6b, X-7a, X-7b, X-8, X-9a, X-9b, X-9c, X-10 and X-12 have individual dates and quotas; X-zone tags are general-season only in the table.",
+      "additionalRule": "Use the exact X-zone entry and associated archery hunt code; firearm hunters must use certified nonlead ammunition.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168214&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mule Deer",
+      "method": "Additional hunts / Muzzleloader / Apprentice",
+      "dates": "Published 2026 additional hunts include G-1 October 24–November 1, G-3 and G-6 December 5–20 and December 5–13, M-3 November 21–29, M-6 December 19–31, and listed J-series apprentice hunts from September 19 through December 31, 2026.",
+      "status": "2026 approved additional-hunt schedule",
+      "scopeAndExceptions": "Hunt-specific quotas, sex restrictions, military-only eligibility, apprentice status and hunt-day restrictions apply. The full table contains G, M, MA and J hunts; a tag for one hunt is not interchangeable with another.",
+      "additionalRule": "Additional-hunt dates and parameters are hunt-specific; firearm hunts must use nonlead ammunition and hunters must follow the issued tag and hunt instructions.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168215&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Black Bear",
+      "method": "Archery / General",
+      "dates": "Archery August 15–September 6, 2026 in all bear zones. General season opens with general deer seasons in A, B, C, D, X8, X9A, X9B, X10 and X12, and October 10, 2026 in remaining X zones; all close December 27, 2026 unless the statewide reported-take closure occurs earlier.",
+      "status": "2026 bear season",
+      "scopeAndExceptions": "One legal bear per day; possession limit is twice the daily bag. Hunter must be at least 12 and hold a bear tag and hunting license; CDFW may close at 1,700 reported bears.",
+      "additionalRule": "Report a successful bear immediately; unsuccessful bear-tag holders must report by February 1 of the license year.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Pig",
+      "method": "Archery / Rifle / Muzzleloader / Shotgun / Pistol",
+      "dates": "Year-round under the 2026–27 license-year validation: July 1, 2026–June 30, 2027.",
+      "status": "Year-round 2026–27 license-year opportunity",
+      "scopeAndExceptions": "Wild Pig Validation is required; there is no daily bag or possession limit. The validation is valid for the license year July 1–June 30, and the annual report records take by month and county.",
+      "additionalRule": "Knives and spears are not legal methods for wild pigs; successful validation holders report at the end of the license year with monthly and county harvest information.",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Wild Turkey",
+      "method": "Shotgun / Bow / Crossbow",
+      "dates": "Fall: November 14–December 13, 2026. Spring general: March 27–May 2, 2027. Spring archery only: May 3–16, 2027. Additional junior: March 20–21 and May 3–16, 2027.",
+      "status": "2026–27 statewide season table",
+      "scopeAndExceptions": "Fall daily bag is one either-sex turkey and possession limit is two per season. Spring daily bag is one bearded turkey and the combined spring possession limit is three per season.",
+      "additionalRule": "Upland Game Bird Validation is required for adults taking upland game birds; nonlead ammunition applies to any firearm take.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ring-Necked Pheasant",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "General statewide November 14–December 27, 2026; archery October 10–November 1 and December 28, 2026–January 24, 2027; falconry August 15, 2026–February 28, 2027.",
+      "status": "2026–27 statewide season table",
+      "scopeAndExceptions": "General daily bag is two males for the first two days, then three males; possession is triple the daily bag. Archery bag may contain no more than one female; falconry birds may be either sex.",
+      "additionalRule": "Adult upland hunters need the Upland Game Bird Validation; all firearm take requires nonlead ammunition.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "California Quail and Mountain Quail",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "Q1 mountain quail only September 12–October 16, 2026, then all quail October 17, 2026–January 31, 2027; Q2 all quail September 26, 2026–January 31, 2027; Q3 all quail October 17, 2026–January 31, 2027. Archery August 15–September 4; falconry August 15, 2026–February 28, 2027.",
+      "status": "2026–27 Q-zone season table",
+      "scopeAndExceptions": "Quail daily bag is 10 and possession is triple the daily bag. Q1–Q3 boundaries and the Mojave National Preserve junior early season are separate; consult the zone map.",
+      "additionalRule": "A junior early season is October 3–4, 2026 in Mojave National Preserve; adult upland validation and statewide nonlead rules apply as applicable.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Chukar",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "General statewide October 17, 2026–January 31, 2027; archery August 15–September 4, 2026; falconry August 15, 2026–February 28, 2027.",
+      "status": "2026–27 statewide season table",
+      "scopeAndExceptions": "Daily bag is six and possession is triple the daily bag. General season is statewide subject to land-access and any current area restriction.",
+      "additionalRule": "Upland Game Bird Validation is required for adults; firearm take requires nonlead ammunition.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Sooty (Blue) and Ruffed Grouse",
+      "method": "Shotgun / Archery / Falconry",
+      "dates": "General September 12–October 12, 2026; archery August 15–September 4, 2026; falconry August 15, 2026–February 28, 2027.",
+      "status": "2026–27 grouse season table",
+      "scopeAndExceptions": "Daily bag is two, all one species or mixed, and possession is triple the daily bag. Zone map controls the hunt area.",
+      "additionalRule": "Adults need the Upland Game Bird Validation; nonlead ammunition is required for firearm take.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Mourning Dove and White-Winged Dove",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "Statewide September 1–15 and November 14–December 28, 2026.",
+      "status": "2026–27 statewide dove season",
+      "scopeAndExceptions": "Daily bag is 15, of which no more than 10 may be white-winged doves; possession is triple the daily bag. Spotted and ringed turtle doves have no limit; Eurasian collared-dove is open year-round with no limit.",
+      "additionalRule": "HIP Validation is required for dove; firearm take is subject to the statewide nonlead ammunition mandate.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Band-Tailed Pigeon",
+      "method": "Shotgun / Migratory-bird methods",
+      "dates": "North Zone September 19–27, 2026; South Zone December 19–27, 2026.",
+      "status": "2026–27 two-zone season",
+      "scopeAndExceptions": "Daily bag is two and possession is triple the daily bag. The North/South zone map controls where each segment applies.",
+      "additionalRule": "HIP Validation is required; use the zone map and current shooting-time rules before hunting.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Ducks and Scaup",
+      "method": "Waterfowl methods",
+      "dates": "Ducks: Northeastern Zone October 3, 2026–January 13, 2027; Southern San Joaquin Valley, Southern California and Balance of State October 24, 2026–January 31, 2027; Colorado River October 23, 2026–January 31, 2027. Scaup dates are later starts by zone: November 7 in the southern, Colorado River and Balance zones, and October 3 with a November 29 break in the Northeastern Zone.",
+      "status": "2026–27 zone-split waterfowl season",
+      "scopeAndExceptions": "Daily duck bag is seven with species caps including mallard, pintail, canvasback, redhead and scaup; possession is triple the daily bag. Northeastern dates and scaup split differ from other zones.",
+      "additionalRule": "California Duck Validation, Federal Duck Stamp for age 16+, HIP Validation and applicable entry permits are required.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Waterfowl",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Geese",
+      "method": "Waterfowl methods",
+      "dates": "Regular goose windows vary by zone: Northeastern October 3, 2026–January 10, 2027; Southern San Joaquin Valley and Southern California October 24, 2026–January 31, 2027; Colorado River October 23, 2026–January 31, 2027; Balance of State October 24, 2026–January 31, 2027, plus listed early and late segments.",
+      "status": "2026–27 zone-split goose season",
+      "scopeAndExceptions": "Daily limits are zone-specific: 30 in the Northeastern, Southern San Joaquin Valley and Balance zones, 23 in Southern California and 24 in Colorado River, with white/dark goose sublimits; possession is triple the daily bag.",
+      "additionalRule": "Special management areas, late seasons and white-fronted goose sublimits can narrow the general zone rule; use the waterfowl table and current booklet.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Waterfowl",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Coots and Moorhens",
+      "method": "Waterfowl methods",
+      "dates": "Concurrent with the applicable 2026–27 duck season in California’s waterfowl zones.",
+      "status": "2026–27 concurrent waterfowl season",
+      "scopeAndExceptions": "Statewide daily bag is 25 and possession is 75. The applicable duck-zone opening and closing dates control.",
+      "additionalRule": "HIP Validation, California Duck Validation and Federal Duck Stamp requirements apply as stated for waterfowl; check entry permits on state-operated areas.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Waterfowl",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Tree Squirrel",
+      "method": "General / Archery / Falconry",
+      "dates": "General September 12, 2026–January 31, 2027; archery/falconry only August 1–September 11, 2026.",
+      "status": "2026–27 small-game mammal season",
+      "scopeAndExceptions": "Daily and possession limits are four. The tree-squirrel zone map and full mammal regulations control the area and legal methods.",
+      "additionalRule": "A California hunting license is required; firearm take is subject to statewide nonlead ammunition rules.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Small-Game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Rabbits and Varying Hare",
+      "method": "General / Falconry",
+      "dates": "General July 1, 2026–January 31, 2027; falconry only February 1–March 21, 2027.",
+      "status": "2026–27 small-game mammal season",
+      "scopeAndExceptions": "Daily bag is five and possession is 10. The general mammal regulation and land-access rules apply.",
+      "additionalRule": "A hunting license is required; use extra disease precautions in affected counties identified by the agency.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Small-Game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "species": "Jackrabbit",
+      "method": "General",
+      "dates": "Open all year during the 2026–27 record.",
+      "status": "Year-round small-game mammal opportunity",
+      "scopeAndExceptions": "No daily bag or possession limit is listed on CDFW’s 2026–27 small-game summary; general mammal regulations, access rules and lawful methods still apply.",
+      "additionalRule": "A California hunting license is required; statewide nonlead ammunition rules apply when a firearm is used to take wildlife.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Small-Game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Elk",
+      "method": "Archery / General Methods by Hunt Code",
+      "dates": "2026 hunt examples: Central Coast Tule bull archery Sept. 1–30; Bear Valley Tule bull general methods Oct. 10–18; Fort Hunter Liggett Tule bull Period 3 Dec. 22, 2026–Jan. 3, 2027.",
+      "status": "2026 draw-only, hunt-code-specific season",
+      "scopeAndExceptions": "Elk tags are issued through the big-game drawing; one elk per tag. Zone, subspecies, sex class, access area, weapon and dates are controlled by the hunt code, not by one statewide season.",
+      "additionalRule": "Review the exact hunt description and access rules before travel; nonlead ammunition is required for firearm take statewide.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline&inline"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Pronghorn Antelope",
+      "method": "Archery / General Methods by Hunt Code",
+      "dates": "2026 archery examples in Zones 2, 4, 5 and 6: Aug. 8–16. Zone 1 Mount Dome general-methods hunt: Aug. 22–30; other zones and hunt codes have separate dates.",
+      "status": "2026 draw-only zone and hunt-code season",
+      "scopeAndExceptions": "Pronghorn tags are issued through the big-game drawing; the listed hunt code controls zone, legal animal (typically buck), quota, method and hunt dates. There is no single statewide pronghorn window.",
+      "additionalRule": "Use nonlead ammunition for firearm take; confirm the tag’s specific zone and access details.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline&inline"
+    },
+    {
+      "verifiedOn": "2026-12-09",
+      "species": "Bighorn Sheep",
+      "method": "Any Legal Weapon by Draw Tag",
+      "dates": "2026 examples: Zones 1–4, 6, 8 and 9 Dec. 5, 2026–Feb. 7, 2027; Zone 5 Dec. 19, 2026–Feb. 21, 2027; Zone 7 Period 1 Aug. 15–Sept. 27, 2026 and Period 2 Jan. 2–Feb. 7, 2027; Zone 10 periods Dec. 5–Jan. 2 and Jan. 3–Feb. 7, 2027.",
+      "status": "2026–27 draw-tag zone season",
+      "scopeAndExceptions": "Bighorn tags are limited and issued through the big-game drawing; one ram per tag. Zone and period on the tag control. The digest marked proposed Zones 11–13 as pending OAL approval, so verify the current approved table before relying on them.",
+      "additionalRule": "Desert bighorn applicants must complete the mandatory hunter orientation before tag issuance; firearm take is subject to California’s nonlead mandate.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline&inline"
+    }
+  ],
+  "licenseAndEducation": [
+    {
+      "topic": "Resident and nonresident hunting licenses",
+      "fact": "For July 1, 2026–June 30, 2027, the resident annual hunting license is $64.54 and the nonresident annual license is $225.46. A license is required for anyone taking birds or mammals; the two-day nonresident license is not valid for deer, bear, elk, pronghorn or bighorn sheep.",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Big-game tags and bird validations",
+      "fact": "Big-game species require the applicable tag in addition to the annual license; CDFW says big-game hunters generally must be at least 12, with bighorn sheep requiring age 16. Adult upland hunters need the $25.41 Upland Game Bird Validation, and waterfowl hunters need the $41.04 California Duck Validation plus a Federal Duck Stamp unless under 16.",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Wild pig validation",
+      "fact": "Beginning July 1, 2024, wild pigs require a Wild Pig Validation. For 2026–27 the validation is $28.34 resident or $101.26 nonresident, and it is available to licensed hunters age 12 or older; there is no limit on the number of pigs one person may harvest with a validation.",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Hunter education age and birth-date rule",
+      "fact": "California requires hunter education for anyone who has never held a California hunting license, lacks a hunter-education certificate, and lacks a hunting license from another state or province issued within the past two years. There is no minimum age to purchase a license if education proof is available; junior license eligibility is under 16 on July 1.",
+      "sourceUrl": "https://wildlife.ca.gov/Hunter-Education",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Apprentice and mentored hunts",
+      "fact": "CDFW’s 2026 additional deer-hunt table includes J-series apprentice hunts. Eligibility, accompanying adult requirements, hunt dates, quotas and weapon restrictions are hunt-specific, so an apprentice must follow the issued hunt permit rather than a statewide apprentice season.",
+      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=168215&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "topic": "Mandatory tagging and harvest reporting",
+      "fact": "California uses automated tag reporting through CDFW’s online harvest-report system. Deer reports are due within 30 days of harvest or by January 31, whichever comes first, and no-harvest deer reports are due by January 31; bear, antelope, elk, bighorn sheep and wild-pig reporting have their own deadlines.",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Tag-Reporting",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "deadlines": [
+    {
+      "applicationOrDeadline": "2026 big-game drawing",
+      "dateOrStatus": "Closed/past: applications opened April 15, 2026 and the transaction deadline was midnight June 2, 2026.",
+      "relevantYear": "2026",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Big-Game",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Deer harvest and no-harvest report",
+      "dateOrStatus": "Upcoming for applicable 2026 tags: report harvested deer within 30 days of harvest or by January 31, 2027, whichever comes first; report no harvest by January 31, 2027.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Tag-Reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Bear harvest report",
+      "dateOrStatus": "Successful bear-tag holders must report immediately after take; unsuccessful holders must report by February 1, 2027 for the 2026 license year.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wildlife.ca.gov/Licensing/Hunting/Tag-Reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Waterfowl reservation drawing",
+      "dateOrStatus": "Applications begin September 1, 2026; the deadline is 17 days before each hunt. Results are posted at least seven days before the hunt day.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Waterfowl",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "applicationOrDeadline": "Special-hunt applications",
+      "dateOrStatus": "Hunt-specific: CDFW says applications generally open about 51 days before the species opener and close about 21 days before it; exact 2027 spring opportunities and dates are not published in the checked sources.",
+      "relevantYear": "2026–27",
+      "sourceUrl": "https://wildlife.ca.gov/Hunting/Special-Hunts",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "category": "Official 2026 big-game seasons",
+      "title": "2026 California Big Game Hunting Digest",
+      "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official 2026–27 waterfowl regulations",
+      "title": "Waterfowl Hunting, Upland Game Hunting, Land Use Regulations Booklet",
+      "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=203137&inline",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Official upland-game rules",
+      "title": "Upland Game Bird Hunting",
+      "url": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Licenses and validations",
+      "title": "Hunting License Items and Fees",
+      "url": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Harvest reporting",
+      "title": "Hunting Tag Reporting",
+      "url": "https://wildlife.ca.gov/Licensing/Hunting/Tag-Reporting",
+      "verifiedOn": "2026-12-09"
+    },
+    {
+      "category": "Statewide nonlead ammunition mandate",
+      "title": "Nonlead Ammunition in California",
+      "url": "https://wildlife.ca.gov/Hunting/Nonlead-Ammunition",
+      "verifiedOn": "2026-12-09"
+    }
+  ],
+  "unverifiedItems": [
+    "The checked official pages publish 2026 deer, bear and bird dates, but hunt-specific schedules, wildlife-area restrictions, emergency closures and some additional-hunt parameters can change; confirm locally before hunting.",
+    "No separate 2027 deer, bear, waterfowl, upland or special-hunt schedule was published in the checked official sources; do not carry 2026 dates into a future season.",
+    "Spring 2027 turkey dates are published in the 2026–27 upland summary, but any spring 2027 hunt-specific permits, junior opportunities, wildlife-area rules or later announcements require local CDFW confirmation.",
+    "CDFW says regulation booklets may be revised during the year; check the current booklet revision date and the applicable zone, unit or special-management-area page before travel."
+  ],
+  "gear": []
+}
